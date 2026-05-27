@@ -1,0 +1,4261 @@
+[
+	{
+		"name": "Village Altar",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 215,
+				"y": 1061
+			},
+			{
+				"map": "world",
+				"x": 30,
+				"y": 147
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": [ "serpentstaff,@Bosses/Argus" ]
+			}
+		]
+	},
+	{
+		"name": "Modro's Shop",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 4360,
+				"y": 1700
+			},
+			{
+				"map": "world",
+				"x": 610,
+				"y": 235
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Nebur's Shop",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 3580,
+				"y": 1620
+			},
+			{
+				"map": "world",
+				"x": 510,
+				"y": 218
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			},
+			{
+				"name": "4 Guardian Items",
+				"item_count": 3,
+				"access_rules": [ "boss:4" ],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Xelpud",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 4041,
+				"y": 1620
+			},
+			{
+				"map": "world",
+				"x": 565,
+				"y": 218
+			}
+		],
+		"sections": [
+			{
+				"name": "First Item",
+				"item_count": 1,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			},
+			{
+				"name": "Show Talisman",
+				"item_count": 1,
+				"access_rules": [ "talisman" ],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			},
+			{
+				"name": "Diary Turn In",
+				"item_count": 1,
+				"access_rules": [ "@Mother Main,grappleclaw,diary" ],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Sidro's Shop",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 4100,
+				"y": 1780
+			},
+			{
+				"map": "world",
+				"x": 574,
+				"y": 247
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Behind Xelpud Statue",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 5385,
+				"y": 1296
+			},
+			{
+				"map": "world",
+				"x": 758,
+				"y": 177
+			}
+		],
+		"sections": [
+			{
+				"name": "Item In Wall",
+				"item_count": 1,
+				"access_rules": [ "@Attack/Forward" ]
+			}
+		]
+	},
+	{
+		"name": "Surface Skeleton",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 5437,
+				"y": 1070
+			},
+			{
+				"map": "world",
+				"x": 761,
+				"y": 147
+			}
+		],
+		"sections": [
+			{
+				"name": "Scan Skeleton",
+				"item_count": 1,
+				"access_rules": [ "handscanner" ]
+			}
+		]
+	},
+	{
+		"name": "Sound Canyon",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 5250,
+				"y": 730
+			},
+			{
+				"map": "world",
+				"x": 732,
+				"y": 102
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": [ "@Attack/Chest" ]
+			}
+		]
+	},
+	{
+		"name": "Bahrun's Waterfall",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 7580,
+				"y": 735
+			},
+			{
+				"map": "world",
+				"x": 1060,
+				"y": 105
+			}
+		],
+		"sections": [
+			{
+				"name": "Seal Chest",
+				"item_count": 1,
+				"access_rules": [
+					"helmet,seal_surface_waterfall,@Attack/Chest,hermesboots",
+					"helmet,seal_surface_waterfall,@Attack/Chest,bahamut",
+					"helmet,seal_surface_waterfall,@Attack/Chest,feather"
+				]
+			}
+		]
+	},
+	{
+		"name": "Mekuri Master",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 6760,
+				"y": 820
+			},
+			{
+				"map": "world",
+				"x": 946,
+				"y": 114
+			}
+		],
+		"sections": [
+			{
+				"name": "Nigoro Maniac",
+				"item_count": 1,
+				"access_rules": [
+					"@Earth Spear",
+					"katana",
+					"@Attack/Far",
+					"@Attack/S-Straight"
+				],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Bahrun's Waterfall Source",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/coinchest-closed.png",
+		"chest_opened_img": "images/objects/coinchest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 6530,
+				"y": 415
+			},
+			{
+				"map": "world",
+				"x": 915,
+				"y": 58
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": [ "@Attack/Chest" ]
+			}
+		]
+	},
+	{
+		"name": "Waterfall of the Goddess",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 7510,
+				"y": 1175
+			},
+			{
+				"map": "world",
+				"x": 1050,
+				"y": 162
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest In Wall",
+				"item_count": 1,
+				"access_rules": [
+					"hermesboots,helmet,@Pistol",
+					"bahamut,helmet,@Pistol",
+					"hermesboots,helmet,@Shuriken",
+					"bahamut,helmet,@Shuriken",
+					"bahamut,helmet,@Rolling Shuriken",
+					"hermesboots,helmet,@Chakram",
+					"bahamut,helmet,@Chakram",
+					"hermesboots,helmet,@Attack/Above",
+					"hermesboots,helmet,@Bombs",
+					"bahamut,helmet,@Attack/Above",
+					"bahamut,helmet,@Bombs",
+					"bahamut,helmet,feather,@Flare Gun",
+					"hermesboots,helmet,@Attack/S-Above,@Attack/Chest",
+					"feather,helmet,@Attack/Chest",
+					"bahamut,helmet,@Attack/S-Above,@Attack/Chest"
+				]
+			}
+		]
+	},
+	{
+		"name": "Gazing Hill Tunnel",
+		"parent": "Surface Tunnel",
+		"chest_unopened_img": "images/objects/coinchest-closed.png",
+		"chest_opened_img": "images/objects/coinchest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 6300,
+				"y": 730
+			},
+			{
+				"map": "world",
+				"x": 883,
+				"y": 100
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": [ "@Bombs" ]
+			}
+		]
+	},
+	{
+		"name": "Above Hot Spring",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/coinchest-closed.png",
+		"chest_opened_img": "images/objects/coinchest-opened.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 2469,
+				"y": 1380
+			},
+			{
+				"map": "world",
+				"x": 347,
+				"y": 191
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": [ "seal_surface_hotspring,@Attack/Chest" ]
+			}
+		]
+	},
+	{
+		"name": "Pillars Gate",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 2300,
+				"y": 100
+			},
+			{
+				"map": "world",
+				"x": 1456,
+				"y": 12
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Pillars Gate",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 1617,
+				"y": 190
+			},
+			{
+				"map": "world",
+				"x": 1359,
+				"y": 26
+			}
+		],
+		"sections": [
+			{
+				"name": "Pepper Turn In",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Heavenly Temple of the Cross",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 3060,
+				"y": 900
+			},
+			{
+				"map": "world",
+				"x": 1560,
+				"y": 123
+			}
+		],
+		"sections": [
+			{
+				"name": "Light Up Heaven",
+				"item_count": 1,
+				"access_rules": [
+					"seal_guidance,@Flare Gun"
+				]
+			}
+		]
+	},
+	{
+		"name": "Room of Courage",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 3540,
+				"y": 660
+			},
+			{
+				"map": "world",
+				"x": 1628,
+				"y": 90
+			}
+		],
+		"sections": [
+			{
+				"name": "Prove Courage",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Room of Courage",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 4140,
+				"y": 900
+			},
+			{
+				"map": "world",
+				"x": 1710,
+				"y": 123
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest 1",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Room of Courage",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 4300,
+				"y": 720
+			},
+			{
+				"map": "world",
+				"x": 1735,
+				"y": 101
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest 2",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Heavenly Corridor",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 1760,
+				"y": 1220
+			},
+			{
+				"map": "world",
+				"x": 1378,
+				"y": 170
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Door to Eden",
+		"parent": "Guidance Door",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 55,
+				"y": 1294
+			},
+			{
+				"map": "world",
+				"x": 1140,
+				"y": 181
+			}
+		],
+		"sections": [
+			{
+				"name": "Switch Chest",
+				"item_count": 1,
+				"access_rules": [
+					"@Guidance Door"
+				]
+			}
+		]
+	},
+	{
+		"name": "Pit of the Holy Grail",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 1100,
+				"y": 1620
+			},
+			{
+				"map": "world",
+				"x": 1285,
+				"y": 225
+			}
+		],
+		"sections": [
+			{
+				"name": "Block Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Gate of Giant Faces",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 1850,
+				"y": 1800
+			},
+			{
+				"map": "world",
+				"x": 1392,
+				"y": 251
+			}
+		],
+		"sections": [
+			{
+				"name": "Trap Door Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Penadvent of Ghost Shop",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 858,
+				"y": 2662
+			},
+			{
+				"map": "world",
+				"x": 1253,
+				"y": 371
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Cliff of Radiance",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 2277,
+				"y": 2340
+			},
+			{
+				"map": "world",
+				"x": 1453,
+				"y": 326
+			}
+		],
+		"sections": [
+			{
+				"name": "Ankh Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Amphisbaena's Room",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 2882,
+				"y": 2326
+			},
+			{
+				"map": "world",
+				"x": 1536,
+				"y": 316
+			}
+		],
+		"sections": [
+			{
+				"name": "Amphisbaena",
+				"hosted_item": "amphisbaena",
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Last Shrine",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 1475,
+				"y": 340
+			},
+			{
+				"map": "world",
+				"x": 2023,
+				"y": 86
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Ghost Lord",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 315,
+				"y": 650
+			},
+			{
+				"map": "world",
+				"x": 1862,
+				"y": 130
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Approach of the Giants",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 1650,
+				"y": 575
+			},
+			{
+				"map": "world",
+				"x": 2045,
+				"y": 120
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Dolphin's Room",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 4390,
+				"y": 1130
+			},
+			{
+				"map": "world",
+				"x": 2434,
+				"y": 197
+			}
+		],
+		"sections": [
+			{
+				"name": "Ankh Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Greedy Charlie's Shop",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 3478,
+				"y": 1305
+			},
+			{
+				"map": "world",
+				"x": 2305,
+				"y": 220
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Star Palace of the Giants",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 3460,
+				"y": 1615
+			},
+			{
+				"map": "world",
+				"x": 2302,
+				"y": 264
+			}
+		],
+		"sections": [
+			{
+				"name": "Futo's Foot",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Sakit's Room",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 1663,
+				"y": 2103
+			},
+			{
+				"map": "world",
+				"x": 2035,
+				"y": 353
+			}
+		],
+		"sections": [
+			{
+				"name": "Sakit",
+				"hosted_item": "sakit",
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Watchtower",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 1860,
+				"y": 335
+			},
+			{
+				"map": "world",
+				"x": 314,
+				"y": 356
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Isis's Room",
+		"parent": "Sun Buer",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 325,
+				"y": 260
+			},
+			{
+				"map": "world",
+				"x": 98,
+				"y": 344
+			}
+		],
+		"sections": [
+			{
+				"name": "Tablet Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Altar of War",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 2180,
+				"y": 640
+			},
+			{
+				"map": "world",
+				"x": 359,
+				"y": 400
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Shalom III's Shop",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 2180,
+				"y": 815
+			},
+			{
+				"map": "world",
+				"x": 359,
+				"y": 424
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Mulbruk",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"access_rules": [
+			"seal_sun_mulbruk",
+			"entrance_shuffle_on"
+		],
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 1759,
+				"y": 1215
+			},
+			{
+				"map": "world",
+				"x": 300,
+				"y": 479
+			}
+		],
+		"sections": [
+			{
+				"name": "Anubis Item",
+				"item_count": 1,
+				"access_rules": [
+					"@Moonlight East"
+				],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Sun Pyramid: Burial Chamber",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 2830,
+				"y": 1500
+			},
+			{
+				"map": "world",
+				"x": 449,
+				"y": 519
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Great Colonnade: Left-Side Room",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 2320,
+				"y": 1775
+			},
+			{
+				"map": "world",
+				"x": 377,
+				"y": 558
+			}
+		],
+		"sections": [
+			{
+				"name": "Kill Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Kingvalley I's Shop",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 1080,
+				"y": 2080
+			},
+			{
+				"map": "world",
+				"x": 205,
+				"y": 602
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [
+					"seal_sun_shop"
+				],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Usas VI's Shop",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 2758,
+				"y": 2325
+			},
+			{
+				"map": "world",
+				"x": 440,
+				"y": 635
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Horus' Room of Pillars",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 685,
+				"y": 2020
+			},
+			{
+				"map": "world",
+				"x": 150,
+				"y": 590
+			}
+		],
+		"sections": [
+			{
+				"name": "Meditate Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Great Colonnade: Right-Side Room",
+		"parent": "Sun Sphinx",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 3705,
+				"y": 1290
+			},
+			{
+				"map": "world",
+				"x": 574,
+				"y": 489
+			}
+		],
+		"sections": [
+			{
+				"name": "Viy Item",
+				"item_count": 1,
+				"access_rules": [
+					"viy"
+				]
+			}
+		]
+	},
+	{
+		"name": "Altar of Mirrors",
+		"parent": "Sun East",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 4300,
+				"y": 1690
+			},
+			{
+				"map": "world",
+				"x": 653,
+				"y": 545
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Ellmac's Room",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 2298,
+				"y": 2734
+			},
+			{
+				"map": "world",
+				"x": 367,
+				"y": 689
+			}
+		],
+		"sections": [
+			{
+				"name": "Ellmac",
+				"hosted_item": "ellmac",
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Mural of Oannes",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 318,
+				"y": 1540
+			},
+			{
+				"map": "world",
+				"x": 969,
+				"y": 1042
+			}
+		],
+		"sections": [
+			{
+				"name": "Seal Chest",
+				"item_count": 1,
+				"access_rules": [
+					"seal_sky_chest"
+				]
+			}
+		]
+	},
+	{
+		"name": "Goddess's Water Jug",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 960,
+				"y": 2500
+			},
+			{
+				"map": "world",
+				"x": 1059,
+				"y": 1177
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Goddess's Water Jug",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 1745,
+				"y": 2655
+			},
+			{
+				"map": "world",
+				"x": 1168,
+				"y": 1198
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Sacred Lake",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 1440,
+				"y": 2015
+			},
+			{
+				"map": "world",
+				"x": 1126,
+				"y": 1109
+			}
+		],
+		"sections": [
+			{
+				"name": "Floodgate Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Anunnaki's Stone Basin",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 800,
+				"y": 3930
+			},
+			{
+				"map": "world",
+				"x": 1037,
+				"y": 1378
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Oannes's Waterfall",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 1840,
+				"y": 3450
+			},
+			{
+				"map": "world",
+				"x": 1182,
+				"y": 1310
+			}
+		],
+		"sections": [
+			{
+				"name": "Gyonin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Gyonin's Shop",
+		"parent": "Sky Waterfall",
+		"access_rules": [
+			"seal_sky_shop",
+			"entrance_shuffle_on"
+		],
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 2517,
+				"y": 1620
+			},
+			{
+				"map": "world",
+				"x": 1276,
+				"y": 1053
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			},
+			{
+				"name": "Secret Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Waterfall Approach",
+		"parent": "Sky Waterfall",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 1975,
+				"y": 180
+			},
+			{
+				"map": "world",
+				"x": 1200,
+				"y": 851
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Room of Origin",
+		"parent": "Sky Waterfall",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 2620,
+				"y": 660
+			},
+			{
+				"map": "world",
+				"x": 1292,
+				"y": 919
+			}
+		],
+		"sections": [
+			{
+				"name": "Nuckelavee Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Bahamut's Room",
+		"parent": "Sky Waterfall",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 1676,
+				"y": 862
+			},
+			{
+				"map": "world",
+				"x": 1160,
+				"y": 949
+			}
+		],
+		"sections": [
+			{
+				"name": "Bahamut",
+				"hosted_item": "bahamut",
+				"access_rules": [
+					"seal_sky_bahamut"
+				]
+			}
+		]
+	},
+	{
+		"name": "Twin's Footstool",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 3145,
+				"y": 815
+			},
+			{
+				"map": "world",
+				"x": 2321,
+				"y": 1131
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Twin's Footstool",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2750,
+				"y": 660
+			},
+			{
+				"map": "world",
+				"x": 2262,
+				"y": 1110
+			}
+		],
+		"sections": [
+			{
+				"name": "Trap Item",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Twin's Footstool",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2635,
+				"y": 165
+			},
+			{
+				"map": "world",
+				"x": 2244,
+				"y": 1041
+			}
+		],
+		"sections": [
+			{
+				"name": "Snake Enrage Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Serdab of Light",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 1355,
+				"y": 1765
+			},
+			{
+				"map": "world",
+				"x": 2067,
+				"y": 1264
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Nemesistwo's Shop",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2680,
+				"y": 1530
+			},
+			{
+				"map": "world",
+				"x": 2251,
+				"y": 1231
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Treasury of Ice",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 3345,
+				"y": 2020
+			},
+			{
+				"map": "world",
+				"x": 2345,
+				"y": 1297
+			}
+		],
+		"sections": [
+			{
+				"name": "Item In Wall",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Treasury of Ice",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 4430,
+				"y": 2015
+			},
+			{
+				"map": "world",
+				"x": 2492,
+				"y": 1297
+			}
+		],
+		"sections": [
+			{
+				"name": "Block Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Pylon of Power",
+		"parent": "Inferno West",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 320,
+				"y": 1125
+			},
+			{
+				"map": "world",
+				"x": 1921,
+				"y": 1174
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Echidna's Chamber",
+		"parent": "Inferno Spikes",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 1635,
+				"y": 170
+			},
+			{
+				"map": "world",
+				"x": 2104,
+				"y": 1041
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Viy's Room",
+		"parent": "Inferno Boss",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2409,
+				"y": 2490
+			},
+			{
+				"map": "world",
+				"x": 2214,
+				"y": 1364
+			}
+		],
+		"sections": [
+			{
+				"name": "Viy",
+				"hosted_item": "viy",
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Darkness Approach",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 858,
+				"y": 1295
+			},
+			{
+				"map": "world",
+				"x": 174,
+				"y": 961
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Darkness Approach",
+		"parent": "Extinction Northwest",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 1050,
+				"y": 1295
+			},
+			{
+				"map": "world",
+				"x": 202,
+				"y": 961
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Darkness Approach",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 1320,
+				"y": 1055
+			},
+			{
+				"map": "world",
+				"x": 241,
+				"y": 929
+			}
+		],
+		"sections": [
+			{
+				"name": "Switch Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Hekatonkheires's Room",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 1685,
+				"y": 1775
+			},
+			{
+				"map": "world",
+				"x": 290,
+				"y": 1030
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Mural Depicting the Power of Words",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 2240,
+				"y": 1600
+			},
+			{
+				"map": "world",
+				"x": 367,
+				"y": 1005
+			}
+		],
+		"sections": [
+			{
+				"name": "Scan Mural",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Mural of Light",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 3800,
+				"y": 1700
+			},
+			{
+				"map": "world",
+				"x": 585,
+				"y": 1019
+			}
+		],
+		"sections": [
+			{
+				"name": "Seal Chest",
+				"item_count": 1,
+				"access_rules": [
+					"seal_extinction"
+				]
+			}
+		]
+	},
+	{
+		"name": "Combaker's Shop",
+		"parent": "Extinction Boss",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 4776,
+				"y": 740
+			},
+			{
+				"map": "world",
+				"x": 722,
+				"y": 884
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Palenque's Room",
+		"parent": "Extinction Boss",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 5429,
+				"y": 1364
+			},
+			{
+				"map": "world",
+				"x": 814,
+				"y": 969
+			}
+		],
+		"sections": [
+			{
+				"name": "Palenque",
+				"hosted_item": "palenque",
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Little Brother's Shop",
+		"parent": "Twin Maze",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 318,
+				"y": 1535
+			},
+			{
+				"map": "world",
+				"x": 44,
+				"y": 1817
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Big Brother's Shop",
+		"parent": "Twin Maze",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 6078,
+				"y": 1535
+			},
+			{
+				"map": "world",
+				"x": 851,
+				"y": 1817
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Twin's Surrounding Wall",
+		"parent": "Twin Maze",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 6355,
+				"y": 655
+			},
+			{
+				"map": "world",
+				"x": 889,
+				"y": 1695
+			}
+		],
+		"sections": [
+			{
+				"name": "Trap Item",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "West Zodiac",
+		"parent": "Twin Upper Left",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 2470,
+				"y": 655
+			},
+			{
+				"map": "world",
+				"x": 345,
+				"y": 1695
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest In Wall",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Twin Flares",
+		"parent": "Twin Upper Right",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 4103,
+				"y": 580
+			},
+			{
+				"map": "world",
+				"x": 574,
+				"y": 1684
+			}
+		],
+		"sections": [
+			{
+				"name": "Ankh Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "East Zodiac",
+		"parent": "Twin Upper Right",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 5440,
+				"y": 575
+			},
+			{
+				"map": "world",
+				"x": 761,
+				"y": 1683
+			}
+		],
+		"sections": [
+			{
+				"name": "Wall Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "West Zodiac",
+		"parent": "Twin Upper Left",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 960,
+				"y": 575
+			},
+			{
+				"map": "world",
+				"x": 134,
+				"y": 1683
+			}
+		],
+		"sections": [
+			{
+				"name": "Switch Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "West Zodiac",
+		"parent": "Twin Upper Left",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 1220,
+				"y": 650
+			},
+			{
+				"map": "world",
+				"x": 170,
+				"y": 1696
+			}
+		],
+		"sections": [
+			{
+				"name": "Escape Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "West Demon Altar",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 1450,
+				"y": 1325
+			},
+			{
+				"map": "world",
+				"x": 202,
+				"y": 1793
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "East Demon Altar",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 4820,
+				"y": 1135
+			},
+			{
+				"map": "world",
+				"x": 674,
+				"y": 1762
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Zu's Room",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 890,
+				"y": 1690
+			},
+			{
+				"map": "world",
+				"x": 123,
+				"y": 1840
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Metagear's Shop",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 2498,
+				"y": 1535
+			},
+			{
+				"map": "world",
+				"x": 350,
+				"y": 1817
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Sturdy Snake's Shop",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 3900,
+				"y": 1535
+			},
+			{
+				"map": "world",
+				"x": 546,
+				"y": 1817
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Baphomet's Room",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 2244,
+				"y": 1053
+			},
+			{
+				"map": "world",
+				"x": 313,
+				"y": 1770
+			}
+		],
+		"sections": [
+			{
+				"name": "Baphomet",
+				"hosted_item": "baphomet",
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Knimare's Shop",
+		"parent": "Endless Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 1500,
+				"y": 340
+			},
+			{
+				"map": "world",
+				"x": 1227,
+				"y": 1649
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [
+					"seal_endless"
+				],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "First Endless Corridor",
+		"parent": "Endless Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 55,
+				"y": 255
+			},
+			{
+				"map": "world",
+				"x": 1026,
+				"y": 1638
+			}
+		],
+		"sections": [
+			{
+				"name": "Loop Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Second Endless Corridor",
+		"parent": "Endless Second",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 1640,
+				"y": 815
+			},
+			{
+				"map": "world",
+				"x": 1247,
+				"y": 1717
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Third Endless Corridor",
+		"parent": "Endless Bottom",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 95,
+				"y": 1060
+			},
+			{
+				"map": "world",
+				"x": 1033,
+				"y": 1750
+			}
+		],
+		"sections": [
+			{
+				"name": "Speed Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Third Endless Corridor",
+		"parent": "Endless Bottom",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 1490,
+				"y": 1220
+			},
+			{
+				"map": "world",
+				"x": 1225,
+				"y": 1773
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Retro Surface",
+		"parent": "Time Surface",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_time",
+				"x": 950,
+				"y": 270
+			},
+			{
+				"map": "world",
+				"x": 2635,
+				"y": 70
+			}
+		],
+		"sections": [
+			{
+				"name": "Item In Wall",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Entrance of Illusion",
+		"parent": "Illusion Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 3305,
+				"y": 2660
+			},
+			{
+				"map": "world",
+				"x": 1785,
+				"y": 770
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Fool's Confusion Corridor",
+		"parent": "Illusion Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 2210,
+				"y": 2085
+			},
+			{
+				"map": "world",
+				"x": 1631,
+				"y": 692
+			}
+		],
+		"sections": [
+			{
+				"name": "Trap Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Fool's Confusion Corridor",
+		"parent": "Illusion Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 2100,
+				"y": 2170
+			},
+			{
+				"map": "world",
+				"x": 1614,
+				"y": 704
+			}
+		],
+		"sections": [
+			{
+				"name": "Real Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Sacred Lake of the Sky",
+		"parent": "Illusion Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 3259,
+				"y": 1545
+			},
+			{
+				"map": "world",
+				"x": 1779,
+				"y": 612
+			}
+		],
+		"sections": [
+			{
+				"name": "Slushfund Item",
+				"item_count": 1,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			},
+			{
+				"name": "Treasure Turn In",
+				"item_count": 1,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Priest Alest",
+		"parent": "Illusion Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 3700,
+				"y": 2025
+			},
+			{
+				"map": "world",
+				"x": 1841,
+				"y": 680
+			}
+		],
+		"sections": [
+			{
+				"name": "Given Item",
+				"item_count": 1,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Mover Athleland's Shop",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 580,
+				"y": 1225
+			},
+			{
+				"map": "world",
+				"x": 1403,
+				"y": 569
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Mausoleum of Fairies",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 60,
+				"y": 1620
+			},
+			{
+				"map": "world",
+				"x": 1329,
+				"y": 625
+			}
+		],
+		"sections": [
+			{
+				"name": "Key Fairy Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Mausoleum of Fairies",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 595,
+				"y": 1860
+			},
+			{
+				"map": "world",
+				"x": 1404,
+				"y": 659
+			}
+		],
+		"sections": [
+			{
+				"name": "Katana Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Chi You's Room",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 2240,
+				"y": 1850
+			},
+			{
+				"map": "world",
+				"x": 1635,
+				"y": 651
+			}
+		],
+		"sections": [
+			{
+				"name": "Item",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Cog of Life",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 2900,
+				"y": 340
+			},
+			{
+				"map": "world",
+				"x": 1728,
+				"y": 444
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Giant Mopiran's Shop",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 120,
+				"y": 420
+			},
+			{
+				"map": "world",
+				"x": 2026,
+				"y": 563
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "White Silver Altar",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 1060,
+				"y": 655
+			},
+			{
+				"map": "world",
+				"x": 2151,
+				"y": 598
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "First Tomb",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 1845,
+				"y": 95
+			},
+			{
+				"map": "world",
+				"x": 2265,
+				"y": 519
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Path to the Graveyard",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 2345,
+				"y": 1055
+			},
+			{
+				"map": "world",
+				"x": 2334,
+				"y": 653
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Path to the Graveyard",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 2075,
+				"y": 1535
+			},
+			{
+				"map": "world",
+				"x": 2297,
+				"y": 720
+			}
+		],
+		"sections": [
+			{
+				"name": "Seal Chest",
+				"item_count": 1,
+				"access_rules": [
+					"seal_graveyard"
+				]
+			}
+		]
+	},
+	{
+		"name": "Path to the Graveyard",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 2515,
+				"y": 2820
+			},
+			{
+				"map": "world",
+				"x": 2359,
+				"y": 901
+			}
+		],
+		"sections": [
+			{
+				"name": "Trap Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Third Tomb",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 1020,
+				"y": 2340
+			},
+			{
+				"map": "world",
+				"x": 2151,
+				"y": 833
+			}
+		],
+		"sections": [
+			{
+				"name": "Dias Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Altar of Knowledge",
+		"parent": "Graveyard East",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 3460,
+				"y": 1695
+			},
+			{
+				"map": "world",
+				"x": 2492,
+				"y": 743
+			}
+		],
+		"sections": [
+			{
+				"name": "Scan Mural",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Altar of Power",
+		"parent": "Graveyard East",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 2880,
+				"y": 1285
+			},
+			{
+				"map": "world",
+				"x": 2410,
+				"y": 686
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Moon Pyramid: Burial Chamber",
+		"parent": "Moonlight Pyramid",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 2240,
+				"y": 1295
+			},
+			{
+				"map": "world",
+				"x": 1063,
+				"y": 582
+			}
+		],
+		"sections": [
+			{
+				"name": "Sleep Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Neptune's Feet",
+		"parent": "Moonlight Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 1880,
+				"y": 745
+			},
+			{
+				"map": "world",
+				"x": 1009,
+				"y": 504
+			}
+		],
+		"sections": [
+			{
+				"name": "Eden Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Moonlight Grail",
+		"parent": "Moonlight Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 1025,
+				"y": 735
+			},
+			{
+				"map": "world",
+				"x": 892,
+				"y": 504
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Stairway of Eden",
+		"parent": "Moonlight Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 1040,
+				"y": 170
+			},
+			{
+				"map": "world",
+				"x": 895,
+				"y": 426
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Boneyard",
+		"parent": "Moonlight Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 320,
+				"y": 175
+			},
+			{
+				"map": "world",
+				"x": 794,
+				"y": 426
+			}
+		],
+		"sections": [
+			{
+				"name": "Dias Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Serdab of Power",
+		"parent": "Moonlight Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 715,
+				"y": 1200
+			},
+			{
+				"map": "world",
+				"x": 848,
+				"y": 565
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Underworld Palace",
+		"parent": "Moonlight Lower",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 2500,
+				"y": 2810
+			},
+			{
+				"map": "world",
+				"x": 1098,
+				"y": 793
+			}
+		],
+		"sections": [
+			{
+				"name": "Anubis Chest",
+				"item_count": 1,
+				"access_rules": [
+					"bookofthedead"
+				]
+			}
+		]
+	},
+	{
+		"name": "Kingvalley II's Shop",
+		"parent": "Moonlight East",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 3758,
+				"y": 1535
+			},
+			{
+				"map": "world",
+				"x": 1276,
+				"y": 616
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Energetic Belmont's Shop",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 378,
+				"y": 1380
+			},
+			{
+				"map": "world",
+				"x": 1488,
+				"y": 1103
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Path to Life",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 1780,
+				"y": 145
+			},
+			{
+				"map": "world",
+				"x": 1684,
+				"y": 930
+			}
+		],
+		"sections": [
+			{
+				"name": "Key Fairy Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Path to Power",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 2735,
+				"y": 415
+			},
+			{
+				"map": "world",
+				"x": 1818,
+				"y": 969
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Skuld's Tower",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 2240,
+				"y": 675
+			},
+			{
+				"map": "world",
+				"x": 1748,
+				"y": 1003
+			}
+		],
+		"sections": [
+			{
+				"name": "Vinama Platform Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Scales of the Heart",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 1600,
+				"y": 1855
+			},
+			{
+				"map": "world",
+				"x": 1658,
+				"y": 1169
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"short_name": "Weapon (2xR 3xL 2xR Stand L)",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Urd's Tower",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 1200,
+				"y": 2015
+			},
+			{
+				"map": "world",
+				"x": 1602,
+				"y": 1192
+			}
+		],
+		"sections": [
+			{
+				"name": "Switch Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Verdandi's Tower",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 325,
+				"y": 2255
+			},
+			{
+				"map": "world",
+				"x": 1478,
+				"y": 1224
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Anterior Chamber",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 1865,
+				"y": 3770
+			},
+			{
+				"map": "world",
+				"x": 1694,
+				"y": 1438
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Fountain of Heat",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 4185,
+				"y": 2095
+			},
+			{
+				"map": "world",
+				"x": 3020,
+				"y": 1108
+			}
+		],
+		"sections": [
+			{
+				"name": "Dais Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Fountain of Heat",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 2620,
+				"y": 2010
+			},
+			{
+				"map": "world",
+				"x": 2800,
+				"y": 1097
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Monument of Name",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 3520,
+				"y": 1770
+			},
+			{
+				"map": "world",
+				"x": 2928,
+				"y": 1061
+			}
+		],
+		"sections": [
+			{
+				"name": "Ankh Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Approach of the Philosophers",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 915,
+				"y": 1210
+			},
+			{
+				"map": "world",
+				"x": 2563,
+				"y": 985
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": [ "@Attack/Forward" ]
+			}
+		]
+	},
+	{
+		"name": "Efspi's Shop",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 1600,
+				"y": 1060
+			},
+			{
+				"map": "world",
+				"x": 2659,
+				"y": 962
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [
+					"grappleclaw,@Earth Spear",
+					"feather,@Earth Spear",
+					"grappleclaw,@Rolling Shuriken",
+					"grappleclaw,@Attack/Below",
+					"grappleclaw,@Caltrops",
+					"grappleclaw,@Bombs",
+					"feather,@Rolling Shuriken",
+					"feather,@Attack/Below",
+					"feather,@Caltrops",
+					"feather,@Bombs",
+					"BoostItem,@Bombs" //TODO: D-Boost
+				],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Approach of Life",
+		"parent": "Ruin Trio",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 2600,
+				"y": 820
+			},
+			{
+				"map": "world",
+				"x": 2800,
+				"y": 929
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Nuwa's Pyramid",
+		"parent": "Ruin Pyramid",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 3115,
+				"y": 415
+			},
+			{
+				"map": "world",
+				"x": 2871,
+				"y": 872
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Brahma's Room",
+		"parent": "Birth West",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 695,
+				"y": 1850
+			},
+			{
+				"map": "world",
+				"x": 97,
+				"y": 1380
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Mud Man Qubert's Shop",
+		"parent": "Birth West",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 1357,
+				"y": 1780
+			},
+			{
+				"map": "world",
+				"x": 190,
+				"y": 1368
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Asura's Room",
+		"parent": "Birth West",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 2470,
+				"y": 2255
+			},
+			{
+				"map": "world",
+				"x": 347,
+				"y": 1436
+			}
+		],
+		"sections": [
+			{
+				"name": "Eternity Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Skanda's Room",
+		"parent": "Birth Skanda",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 3770,
+				"y": 2090
+			},
+			{
+				"map": "world",
+				"x": 527,
+				"y": 1413
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Hanuman's Room",
+		"parent": "Birth Bottom",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 2817,
+				"y": 2740
+			},
+			{
+				"map": "world",
+				"x": 393,
+				"y": 1504
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Surrounding Wall of Spikes",
+		"parent": "Birth Northeast",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 2680,
+				"y": 575
+			},
+			{
+				"map": "world",
+				"x": 374,
+				"y": 1201
+			}
+		],
+		"sections": [
+			{
+				"name": "Ninja Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Surrounding Wall of Spikes",
+		"parent": "Birth Northeast",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 3780,
+				"y": 895
+			},
+			{
+				"map": "world",
+				"x": 530,
+				"y": 1246
+			}
+		],
+		"sections": [
+			{
+				"name": "Deflect Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Shiva's Room",
+		"parent": "Birth Northeast",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 4430,
+				"y": 655
+			},
+			{
+				"map": "world",
+				"x": 617,
+				"y": 1212
+			}
+		],
+		"sections": [
+			{
+				"name": "Switch Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Vishnu's Room",
+		"parent": "Birth Northeast",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 4525,
+				"y": 1855
+			},
+			{
+				"map": "world",
+				"x": 638,
+				"y": 1380
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Parvati's Room",
+		"parent": "Birth Northeast",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 5170,
+				"y": 1530
+			},
+			{
+				"map": "world",
+				"x": 725,
+				"y": 1335
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Kishar's Room",
+		"parent": "Dimensional Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 1230,
+				"y": 2980
+			},
+			{
+				"map": "world",
+				"x": 1765,
+				"y": 1885
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Anshar's Room",
+		"parent": "Dimensional Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 1240,
+				"y": 2465
+			},
+			{
+				"map": "world",
+				"x": 1767,
+				"y": 1815
+			}
+		],
+		"sections": [
+			{
+				"name": "Coin Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Marduk's Room",
+		"parent": "Dimensional Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 318,
+				"y": 1125
+			},
+			{
+				"map": "world",
+				"x": 1639,
+				"y": 1628
+			}
+		],
+		"sections": [
+			{
+				"name": "Weapon",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Mushnahhu's Room",
+		"parent": "Dimensional Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 750,
+				"y": 1360
+			},
+			{
+				"map": "world",
+				"x": 1700,
+				"y": 1654
+			}
+		],
+		"sections": [
+			{
+				"name": "Scan Mural",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Mushussu's Room",
+		"parent": "Dimensional Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 2140,
+				"y": 1850
+			},
+			{
+				"map": "world",
+				"x": 1893,
+				"y": 1727
+			}
+		],
+		"sections": [
+			{
+				"name": "Ankh Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Anu's Room",
+		"parent": "Dimensional Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 1440,
+				"y": 260
+			},
+			{
+				"map": "world",
+				"x": 1795,
+				"y": 1505
+			}
+		],
+		"sections": [
+			{
+				"name": "Seal Chest",
+				"item_count": 1,
+				"access_rules": [
+					"seal_dimension"
+				]
+			}
+		]
+	},
+	{
+		"name": "Tiamat's Room",
+		"parent": "Dimensional Upper",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 1600,
+				"y": 1300
+			},
+			{
+				"map": "world",
+				"x": 1818,
+				"y": 1648
+			}
+		],
+		"sections": [
+			{
+				"name": "Item",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Palenque's Room",
+		"parent": "Mother Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 2940,
+				"y": 1535
+			},
+			{
+				"map": "world",
+				"x": 2465,
+				"y": 1750
+			}
+		],
+		"sections": [
+			{
+				"name": "Subweapon Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Viy's Room",
+		"parent": "Mother Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 675,
+				"y": 2250
+			},
+			{
+				"map": "world",
+				"x": 2150,
+				"y": 1852
+			}
+		],
+		"sections": [
+			{
+				"name": "Katana Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Ellmac's Room",
+		"parent": "Mother Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 3150,
+				"y": 590
+			},
+			{
+				"map": "world",
+				"x": 2492,
+				"y": 1617
+			}
+		],
+		"sections": [
+			{
+				"name": "Pillar Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Sakit's Room",
+		"parent": "Mother Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 720,
+				"y": 820
+			},
+			{
+				"map": "world",
+				"x": 2149,
+				"y": 1662
+			}
+		],
+		"sections": [
+			{
+				"name": "Curse Chest",
+				"item_count": 1,
+				"access_rules": [
+					"seal_mother_spike"
+				]
+			}
+		]
+	},
+	{
+		"name": "Sakit's Room",
+		"parent": "Mother Main",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 1600,
+				"y": 905
+			},
+			{
+				"map": "world",
+				"x": 2278,
+				"y": 1662
+			}
+		],
+		"sections": [
+			{
+				"name": "Four Seals Chest",
+				"item_count": 1,
+				"access_rules": [
+					"seal_mother_quad1,seal_mother_quad2,seal_mother_quad3,seal_mother_quad4"
+				]
+			}
+		]
+	},
+	{
+		"name": "East Treasury",
+		"parent": "Mother East",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 3410,
+				"y": 1385
+			},
+			{
+				"map": "world",
+				"x": 2528,
+				"y": 1726
+			}
+		],
+		"sections": [
+			{
+				"name": "Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "West Treasury",
+		"parent": "Mother West",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 585,
+				"y": 1220
+			},
+			{
+				"map": "world",
+				"x": 2134,
+				"y": 1705
+			}
+		],
+		"sections": [
+			{
+				"name": "Map Chest",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+	{
+		"name": "Draucet's Shop",
+		"parent": "Hell Temple",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "hell_temple",
+				"x": 1836,
+				"y": 2000
+			},
+			{
+				"map": "world",
+				"x": 2940,
+				"y": 1481
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"access_rules": [],
+				"visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Draucet's Gift",
+		"parent": "Hell Temple",
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "hell_temple",
+				"x": 1600,
+				"y": 5060
+			},
+			{
+				"map": "world",
+				"x": 2906,
+				"y": 1907
+			}
+		],
+		"sections": [
+			{
+				"name": "Tablet",
+				"item_count": 1,
+				"access_rules": []
+			}
+		]
+	},
+
+	//TODO: Review this usage
+	{
+		"name": "InfernoW1",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2630,
+				"y": 2330
+			},
+			{
+				"map": "world",
+				"x": 1130,
+				"y": 531
+			}
+		],
+		"sections": [
+			{
+				"name": "Vanilla Inferno Lava",
+				"access_rules": [
+					"{}"
+				],
+				"hosted_item": "TransitionInfernoW1",
+				"item_count": 0
+			}
+		]
+	},
+	{
+		"name": "GoddessW1",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 560,
+				"y": 550
+			},
+			{
+				"map": "world",
+				"x": 3529,
+				"y": 60
+			}
+		],
+		"sections": [
+			{
+				"name": "Vanilla Goddess Warp landing",
+				"access_rules": [
+					"{}"
+				],
+				"hosted_item": "TransitionGoddessW1",
+				"item_count": 0
+			}
+		]
+	}
+]

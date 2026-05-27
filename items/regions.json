@@ -1,0 +1,358 @@
+[
+	// Surface
+	{
+		"name": "Surface Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_surface"
+	},
+	{
+		"name": "Surface Tunnel",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_surface_tunnel"
+	},
+	// Gate of Guidance
+	{
+		"name": "Guidance Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_guidance"
+	},
+	{
+		"name": "Guidance Ruin Door",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_guidance_door"
+	},
+	// Mausoleum of Giants
+	{
+		"name": "Mausoleum Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_mausoleum"
+	},
+	// Temple of the Sun
+	{
+		"name": "Sun Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_sun"
+	},
+	{
+		"name": "Sun Buer",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_sun_buer"
+	},
+	{
+		"name": "Sun Sphinx",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_sun_sphinx"
+	},
+	{
+		"name": "Sun East",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_sun_east"
+	},
+	// Spring in the Sky
+	{
+		"name": "Sky Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_sky"
+	},
+	{
+		"name": "Sky Waterfall",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_sky_waterfall"
+	},
+	// Inferno Cavern
+	{
+		"name": "Inferno Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_inferno"
+	},
+	{
+		"name": "Inferno Boss",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_inferno_boss"
+	},
+	{
+		"name": "Inferno Spikes",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_inferno_spikes"
+	},
+	// Chamber of Extinction
+	{
+		"name": "Extinction Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_extinction"
+	},
+	{
+		"name": "Extinction Northwest",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_extinction_northwest"
+	},
+	{
+		"name": "Extinction Boss",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_extinction_boss"
+	},
+	{
+		"name": "Extinction Magatama",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_extinction_magatama"
+	},
+	// Twin Labyrinths
+	{
+		"name": "Twin Lower",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_twin_lower"
+	},
+	{
+		"name": "Twin Maze",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_twin_maze"
+	},
+	{
+		"name": "Twin Poison",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_twin_poison"
+	},
+	{
+		"name": "Twin Upper Left",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_twin_upleft"
+	},
+	{
+		"name": "Twin Upper Right",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_twin_upright"
+	},
+	// Endless Corridor
+	{
+		"name": "Endless Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_endless"
+	},
+	{
+		"name": "Endless Second",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_endless_second"
+	},
+	{
+		"name": "Endless Bottom",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_endless_bottom"
+	},
+	// Gate of Time
+	{
+		"name": "Time Mausoleum",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_time_mausoleum"
+	},
+	{
+		"name": "Time Guidance",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_time_guidance"
+	},
+	{
+		"name": "Time Surface",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_time_surface"
+	},
+	// Gate of Illusion
+	{
+		"name": "Illusion Lower",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_illusion_lower"
+	},
+	{
+		"name": "Illusion Middle",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_illusion_middle"
+	},
+	{
+		"name": "Illusion Ruin",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_illusion_ruin"
+	},
+	// Graveyard of the Giants
+	{
+		"name": "Graveyard Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_graveyard"
+	},
+	{
+		"name": "Graveyard East",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_graveyard_east"
+	},
+	// Temple of the Moonlight
+	{
+		"name": "Moonlight Pyramid",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_moonlight"
+	},
+	{
+		"name": "Moonlight Upper",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_moonlight_upper"
+	},
+	{
+		"name": "Moonlight Lower",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_moonlight_upper"
+	},
+	{
+		"name": "Moonlight East",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_moonlight_east"
+	},
+	// Tower of the Goddess
+	{
+		"name": "Goddess Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_goddess"
+	},
+	// Tower of Ruin
+	{
+		"name": "Ruin Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_ruin"
+	},
+	{
+		"name": "Ruin Basement",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_ruin_basement"
+	},
+	{
+		"name": "Ruin Medicine",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_ruin_medicine"
+	},
+	{
+		"name": "Ruin Trio",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_ruin_trio"
+	},
+	{
+		"name": "Ruin Pyramid",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_ruin_pyramid"
+	},
+	// Chamber of Birth
+	{
+		"name": "Birth West",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_birth_west"
+	},
+	{
+		"name": "Birth Skanda",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_birth_skanda"
+	},
+	{
+		"name": "Birth Bottom",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_birth_bottom"
+	},
+	{
+		"name": "Birth Northeast",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_birth_northeast"
+	},
+	// Dimensional Corridor
+	{
+		"name": "Dimensional Lower",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_dimension_lower"
+	},
+	{
+		"name": "Dimensional Upper",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_dimension_upper"
+	},
+	// Shrine of the Mother
+	{
+		"name": "Mother Main",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_mother"
+	},
+	{
+		"name": "Mother Lower",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_mother_lower"
+	},
+	{
+		"name": "Mother West",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_mother_west"
+	},
+	{
+		"name": "Mother East",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_mother_east"
+	},
+	{
+		"name": "True Mother",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_mother_true"
+	},
+	// Hell Temple
+	{
+		"name": "Hell Temple",
+		"type": "toggle",
+		"img": "images/misc/gomode.png",
+		"codes": "reg_hell"
+	}
+
+]

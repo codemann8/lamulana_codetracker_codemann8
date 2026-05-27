@@ -1,0 +1,727 @@
+{
+	"search_maps": {
+		"type": "map",
+		"maps": ["world"]
+	},
+	"start_location_view": {
+		"type": "viewbox",
+		"background": "#80000000",
+		"content": [
+			{
+				"type": "item",
+				"margin": "285,60,1616,1200",
+				"item": "start_surface_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "835,110,1066,1150",
+				"item": "start_guidance_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "1378,115,523,1145",
+				"item": "start_mausoleum_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "163,312,1738,948",
+				"item": "start_sun_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "660,740,1241,520",
+				"item": "start_sky_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "1362,785,539,475",
+				"item": "start_inferno_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "210,620,1691,640",
+				"item": "start_extinction_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "725,1155,1176,105",
+				"item": "start_endless_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "125,1105,1776,155",
+				"item": "start_twinfront_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "1000,360,901,900",
+				"item": "start_illusion_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "1393,445,408,815",
+				"item": "start_graveyard_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "570,395,1331,865",
+				"item": "start_moonlight_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "992,755,909,505",
+				"item": "start_goddess_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "1772,635,129,625",
+				"item": "start_ruin_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "159,895,1742,365",
+				"item": "start_birth_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "1095,1140,806,120",
+				"item": "start_dimension_item",
+				"width": 240,
+				"height": 80
+			},
+			{
+				"type": "item",
+				"margin": "286,1240,1615,20",
+				"item": "start_twinback_item",
+				"width": 240,
+				"height": 80
+			}
+		]
+	},
+	"ref_start_location_view":
+	{
+		"type": "layout",
+		"margin": 0,
+		"key": "start_location_view"
+	},
+	"map_tabs":{
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "World Map",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"h_alignment": "center",
+					"margin": "0,0,0,20",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["world"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "735,50,1366,1250",
+									"item": "seal_surface_waterfall",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "208,75,1893,1225",
+									"item": "seal_surface_hotspring",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1035,30,1066,1270",
+									"item": "seal_guidance",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "188,355,1913,945",
+									"item": "seal_sun_mulbruk",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "413,402,1688,898",
+									"item": "seal_sun_exit",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "133,372,1968,928",
+									"item": "seal_sun_shop",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "610,690,1491,610",
+									"item": "seal_sky_chest",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "780,705,1321,595",
+									"item": "seal_sky_shop",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "770,585,1331,715",
+									"item": "seal_sky_bahamut",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1512,785,589,515",
+									"item": "seal_inferno",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "360,760,1741,540",
+									"item": "seal_extinction",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "825,1065,1276,235",
+									"item": "seal_endless",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1140,360,961,940",
+									"item": "seal_illusion",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1463,495,538,805",
+									"item": "seal_graveyard",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "770,505,1331,795",
+									"item": "seal_moonlight",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "2072,555,29,745",
+									"item": "seal_ruin",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1205,970,896,330",
+									"item": "seal_dimension",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1475,1050,626,250",
+									"item": "seal_mother_quad4",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1475,1012,626,288",
+									"item": "seal_mother_quad3",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1425,1050,676,250",
+									"item": "seal_mother_quad2",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1425,1012,676,288",
+									"item": "seal_mother_quad1",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "1475,1140,626,160",
+									"item": "seal_mother_spike",
+									"width": 40
+								}
+							]
+						},
+						{
+							"type": "layout",
+							"margin": 0,
+							"key": "ref_start_location_view"
+						}
+					]
+				}
+			},
+			{
+				"title": "Surface",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "0,0,0,0",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["surface"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "1496,100,0,340",
+									"item": "seal_surface_waterfall",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "426,170,1070,270",
+									"item": "seal_surface_hotspring",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Gate of Guidance",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "0,0,0,24",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["gate_of_guidance"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "550,73,301,463",
+									"item": "seal_guidance",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Mausoleum of the Giants",
+				"content": {
+					"type": "map",
+					"margin": "0,24,0,0",
+					"maps": ["mausoleum_of_giants"]
+				}
+			},
+			{
+				"title": "Temple of Sun",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "24,24,24,0",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["temple_of_sun"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "332,278,524,258",
+									"item": "seal_sun_mulbruk",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "778,373,78,163",
+									"item": "seal_sun_exit",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "199,348,657,188",
+									"item": "seal_sun_shop",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Spring in the Sky",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "24,0,0,0",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["spring_in_the_sky"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "-35,305,630,620",
+									"item": "seal_sky_chest",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "350,325,250,595",
+									"item": "seal_sky_shop",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "305,70,295,850",
+									"item": "seal_sky_bahamut",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Inferno Cavern",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "0,24,24,0",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["inferno_cavern"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "505,193,351,343",
+									"item": "seal_inferno",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Chamber of Extinction",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "24,24,24,0",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["chamber_of_extinction"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "676,470,436,-30",
+									"item": "seal_extinction",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Twin Labyrinths",
+				"content": {
+					"type": "map",
+					"margin": "0,24,0,24",
+					"maps": ["twin_labyrinths"]
+				}
+			},
+			{
+				"title": "Endless Corridor",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "24,0,0,24",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["endless_corridor"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "288,15,312,425",
+									"item": "seal_endless",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Gate of Time",
+				"content": {
+					"type": "map",
+					"margin": "24,0,0,0",
+					"maps": ["gate_of_time"]
+				}
+			},
+			{
+				"title": "Gate of Illusion",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "0,0,0,24",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["gate_of_illusion"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "505,203,351,333",
+									"item": "seal_illusion",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Graveyard of the Giants",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "0,24,0,0",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["graveyard_of_giants"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "355,303,501,233",
+									"item": "seal_graveyard",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Temple of Moonlight",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "0,24,0,0",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["temple_of_moonlight"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "508,470,220,66",
+									"item": "seal_moonlight",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Tower of the Goddess",
+				"content": {
+					"type": "map",
+					"maps": ["tower_of_the_goddess"]
+				}
+			},
+			{
+				"title": "Tower of Ruin",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "0,0,24,0",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["tower_of_ruin"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "886,5,-30,531",
+									"-mapdim": "4480x2880:0.20",
+									"item": "seal_ruin",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Chamber of Birth",
+				"content": {
+					"type": "map",
+					"margin": "0,24,0,0",
+					"maps": ["chamber_of_birth"]
+				}
+			},
+			{
+				"title": "Dimensional Corridor",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": 0,
+					"content": [
+						{
+							"type": "map",
+							"maps": ["dimensional_corridor"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "220,20,252,612",
+									"-mapdim": "2560x3360:0.20",
+									"item": "seal_dimension",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Shrine of the Mother",
+				"content": {
+					"type": "container",
+					"v_alignment": "top",
+					"margin": "0,24,0,24",
+					"content": [
+						{
+							"type": "map",
+							"maps": ["shrine_of_the_mother"]
+						},
+						{
+							"type": "viewbox",
+							"content": [
+								{
+									"type": "item",
+									"margin": "208,186,520,350",
+									"item": "seal_mother_spike",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "273,101,455,435",
+									"item": "seal_mother_quad1",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "273,141,455,395",
+									"item": "seal_mother_quad2",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "330,101,398,435",
+									"item": "seal_mother_quad3",
+									"width": 40
+								},
+								{
+									"type": "item",
+									"margin": "330,141,398,395",
+									"item": "seal_mother_quad4",
+									"width": 40
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"title": "Hell Temple",
+				"content": {
+					"type": "map",
+					"margin": 0,
+					"maps": ["hell_temple"]
+				}
+			}
+		]
+	}
+}

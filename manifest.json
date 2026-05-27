@@ -1,0 +1,15 @@
+﻿{
+	"name": "La-Mulana Remake Randomizer",
+	"game_name": "La Mulana",
+	"package_version": "1.0.0",
+	"package_uid": "la_mulana_codetracker",
+	"author": "codemann8",
+	"variants": {
+    "standard": {
+      "display_name": "Map Tracker"
+    },
+    "items_only": {
+      "display_name": "Item Only Tracker"
+    }
+  }
+}

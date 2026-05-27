@@ -1,0 +1,2601 @@
+﻿[
+	{
+		"name": "Surface To Guidance Gate",
+		"short_name": "Surface To Guidance",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 5814,
+				"y": 2244,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 820,
+				"y": 315,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_surface_r1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Surface To Inferno Gate",
+		"short_name": "Surface To Inferno",
+		"parent": "Surface Tunnel",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 5575,
+				"y": 1490,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 781,
+				"y": 215,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_surface_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Surface To Extinction Gate",
+		"short_name": "Surface To Extinction",
+		"parent": "Surface Tunnel",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 6225,
+				"y": 1490,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 870,
+				"y": 215,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_surface_d2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Guidance To Surface Gate",
+		"short_name": "Guidance To Surface",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 1225,
+				"y": 325,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1296,
+				"y": 45,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_guidance_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Guidance To Sky Gate",
+		"short_name": "Guidance To Sky",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 4390,
+				"y": 430,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1744,
+				"y": 51,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_guidance_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Guidance To Mausoleum Gate",
+		"short_name": "Guidance To Mausoleum",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 75,
+				"y": 2925,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1154,
+				"y": 417,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_guidance_d2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Guidance To Sun Gate",
+		"short_name": "Guidance To Sun",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 2475,
+				"y": 2445,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1480,
+				"y": 350,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_guidance_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mausoleum To Endless Gate",
+		"short_name": "Mausoleum To Endless",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 580,
+				"y": 2250,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1892,
+				"y": 350,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_mausoleum_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mausoleum To Guidance Gate",
+		"short_name": "Mausoleum To Guidance",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 710,
+				"y": -30,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1923,
+				"y": 24,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_mausoleum_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mausoleum To Twin Gate",
+		"short_name": "Mausoleum To Twin",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 4980,
+				"y": 1960,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2510,
+				"y": 323,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_mausoleum_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Sun to Inferno Gate",
+		"short_name": "Sun to Inferno",
+		"parent": "Sun Buer",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": -50,
+				"y": 645,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 39,
+				"y": 400,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_sun_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Sun to Guidance Gate",
+		"short_name": "Sun to Guidance",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 1200,
+				"y": -40,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 222,
+				"y": 294,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_sun_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Sun To Extinction Top Gate",
+		"short_name": "Sun To Extinction Top",
+		"parent": "Sun East",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 4520,
+				"y": 1515,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 696,
+				"y": 518,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_sun_r1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Sun To Extinction Bottom Gate",
+		"short_name": "Sun To Extinction Bottom",
+		"parent": "Sun East",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 4520,
+				"y": 1690,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 696,
+				"y": 553,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [
+					"seal_sun_exit,todo_skywater,scalesphere"
+				],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_sun_r2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Sky to Guidance Gate",
+		"short_name": "Sky to Guidance",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 545,
+				"y": 2910,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 983,
+				"y": 1245,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_spring_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Inferno to Twin Gate",
+		"short_name": "Inferno to Twin",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2640,
+				"y": -55,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2251,
+				"y": 1001,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_inferno_r1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Inferno To Surface Gate",
+		"short_name": "Inferno To Surface",
+		"parent": "Inferno Spikes",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 1735,
+				"y": -55,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2120,
+				"y": 1001,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_inferno_u2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Inferno to Sun Gate",
+		"short_name": "Inferno to Sun",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 4525,
+				"y": 655,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2518,
+				"y": 1108,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_inferno_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Extinction To Sun Top Gate",
+		"short_name": "Extinction To Sun Top",
+		"parent": "Extinction Northwest",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": -55,
+				"y": 565,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 39,
+				"y": 857,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_extinction_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Extinction To Sun Bottom Gate",
+		"short_name": "Extinction To Sun Bottom",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": -55,
+				"y": 725,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 39,
+				"y": 892,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_extinction_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Extinction To Mother Gate",
+		"short_name": "Extinction To Mother",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 4795,
+				"y": 1870,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 725,
+				"y": 1035,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_extinction_l2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Extinction To Surface Gate",
+		"short_name": "Extinction To Surface",
+		"parent": "Extinction Magatama",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 3660,
+				"y": -55,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 566,
+				"y": 766,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_extinction_u2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Extinction To Inferno Gate",
+		"short_name": "Extinction To Inferno",
+		"parent": "Extinction Boss",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 4540,
+				"y": 430,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 689,
+				"y": 833,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_extinction_u3",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Twin To Inferno Gate",
+		"short_name": "Twin To Inferno",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 715,
+				"y": 2450,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 110,
+				"y": 1954,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_twin_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Twin To Moonlight Gate",
+		"short_name": "Twin To Moonlight",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 5675,
+				"y": 2450,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 785,
+				"y": 1954,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_twin_d2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Twin To Mausoleum Gate",
+		"short_name": "Twin To Mausoleum",
+		"parent": "Twin Maze",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 495,
+				"y": 440,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 59,
+				"y": 1656,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_twin_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Twin To Mother Gate",
+		"short_name": "Twin To Mother",
+		"parent": "Twin Upper Right",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 4160,
+				"y": -55,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 584,
+				"y": 1588,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_twin_u3",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Twin To Dimension Gate",
+		"short_name": "Twin To Dimension",
+		"parent": "Twin Upper Right",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 5255,
+				"y": -55,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 736,
+				"y": 1588,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_twin_u2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Endless To Mausoleum Gate",
+		"short_name": "Endless To Mausoleum",
+		"parent": "Endless Main",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 2610,
+				"y": 330,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1386,
+				"y": 1633,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_endless_r1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Endless To Endless Gate",
+		"short_name": "Endless To Endless",
+		"parent": "Endless Main",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": -55,
+				"y": 330,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1000,
+				"y": 1638,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_endless_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Endless To Mother East Gate",
+		"short_name": "Endless To Mother East",
+		"parent": "Endless Second",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 2975,
+				"y": 430,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1441,
+				"y": 1660,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_endless_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Endless To Mother Top Gate",
+		"short_name": "Endless To Mother Top",
+		"parent": "Endless Bottom",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 1080,
+				"y": 2435,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1169,
+				"y": 1954,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_endless_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Time To Goddess Gate",
+		"short_name": "Time To Goddess",
+		"parent": "Time Mausoleum",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "gate_of_time",
+				"x": 4330,
+				"y": 4840,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 3101,
+				"y": 721,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_retromausoleum_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Time Mausoleum To Time Guidance Gate",
+		"short_name": "Time Mausoleum To Time Guidance",
+		"parent": "Time Mausoleum",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "gate_of_time",
+				"x": -55,
+				"y": 2955,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2488,
+				"y": 455,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_retromausoleum_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Time Guidance To Time Mausoleum Gate",
+		"short_name": "Time Guidance To Time Mausoleum",
+		"parent": "Time Guidance",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "gate_of_time",
+				"x": -55,
+				"y": 2800,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2488,
+				"y": 411,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_retroguidance_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Time Guidance To Time Surface Gate",
+		"short_name": "Time Guidance To Time Surface",
+		"parent": "Time Guidance",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "gate_of_time",
+				"x": 1375,
+				"y": 500,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2706,
+				"y": 115,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_retroguidance_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Time Surface To Time Guidance Gate",
+		"short_name": "Time Surface To Time Guidance",
+		"parent": "Time Surface",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "gate_of_time",
+				"x": 1180,
+				"y": 500,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2658,
+				"y": 115,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_retrosurface_r1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Illusion To Goddess Gate",
+		"short_name": "Illusion To Goddess",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 3885,
+				"y": 650,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1875,
+				"y": 490,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_illusion_r1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Illusion To Ruin Gate",
+		"short_name": "Illusion To Ruin",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 2610,
+				"y": 1370,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1696,
+				"y": 595,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_illusion_r2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Illusion To Graveyard Gate",
+		"short_name": "Illusion To Graveyard",
+		"parent": "Illusion Lower",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 1355,
+				"y": 2450,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1522,
+				"y": 750,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_illusion_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Illusion To Moonlight Gate",
+		"short_name": "Illusion To Moonlight",
+		"parent": "Illusion Lower",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 3975,
+				"y": 2920,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1880,
+				"y": 817,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_illusion_d2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Graveyard To Ruin Gate",
+		"short_name": "Graveyard To Ruin",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 590,
+				"y": 2090,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2082,
+				"y": 799,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_graveyard_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Graveyard To Illusion Gate",
+		"short_name": "Graveyard To Illusion",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 719,
+				"y": -55,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2093,
+				"y": 506,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_graveyard_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Graveyard To Goddess Gate",
+		"short_name": "Graveyard To Goddess",
+		"parent": "Graveyard East",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 4395,
+				"y": 1390,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2618,
+				"y": 692,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_graveyard_u2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Graveyard To Moonlight Gate",
+		"short_name": "Graveyard To Moonlight",
+		"parent": "Graveyard East",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 2605,
+				"y": 725,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2381,
+				"y": 608,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_graveyard_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Graveyard To Birth Gate",
+		"short_name": "Graveyard To Birth",
+		"parent": "Graveyard East",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 3083,
+				"y": 2445,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2434,
+				"y": 857,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_graveyard_r1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Moonlight To Graveyard Gate",
+		"short_name": "Moonlight To Graveyard",
+		"parent": "Moonlight Lower",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 595,
+				"y": 2165,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 824,
+				"y": 705,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_moonlight_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Moonlight To Illusion Gate",
+		"short_name": "Moonlight To Illusion",
+		"parent": "Moonlight Upper",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 775,
+				"y": -55,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 859,
+				"y": 388,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_moonlight_u2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Moonlight To Twin Gate",
+		"short_name": "Moonlight To Twin",
+		"parent": "Moonlight Upper",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 2475,
+				"y": 435,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1087,
+				"y": 454,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_moonlight_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Goddess To Illusion Gate",
+		"short_name": "Goddess To Illusion",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 1225,
+				"y": 170,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1598,
+				"y": 934,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_goddess_l2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Goddess To Ruin Gate",
+		"short_name": "Goddess To Ruin",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 585,
+				"y": 3210,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1508,
+				"y": 1360,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_goddess_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Goddess To Birth Gate",
+		"short_name": "Goddess To Birth",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 95,
+				"y": 435,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1459,
+				"y": 963,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_goddess_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Goddess To Graveyard Gate",
+		"short_name": "Goddess To Graveyard",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 3110,
+				"y": 525,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1862,
+				"y": 993,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_goddess_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Ruin To Illusion Gate",
+		"short_name": "Ruin To Illusion",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": -55,
+				"y": 1365,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2420,
+				"y": 991,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_ruin_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Ruin To Goddess Gate",
+		"short_name": "Ruin To Goddess",
+		"parent": "Ruin Medicine",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 4535,
+				"y": 810,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 3077,
+				"y": 923,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_ruin_r1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Ruin To Graveyard Gate",
+		"short_name": "Ruin To Graveyard",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 4535,
+				"y": 2090,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 3077,
+				"y": 1108,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_ruin_r2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Birth To Graveyard Gate",
+		"short_name": "Birth To Graveyard",
+		"parent": "Birth Northeast",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 2435,
+				"y": -55,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 336,
+				"y": 1106,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_birth_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Birth To Skanda Gate",
+		"short_name": "Birth To Skanda",
+		"parent": "Birth Skanda",
+		"chest_unopened_img": "images/objects/transition-left.png",
+		"chest_opened_img": "images/objects/transition-left.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 4435,
+				"y": 1765,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 611,
+				"y": 1369,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_left_grid",
+				"hosted_item": "tran_birth_r1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Birth To Totem Gate",
+		"short_name": "Birth To Totem",
+		"parent": "Birth Northeast",
+		"chest_unopened_img": "images/objects/transition-right.png",
+		"chest_opened_img": "images/objects/transition-right.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 3890,
+				"y": 2255,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 552,
+				"y": 1431,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_right_grid",
+				"hosted_item": "tran_birth_l1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Birth To Goddess Gate",
+		"short_name": "Birth To Goddess",
+		"parent": "Birth West",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 95,
+				"y": 1490,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 23,
+				"y": 1338,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_birth_d1",
+				"item_count": 1
+			}
+		]
+	},
+	//TODO: Remove this? v
+	{
+		"name": "Dimension To Twin Gate",
+		"short_name": "Dimension To Twin",
+		"parent": "Dimensional Lower",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 730,
+				"y": 3400,
+				"size": 120
+			},
+			{
+				"map": "world",
+				"x": 1702,
+				"y": 1954,
+				"size": 30
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_dimensional_d1",
+				"item_count": 0
+			}
+		]
+	},
+	{
+		"name": "Mother To Endless Bottom Gate",
+		"short_name": "Mother To Endless Bottom",
+		"parent": "Mother Main",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 1715,
+				"y": -55,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2295,
+				"y": 1521,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_shrine_u1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mother To Extinction Gate",
+		"short_name": "Mother To Extinction",
+		"parent": "Mother Lower",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 2875,
+				"y": 2920,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2456,
+				"y": 1954,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_shrine_d1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mother To Endless Middle Gate",
+		"short_name": "Mother To Endless Middle",
+		"parent": "Mother East",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 3515,
+				"y": 1480,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2546,
+				"y": 1754,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_shrine_d2",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mother To Twin Gate",
+		"short_name": "Mother To Twin",
+		"parent": "Mother West",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 315,
+				"y": 1480,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2098,
+				"y": 1754,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": [],
+				"visibility_rules": [
+					"gate_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_shrine_d3",
+				"item_count": 1
+			}
+		]
+	}
+]

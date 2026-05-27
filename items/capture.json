@@ -1,0 +1,830 @@
+[
+    // Regions
+    {
+        "name": "Surface",
+        "type": "static",
+        "img": "images/capture/regions/surface.png",
+        "capturable": true,
+        "codes": "cap_surface"
+    },
+    {
+        "name": "Surface",
+        "type": "static",
+        "img": "images/capture/regions/surface-d.png",
+        "capturable": true,
+        "codes": "cap_surface_d"
+    },
+    {
+        "name": "Surface",
+        "type": "static",
+        "img": "images/capture/regions/surface-r.png",
+        "capturable": true,
+        "codes": "cap_surface_r"
+    },
+    {
+        "name": "Gate of Guidance",
+        "type": "static",
+        "img": "images/capture/regions/guidance.png",
+        "capturable": true,
+        "codes": "cap_guidance"
+    },
+    {
+        "name": "Gate of Guidance",
+        "type": "static",
+        "img": "images/capture/regions/guidance-dl.png",
+        "capturable": true,
+        "codes": "cap_guidance_dl"
+    },
+    {
+        "name": "Gate of Guidance",
+        "type": "static",
+        "img": "images/capture/regions/guidance-dr.png",
+        "capturable": true,
+        "codes": "cap_guidance_dr"
+    },
+    {
+        "name": "Gate of Guidance",
+        "type": "static",
+        "img": "images/capture/regions/guidance-ul.png",
+        "capturable": true,
+        "codes": "cap_guidance_ul"
+    },
+    {
+        "name": "Gate of Guidance",
+        "type": "static",
+        "img": "images/capture/regions/guidance-ur.png",
+        "capturable": true,
+        "codes": "cap_guidance_ur"
+    },
+    {
+        "name": "Mausoleum of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/mausoleum.png",
+        "capturable": true,
+        "codes": "cap_mausoleum"
+    },
+    {
+        "name": "Mausoleum of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/mausoleum-l.png",
+        "capturable": true,
+        "codes": "cap_mausoleum_l"
+    },
+    {
+        "name": "Mausoleum of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/mausoleum-r.png",
+        "capturable": true,
+        "codes": "cap_mausoleum_r"
+    },
+    {
+        "name": "Mausoleum of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/mausoleum-ul.png",
+        "capturable": true,
+        "codes": "cap_mausoleum_ul"
+    },
+    {
+        "name": "Temple of the Sun",
+        "type": "static",
+        "img": "images/capture/regions/sun.png",
+        "capturable": true,
+        "codes": "cap_sun"
+    },
+    {
+        "name": "Temple of the Sun",
+        "type": "static",
+        "img": "images/capture/regions/sun-d.png",
+        "capturable": true,
+        "codes": "cap_sun_d"
+    },
+    {
+        "name": "Temple of the Sun",
+        "type": "static",
+        "img": "images/capture/regions/sun-l.png",
+        "capturable": true,
+        "codes": "cap_sun_l"
+    },
+    {
+        "name": "Temple of the Sun",
+        "type": "static",
+        "img": "images/capture/regions/sun-r.png",
+        "capturable": true,
+        "codes": "cap_sun_r"
+    },
+    {
+        "name": "Temple of the Sun",
+        "type": "static",
+        "img": "images/capture/regions/sun-r2.png",
+        "capturable": true,
+        "codes": "cap_sun_r2"
+    },
+    {
+        "name": "Temple of the Sun",
+        "type": "static",
+        "img": "images/capture/regions/sun-u.png",
+        "capturable": true,
+        "codes": "cap_sun_u"
+    },
+    {
+        "name": "Temple of the Sun",
+        "type": "static",
+        "img": "images/capture/regions/sun-ul.png",
+        "capturable": true,
+        "codes": "cap_sun_ul"
+    },
+    {
+        "name": "Spring in the Sky",
+        "type": "static",
+        "img": "images/capture/regions/sky.png",
+        "capturable": true,
+        "codes": "cap_sky"
+    },
+    {
+        "name": "Inferno Cavern",
+        "type": "static",
+        "img": "images/capture/regions/inferno.png",
+        "capturable": true,
+        "codes": "cap_inferno"
+    },
+    {
+        "name": "Inferno Cavern",
+        "type": "static",
+        "img": "images/capture/regions/inferno-d.png",
+        "capturable": true,
+        "codes": "cap_inferno_d"
+    },
+    {
+        "name": "Inferno Cavern",
+        "type": "static",
+        "img": "images/capture/regions/inferno-r.png",
+        "capturable": true,
+        "codes": "cap_inferno_r"
+    },
+    {
+        "name": "Inferno Cavern",
+        "type": "static",
+        "img": "images/capture/regions/inferno-u.png",
+        "capturable": true,
+        "codes": "cap_inferno_u"
+    },
+    {
+        "name": "Inferno Cavern",
+        "type": "static",
+        "img": "images/capture/regions/inferno-ul.png",
+        "capturable": true,
+        "codes": "cap_inferno_ul"
+    },
+    {
+        "name": "Inferno Cavern",
+        "type": "static",
+        "img": "images/capture/regions/inferno-ur.png",
+        "capturable": true,
+        "codes": "cap_inferno_ur"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction.png",
+        "capturable": true,
+        "codes": "cap_extinction"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction-d.png",
+        "capturable": true,
+        "codes": "cap_extinction_d"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction-dr.png",
+        "capturable": true,
+        "codes": "cap_extinction_dr"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction-l.png",
+        "capturable": true,
+        "codes": "cap_extinction_l"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction-l2.png",
+        "capturable": true,
+        "codes": "cap_extinction_l2"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction-u.png",
+        "capturable": true,
+        "codes": "cap_extinction_u"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction-u2.png",
+        "capturable": true,
+        "codes": "cap_extinction_u2"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction-u3.png",
+        "capturable": true,
+        "codes": "cap_extinction_u3"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction-ul.png",
+        "capturable": true,
+        "codes": "cap_extinction_ul"
+    },
+    {
+        "name": "Chamber of Extinction",
+        "type": "static",
+        "img": "images/capture/regions/extinction-ur.png",
+        "capturable": true,
+        "codes": "cap_extinction_ur"
+    },
+    {
+        "name": "Twin Labyrinths",
+        "type": "static",
+        "img": "images/capture/regions/twin.png",
+        "capturable": true,
+        "codes": "cap_twin"
+    },
+    {
+        "name": "Twin Labyrinths",
+        "type": "static",
+        "img": "images/capture/regions/twin-dl.png",
+        "capturable": true,
+        "codes": "cap_twin_dl"
+    },
+    {
+        "name": "Twin Labyrinths",
+        "type": "static",
+        "img": "images/capture/regions/twin-dr.png",
+        "capturable": true,
+        "codes": "cap_twin_dr"
+    },
+    {
+        "name": "Twin Labyrinths",
+        "type": "static",
+        "img": "images/capture/regions/twin-u.png",
+        "capturable": true,
+        "codes": "cap_twin_u"
+    },
+    {
+        "name": "Twin Labyrinths",
+        "type": "static",
+        "img": "images/capture/regions/twin-ul.png",
+        "capturable": true,
+        "codes": "cap_twin_ul"
+    },
+    {
+        "name": "Twin Labyrinths",
+        "type": "static",
+        "img": "images/capture/regions/twin-ur.png",
+        "capturable": true,
+        "codes": "cap_twin_ur"
+    },
+    {
+        "name": "Endless Corridor",
+        "type": "static",
+        "img": "images/capture/regions/endless.png",
+        "capturable": true,
+        "codes": "cap_endless"
+    },
+    {
+        "name": "Endless Corridor",
+        "type": "static",
+        "img": "images/capture/regions/endless-d.png",
+        "capturable": true,
+        "codes": "cap_endless_d"
+    },
+    {
+        "name": "Endless Corridor",
+        "type": "static",
+        "img": "images/capture/regions/endless-u.png",
+        "capturable": true,
+        "codes": "cap_endless_u"
+    },
+    {
+        "name": "Shrine of the Mother",
+        "type": "static",
+        "img": "images/capture/regions/mother.png",
+        "capturable": true,
+        "codes": "cap_mother"
+    },
+    {
+        "name": "Shrine of the Mother",
+        "type": "static",
+        "img": "images/capture/regions/mother-d.png",
+        "capturable": true,
+        "codes": "cap_mother_d"
+    },
+    {
+        "name": "Shrine of the Mother",
+        "type": "static",
+        "img": "images/capture/regions/mother-dr.png",
+        "capturable": true,
+        "codes": "cap_mother_dr"
+    },
+    {
+        "name": "Shrine of the Mother",
+        "type": "static",
+        "img": "images/capture/regions/mother-l.png",
+        "capturable": true,
+        "codes": "cap_mother_l"
+    },
+    {
+        "name": "Shrine of the Mother",
+        "type": "static",
+        "img": "images/capture/regions/mother-r.png",
+        "capturable": true,
+        "codes": "cap_mother_r"
+    },
+    {
+        "name": "Shrine of the Mother",
+        "type": "static",
+        "img": "images/capture/regions/mother-u.png",
+        "capturable": true,
+        "codes": "cap_mother_u"
+    },
+    {
+        "name": "Gate of Illusion",
+        "type": "static",
+        "img": "images/capture/regions/illusion.png",
+        "capturable": true,
+        "codes": "cap_illusion"
+    },
+    {
+        "name": "Gate of Illusion",
+        "type": "static",
+        "img": "images/capture/regions/illusion-dl.png",
+        "capturable": true,
+        "codes": "cap_illusion_dl"
+    },
+    {
+        "name": "Gate of Illusion",
+        "type": "static",
+        "img": "images/capture/regions/illusion-dr.png",
+        "capturable": true,
+        "codes": "cap_illusion_dr"
+    },
+    {
+        "name": "Gate of Illusion",
+        "type": "static",
+        "img": "images/capture/regions/illusion-ul.png",
+        "capturable": true,
+        "codes": "cap_illusion_ul"
+    },
+    {
+        "name": "Gate of Illusion",
+        "type": "static",
+        "img": "images/capture/regions/illusion-ur.png",
+        "capturable": true,
+        "codes": "cap_illusion_ur"
+    },
+    {
+        "name": "Graveyard of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/graveyard.png",
+        "capturable": true,
+        "codes": "cap_graveyard"
+    },
+    {
+        "name": "Graveyard of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/graveyard-dl.png",
+        "capturable": true,
+        "codes": "cap_graveyard_dl"
+    },
+    {
+        "name": "Graveyard of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/graveyard-dr.png",
+        "capturable": true,
+        "codes": "cap_graveyard_dr"
+    },
+    {
+        "name": "Graveyard of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/graveyard-r.png",
+        "capturable": true,
+        "codes": "cap_graveyard_r"
+    },
+    {
+        "name": "Graveyard of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/graveyard-u.png",
+        "capturable": true,
+        "codes": "cap_graveyard_u"
+    },
+    {
+        "name": "Graveyard of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/graveyard-ul.png",
+        "capturable": true,
+        "codes": "cap_graveyard_ul"
+    },
+    {
+        "name": "Graveyard of the Giants",
+        "type": "static",
+        "img": "images/capture/regions/graveyard-ur.png",
+        "capturable": true,
+        "codes": "cap_graveyard_ur"
+    },
+    {
+        "name": "Temple of the Moonlight",
+        "type": "static",
+        "img": "images/capture/regions/moonlight.png",
+        "capturable": true,
+        "codes": "cap_moonlight"
+    },
+    {
+        "name": "Temple of the Moonlight",
+        "type": "static",
+        "img": "images/capture/regions/moonlight-dl.png",
+        "capturable": true,
+        "codes": "cap_moonlight_dl"
+    },
+    {
+        "name": "Temple of the Moonlight",
+        "type": "static",
+        "img": "images/capture/regions/moonlight-u.png",
+        "capturable": true,
+        "codes": "cap_moonlight_u"
+    },
+    {
+        "name": "Temple of the Moonlight",
+        "type": "static",
+        "img": "images/capture/regions/moonlight-ul.png",
+        "capturable": true,
+        "codes": "cap_moonlight_ul"
+    },
+    {
+        "name": "Tower of the Goddess",
+        "type": "static",
+        "img": "images/capture/regions/goddess.png",
+        "capturable": true,
+        "codes": "cap_goddess"
+    },
+    {
+        "name": "Tower of the Goddess",
+        "type": "static",
+        "img": "images/capture/regions/goddess-d.png",
+        "capturable": true,
+        "codes": "cap_goddess_d"
+    },
+    {
+        "name": "Tower of the Goddess",
+        "type": "static",
+        "img": "images/capture/regions/goddess-ul.png",
+        "capturable": true,
+        "codes": "cap_goddess_ul"
+    },
+    {
+        "name": "Tower of the Goddess",
+        "type": "static",
+        "img": "images/capture/regions/goddess-ur.png",
+        "capturable": true,
+        "codes": "cap_goddess_ur"
+    },
+    {
+        "name": "Tower of Ruin",
+        "type": "static",
+        "img": "images/capture/regions/ruin.png",
+        "capturable": true,
+        "codes": "cap_ruin"
+    },
+    {
+        "name": "Tower of Ruin",
+        "type": "static",
+        "img": "images/capture/regions/ruin-d.png",
+        "capturable": true,
+        "codes": "cap_ruin_d"
+    },
+    {
+        "name": "Tower of Ruin",
+        "type": "static",
+        "img": "images/capture/regions/ruin-dr.png",
+        "capturable": true,
+        "codes": "cap_ruin_dr"
+    },
+    {
+        "name": "Tower of Ruin",
+        "type": "static",
+        "img": "images/capture/regions/ruin-l.png",
+        "capturable": true,
+        "codes": "cap_ruin_l"
+    },
+    {
+        "name": "Tower of Ruin",
+        "type": "static",
+        "img": "images/capture/regions/ruin-r.png",
+        "capturable": true,
+        "codes": "cap_ruin_r"
+    },
+    {
+        "name": "Tower of Ruin",
+        "type": "static",
+        "img": "images/capture/regions/ruin-u.png",
+        "capturable": true,
+        "codes": "cap_ruin_u"
+    },
+    {
+        "name": "Tower of Ruin",
+        "type": "static",
+        "img": "images/capture/regions/ruin-ur.png",
+        "capturable": true,
+        "codes": "cap_ruin_ur"
+    },
+    {
+        "name": "Chamber of Birth",
+        "type": "static",
+        "img": "images/capture/regions/birth.png",
+        "capturable": true,
+        "codes": "cap_birth"
+    },
+    {
+        "name": "Chamber of Birth",
+        "type": "static",
+        "img": "images/capture/regions/birth-dl.png",
+        "capturable": true,
+        "codes": "cap_birth_dl"
+    },
+    {
+        "name": "Chamber of Birth",
+        "type": "static",
+        "img": "images/capture/regions/birth-l.png",
+        "capturable": true,
+        "codes": "cap_birth_l"
+    },
+    {
+        "name": "Chamber of Birth",
+        "type": "static",
+        "img": "images/capture/regions/birth-r.png",
+        "capturable": true,
+        "codes": "cap_birth_r"
+    },
+    {
+        "name": "Chamber of Birth",
+        "type": "static",
+        "img": "images/capture/regions/birth-r2.png",
+        "capturable": true,
+        "codes": "cap_birth_r2"
+    },
+    {
+        "name": "Chamber of Birth",
+        "type": "static",
+        "img": "images/capture/regions/birth-u.png",
+        "capturable": true,
+        "codes": "cap_birth_u"
+    },
+    {
+        "name": "Chamber of Birth",
+        "type": "static",
+        "img": "images/capture/regions/birth-u2.png",
+        "capturable": true,
+        "codes": "cap_birth_u2"
+    },
+    {
+        "name": "Chamber of Birth",
+        "type": "static",
+        "img": "images/capture/regions/birth-ur.png",
+        "capturable": true,
+        "codes": "cap_birth_ur"
+    },
+    {
+        "name": "Dimensional Corridor",
+        "type": "static",
+        "img": "images/capture/regions/dimension.png",
+        "capturable": true,
+        "codes": "cap_dimension"
+    },
+    {
+        "name": "Gate of Time",
+        "type": "static",
+        "img": "images/capture/regions/time.png",
+        "capturable": true,
+        "codes": "cap_time"
+    },
+    {
+        "name": "Gate of Time",
+        "type": "static",
+        "img": "images/capture/regions/time-d.png",
+        "capturable": true,
+        "codes": "cap_time_d"
+    },
+    {
+        "name": "Gate of Time",
+        "type": "static",
+        "img": "images/capture/regions/time-dr.png",
+        "capturable": true,
+        "codes": "cap_time_dr"
+    },
+    {
+        "name": "Gate of Time",
+        "type": "static",
+        "img": "images/capture/regions/time-l.png",
+        "capturable": true,
+        "codes": "cap_time_l"
+    },
+    {
+        "name": "Gate of Time",
+        "type": "static",
+        "img": "images/capture/regions/time-u.png",
+        "capturable": true,
+        "codes": "cap_time_u"
+    },
+    {
+        "name": "Hell Temple",
+        "type": "static",
+        "img": "images/capture/regions/hell.png",
+        "capturable": true,
+        "codes": "cap_hell"
+    },
+    {
+        "name": "Hell Temple",
+        "type": "static",
+        "img": "images/capture/regions/hell-d.png",
+        "capturable": true,
+        "codes": "cap_hell_d"
+    },
+    {
+        "name": "Hell Temple",
+        "type": "static",
+        "img": "images/capture/regions/hell-u.png",
+        "capturable": true,
+        "codes": "cap_hell_u"
+    },
+    // Entrances
+    {
+        "name": "Xelpud",
+        "type": "static",
+        "img": "images/capture/entrances/xelpud.png",
+        "capturable": true,
+        "codes": "cap_npc_xelpud"
+    },
+    {
+        "name": "Mulbruk",
+        "type": "static",
+        "img": "images/capture/entrances/mulbruk.png",
+        "capturable": true,
+        "codes": "cap_npc_mulbruk"
+    },
+    {
+        "name": "Fairy Queen",
+        "type": "static",
+        "img": "images/capture/entrances/fairyqueen.png",
+        "capturable": true,
+        "codes": "cap_npc_fairyqueen"
+    },
+    {
+        "name": "Stray Fairy",
+        "type": "static",
+        "img": "images/capture/entrances/strayfairy.png",
+        "capturable": true,
+        "codes": "cap_npc_strayfairy"
+    },
+    {
+        "name": "Mr. Slushfund",
+        "type": "static",
+        "img": "images/capture/entrances/slushfund.png",
+        "capturable": true,
+        "codes": "cap_npc_slushfund"
+    },
+    {
+        "name": "Giant Mopiran",
+        "type": "static",
+        "img": "images/capture/entrances/giantmopiran.png",
+        "capturable": true,
+        "codes": "cap_npc_giantmopiran"
+    },
+    {
+        "name": "Philosopher Alsedana (Ruin Pyramid Ladder)",
+        "type": "static",
+        "img": "images/capture/entrances/philosopher-alsedana.png",
+        "capturable": true,
+        "codes": "cap_philosopher_alsedana"
+    },
+    {
+        "name": "Philosopher Samaranta (Goddess Ladder)",
+        "type": "static",
+        "img": "images/capture/entrances/philosopher-samaranta.png",
+        "capturable": true,
+        "codes": "cap_philosopher_samaranta"
+    },
+    {
+        "name": "Philosopher Giltoriyo (Endless Ladder)",
+        "type": "static",
+        "img": "images/capture/entrances/philosopher-giltoriyo.png",
+        "capturable": true,
+        "codes": "cap_philosopher_giltoriyo"
+    },
+    {
+        "name": "Philosopher Fobos (Dimensional Tablets)",
+        "type": "static",
+        "img": "images/capture/entrances/philosopher-fobos.png",
+        "capturable": true,
+        "codes": "cap_philosopher_fobos"
+    },
+    {
+        "name": "Shop",
+        "type": "static",
+        "img": "images/capture/entrances/shop.png",
+        "capturable": true,
+        "codes": "cap_shop"
+    },
+    {
+        "name": "Shop (Starred)",
+        "type": "static",
+        "img": "images/capture/entrances/shop-star.png",
+        "capturable": true,
+        "codes": "cap_shop_star"
+    },
+    {
+        "name": "Nebur's Shop",
+        "type": "static",
+        "img": "images/capture/entrances/shop-laptop.png",
+        "capturable": true,
+        "codes": "cap_shop_nebur"
+    },
+    {
+        "name": "Gyonin's Shop",
+        "type": "static",
+        "img": "images/capture/entrances/shop-fish.png",
+        "capturable": true,
+        "codes": "cap_shop_gyonin"
+    },
+    {
+        "name": "Little Brother's Shop",
+        "type": "static",
+        "img": "images/capture/entrances/shop-down.png",
+        "capturable": true,
+        "codes": "cap_shop_littlebro"
+    },
+    {
+        "name": "Big Brother's Shop",
+        "type": "static",
+        "img": "images/capture/entrances/shop-up.png",
+        "capturable": true,
+        "codes": "cap_shop_bigbro"
+    },
+    {
+        "name": "Ammo (Shuriken)",
+        "type": "static",
+        "img": "images/capture/entrances/ammo-shuriken.png",
+        "capturable": true,
+        "codes": "cap_ammo_shuriken"
+    },
+    {
+        "name": "Ammo (Rolling Shuriken)",
+        "type": "static",
+        "img": "images/capture/entrances/ammo-rolling.png",
+        "capturable": true,
+        "codes": "cap_ammo_rolling"
+    },
+    {
+        "name": "Ammo (Earth Spears)",
+        "type": "static",
+        "img": "images/capture/entrances/ammo-spear.png",
+        "capturable": true,
+        "codes": "cap_ammo_spear"
+    },
+    {
+        "name": "Ammo (Flares)",
+        "type": "static",
+        "img": "images/capture/entrances/ammo-flare.png",
+        "capturable": true,
+        "codes": "cap_ammo_flare"
+    },
+    {
+        "name": "Ammo (Bombs)",
+        "type": "static",
+        "img": "images/capture/entrances/ammo-bomb.png",
+        "capturable": true,
+        "codes": "cap_ammo_bomb"
+    },
+    {
+        "name": "Ammo (Chakram)",
+        "type": "static",
+        "img": "images/capture/entrances/ammo-chakram.png",
+        "capturable": true,
+        "codes": "cap_ammo_chakram"
+    },
+    {
+        "name": "Ammo (Caltrops)",
+        "type": "static",
+        "img": "images/capture/entrances/ammo-caltrop.png",
+        "capturable": true,
+        "codes": "cap_ammo_caltrop"
+    }
+]

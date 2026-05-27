@@ -1,0 +1,1848 @@
+[
+	{
+		"name": "Modro's Shop",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 4360,
+				"y": 1700,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 610,
+				"y": 235,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Nebur's Shop",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 3580,
+				"y": 1620,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 510,
+				"y": 218,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Sidro's Shop",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 4100,
+				"y": 1780,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 574,
+				"y": 247,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Xelpud's Tent",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 4040,
+				"y": 1620,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 565,
+				"y": 218,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Hiner's Tent",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 1800,
+				"y": 1140,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 252,
+				"y": 157,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Moger's Tent",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 3440,
+				"y": 1780,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 482,
+				"y": 247,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mekuri Master's Tent",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 6760,
+				"y": 820,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 946,
+				"y": 114,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Zarnac",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 700,
+				"y": 1545,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1231,
+				"y": 215,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Penadvent of Ghost Shop",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 858,
+				"y": 2662,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1253,
+				"y": 371,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Xanado",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 1980,
+				"y": 105,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2095,
+				"y": 54,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Greedy Charlie's Shop",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 3478,
+				"y": 1305,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2305,
+				"y": 220,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Shalom III's Shop",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 2180,
+				"y": 815,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 359,
+				"y": 424,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mulbruk",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 1759,
+				"y": 1215,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 300,
+				"y": 479,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [
+					"seal_sun_mulbruk"
+				],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Kingvalley I's Shop",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 1080,
+				"y": 2080,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 205,
+				"y": 602,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [
+					"seal_sun_shop"
+				],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Usas VI's Shop",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 2758,
+				"y": 2325,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 440,
+				"y": 635,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Madomono",
+		"parent": "Sun Sphinx",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 3700,
+				"y": 1055,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 571,
+				"y": 457,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Gyonin's Shop",
+		"parent": "Sky Waterfall",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 2517,
+				"y": 1620,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1276,
+				"y": 1053,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [
+					"seal_sky_shop"
+				],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Philosopher Giltoriyo",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 60,
+				"y": 2265,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 934,
+				"y": 1143,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Hidlyda",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 960,
+				"y": 3545,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1059,
+				"y": 1323,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Nemesistwo's Shop",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2680,
+				"y": 1530,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2251,
+				"y": 1231,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Gailious",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2342,
+				"y": 1210,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2204,
+				"y": 1186,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Romancis",
+		"parent": "Inferno West",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 1480,
+				"y": 1380,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2084,
+				"y": 1208,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Combaker's Shop",
+		"parent": "Extinction Boss",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 4776,
+				"y": 740,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 722,
+				"y": 884,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Triton",
+		"parent": "Extinction Boss",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 5180,
+				"y": 1060,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 779,
+				"y": 928,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Aramo",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 3340,
+				"y": 1540,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 521,
+				"y": 995,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Little Brother's Shop",
+		"parent": "Twin Maze",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 318,
+				"y": 1535,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 44,
+				"y": 1817,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Big Brother's Shop",
+		"parent": "Twin Maze",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 6078,
+				"y": 1535,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 851,
+				"y": 1817,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Metagear's Shop",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 2498,
+				"y": 1535,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 350,
+				"y": 1817,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Sturdy Snake's Shop",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 3900,
+				"y": 1535,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 546,
+				"y": 1817,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Jaguarfiv",
+		"parent": "Twin Upper Right",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 5438,
+				"y": 340,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 761,
+				"y": 1649,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Knimare's Shop",
+		"parent": "Endless Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 1500,
+				"y": 340,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1227,
+				"y": 1649,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [
+					"seal_endless"
+				],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Fairy Queen",
+		"parent": "Endless Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 69,
+				"y": 150,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1043,
+				"y": 1618,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "8-bit Elder",
+		"parent": "Time Surface",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "gate_of_time",
+				"x": 200,
+				"y": 180,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2531,
+				"y": 56,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mover Athleland's Shop",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 580,
+				"y": 1225,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1403,
+				"y": 569,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Dev Duplex",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 2302,
+				"y": 1545,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1644,
+				"y": 612,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mr. Slushfund",
+		"parent": "Illusion Lower",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 3258,
+				"y": 1545,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1779,
+				"y": 612,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Alest",
+		"parent": "Illusion Lower",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 3700,
+				"y": 2025,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1841,
+				"y": 680,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Giant Mopiran's Shop",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 120,
+				"y": 420,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2026,
+				"y": 563,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Giant Thexde",
+		"parent": "Graveyard East",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 2682,
+				"y": 1540,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2382,
+				"y": 719,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Philosopher Alsedana",
+		"parent": "Moonlight Pyramid",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 2760,
+				"y": 1055,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1136,
+				"y": 549,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Dev Samieru",
+		"parent": "Moonlight Upper",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 698,
+				"y": 1315,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 848,
+				"y": 593,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Kingvalley II's Shop",
+		"parent": "Moonlight East",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 3758,
+				"y": 1535,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1276,
+				"y": 616,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Philosopher Samaranta",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 1840,
+				"y": 2100,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1692,
+				"y": 1204,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Dev Naramura",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 2485,
+				"y": 2280,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1783,
+				"y": 1220,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Energetic Belmont's Shop",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 378,
+				"y": 1380,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1488,
+				"y": 1103,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [
+					"lamp"
+				],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Laydoc",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 3260,
+				"y": 2020,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2892,
+				"y": 1097,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Efspi's Shop",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 1600,
+				"y": 1060,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2659,
+				"y": 962,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Priest Ashgine",
+		"parent": "Birth West",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 700,
+				"y": 1700,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 97,
+				"y": 1358,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mud Man Qubert's Shop",
+		"parent": "Birth West",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 1357,
+				"y": 1780,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 190,
+				"y": 1368,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Philosopher Fobos",
+		"parent": "Dimensional Lower",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 320,
+				"y": 2100,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1639,
+				"y": 1761,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Draucet's Shop",
+		"parent": "Hell Temple",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "hell_temple",
+				"x": 1836,
+				"y": 2000,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2940,
+				"y": 1481,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": [],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	}
+]

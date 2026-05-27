@@ -1,0 +1,240 @@
+[
+    // Entrance Mode
+    {
+        "name": "Entrance Shuffle",
+        "type": "progressive",
+        "allow_disabled": false,
+        "stages": [
+            {
+                "img": "images/modes/entrance_off.png",
+                "codes": "entrance_shuffle_off",
+                "inherit_codes": false
+            },
+            {
+                "img": "images/modes/entrance_on.png",
+                "codes": "entrance_shuffle_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    // Gate Transition Mode
+    {
+        "name": "Gate Shuffle",
+        "type": "progressive",
+        "allow_disabled": false,
+        "stages": [
+            {
+                "img": "images/modes/gate_off.png",
+                "codes": "gate_shuffle_off",
+                "inherit_codes": false
+            },
+            {
+                "img": "images/modes/gate_on.png",
+                "codes": "gate_shuffle_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    // Ruin Door Mode
+    {
+        "name": "Ruin Door Shuffle",
+        "type": "progressive",
+        "allow_disabled": false,
+        "stages": [
+            {
+                "img": "images/modes/door_off.png",
+                "codes": "door_shuffle_off",
+                "inherit_codes": false
+            },
+            {
+                "img": "images/modes/door_on.png",
+                "codes": "door_shuffle_on",
+                "inherit_codes": false
+            }
+        ]
+    },
+    // Difficulty
+    {
+        "name": "Difficulty Mode",
+        "type": "progressive",
+        "allow_disabled": false,
+        "stages": [
+            {
+                "img": "images/modes/door_off.png",
+                "codes": "diff_normal",
+                "inherit_codes": false
+            },
+            {
+                "img": "images/modes/door_on.png",
+                "codes": "diff_hard",
+                "inherit_codes": false
+            }
+        ]
+    },
+	//Starting Location
+	{
+		"name": "Starting Location",
+		"type": "progressive",
+		"loop": "true",
+		"stages": [
+			{
+				"img": "images/modes/start_random.png",
+				"inherit_codes": false,
+				"codes": "start_unknown,start_random"
+			},
+			{
+				"img": "images/modes/start_surface.png",
+				"inherit_codes": false,
+				"codes": "start_surface,start_random"
+			},
+			{
+				"img": "images/modes/start_guidance.png",
+				"inherit_codes": false,
+				"codes": "start_guidance,start_random"
+			},
+			{
+				"img": "images/modes/start_mausoleum.png",
+				"inherit_codes": false,
+				"codes": "start_mausoleum,start_random"
+			},
+			{
+				"img": "images/modes/start_sun.png",
+				"inherit_codes": false,
+				"codes": "start_sun,start_random"
+			},
+			{
+				"img": "images/modes/start_sky.png",
+				"inherit_codes": false,
+				"codes": "start_sky,start_random"
+			},
+			{
+				"img": "images/modes/start_inferno.png",
+				"inherit_codes": false,
+				"codes": "start_inferno,start_random"
+			},
+			{
+				"img": "images/modes/start_extinction.png",
+				"inherit_codes": false,
+				"codes": "start_extinction,start_random"
+			},
+			{
+				"img": "images/modes/start_endless.png",
+				"inherit_codes": false,
+				"codes": "start_endless,start_random"
+			},
+			{
+				"img": "images/modes/start_twinfront.png",
+				"inherit_codes": false,
+				"codes": "start_twinfront,start_random"
+			},
+			{
+				"img": "images/modes/start_illusion.png",
+				"inherit_codes": false,
+				"codes": "start_illusion,start_random"
+			},
+			{
+				"img": "images/modes/start_graveyard.png",
+				"inherit_codes": false,
+				"codes": "start_graveyard,start_random"
+			},
+			{
+				"img": "images/modes/start_moonlight.png",
+				"inherit_codes": false,
+				"codes": "start_moonlight,start_random"
+			},
+			{
+				"img": "images/modes/start_goddess.png",
+				"inherit_codes": false,
+				"codes": "start_goddess,start_random"
+			},
+			{
+				"img": "images/modes/start_birth.png",
+				"inherit_codes": false,
+				"codes": "start_birth,start_random"
+			},
+			{
+				"img": "images/modes/start_dimension.png",
+				"inherit_codes": false,
+				"codes": "start_dimension,start_random"
+			},
+			{
+				"img": "images/modes/start_twinback.png",
+				"inherit_codes": false,
+				"codes": "start_twinback,start_random"
+			}
+		]
+	},
+    //TODO: Remove v
+	// //Starting Location
+	// {
+	// 	"name": "Starting Location in Standard",
+	// 	"type": "progressive",
+	// 	"allow_disabled": false,
+	// 	"loop": "true",
+	// 	"stages": [
+	// 		{
+	// 			"img": "images/modes/start_Surface.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsSurfaceStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_Illusion.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsIllusionStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_Guidance.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsGuidanceStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_Giants.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsMausoleumStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_Inferno.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsInfernoStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_TwinF.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsTwinFStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_Endless.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsEndlessStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_TwinB.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsTwinBStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_Sun.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsSunStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_Spring.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsSpringStd"
+	// 		},
+	// 		{
+	// 			"img": "images/modes/start_Moonlight.png",
+	// 			"inherit_codes": false,
+	// 			"codes": "startingAreaLocationIsMoonlightStd"
+	// 		}
+	// 	]
+	// },
+	// // Starting Pistol
+	// {
+	// 	"name": "Starting Weapon Pistol",
+	// 	"type": "toggle",
+	// 	"img": "images/Icon_Startingpistol.png",
+	// 	"loop": "true",
+	// 	"codes": "startingWeaponPistol"
+	// },
+]
