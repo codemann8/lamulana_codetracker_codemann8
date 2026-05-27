@@ -1,0 +1,1521 @@
+[
+	// Anchor
+	{
+		"name": "Anchor",
+		"type": "toggle",
+		"img": "images/Icon_anchor.png",
+		"loop": "true",
+		"codes": "anchor"
+	},
+	// Shield
+	{
+		"name": "Shield",
+		"type": "progressive",
+		"stages": [
+			{
+				"img": "images/Icon_buckler.png",
+				"loop": "true",
+				"codes": "shield,buckler"
+			},
+			{
+				"img": "images/Icon_silvershield.png",
+				"loop": "true",
+				"codes": "shield,silvershield"
+			},
+			{
+				"img": "images/Icon_angelshield.png",
+				"loop": "true",
+				"codes": "shield,angelshield"
+			}
+		]
+	},
+	// Ankh Jewel
+	{
+		"name": "Ankh Jewel",
+		"type": "consumable",
+		"img": "images/Icon_ankhjewel.png",
+		"max_quantity": 9,
+		"loop": "true",
+		"codes": "ankhjewel"
+	},
+	// Axe
+	{
+		"name": "Axe",
+		"type": "toggle",
+		"img": "images/Icon_axe.png",
+		"loop": "true",
+		"codes": "axe"
+	},
+	// Beo Lamulana
+	{
+		"name": "Beo Lamulana",
+		"type": "toggle",
+		"img": "images/Icon_beolamu.png",
+		"loop": "true",
+		"codes": "beolamu"
+	},
+	
+	// Bomb
+	{
+		"name": "Bomb",
+		"type": "toggle",
+		"img": "images/Icon_Bomb.png",
+		"loop": "true",
+		"codes": "bomb"
+	},
+	// Book of the Dead
+	{
+		"name": "Book of the Dead",
+		"type": "toggle",
+		"img": "images/Icon_bookofthedead.png",
+		"loop": "true",
+		"codes": "bookofthedead"
+	},
+	// Bounce
+	{
+		"name": "Bounce",
+		"type": "toggle",
+		"img": "images/Icon_bounce.png",
+		"loop": "true",
+		"codes": "bounce"
+	},
+	// Bracelet
+	{
+		"name": "Bracelet",
+		"type": "toggle",
+		"img": "images/Icon_bracelet.png",
+		"loop": "true",
+		"codes": "bracelet"
+	},
+	// Bronze Mirror
+	{
+		"name": "Bronze Mirror",
+		"type": "toggle",
+		"img": "images/Icon_bronzemirror.png",
+		"loop": "true",
+		"codes": "bronzemirror"
+	},
+	// Bunemon
+	{
+		"name": "Bunemon",
+		"type": "toggle",
+		"img": "images/Icon_bunemon.png",
+		"loop": "true",
+		"codes": "bunemon"
+	},
+	// Bunplus
+	{
+		"name": "Bunplus",
+		"type": "toggle",
+		"img": "images/Icon_bunplus.png",
+		"loop": "true",
+		"codes": "bunplus"
+	},
+	// Caltrops
+	{
+		"name": "Caltrops",
+		"type": "toggle",
+		"img": "images/Icon_caltrops.png",
+		"loop": "true",
+		"codes": "caltrops"
+	},
+	// Capstar
+	{
+		"name": "Capstar",
+		"type": "toggle",
+		"img": "images/Icon_capstar.png",
+		"loop": "true",
+		"codes": "capstar"
+	},
+	// Whip
+	{
+		"name": "Whip",
+		"type": "progressive",
+		"stages": [
+			{
+				"img": "images/Icon_whip.png",
+				"loop": "true",
+				"codes": "whip"
+			},
+			{
+				"img": "images/Icon_chainwhip.png",
+				"loop": "true",
+				"codes": "chainwhip"
+			},
+			{
+				"img": "images/Icon_flailwhip.png",
+				"loop": "true",
+				"codes": "flailwhip"
+			}
+		]
+	},
+	// Chakram
+	{
+		"name": "Chakram",
+		"type": "toggle",
+		"img": "images/Icon_chakram.png",
+		"loop": "true",
+		"codes": "chakram"
+	},
+	// Cog of the Soul
+	{
+		"name": "Cog of the Soul",
+		"type": "toggle",
+		"img": "images/Icon_cogofthesoul.png",
+		"loop": "true",
+		"codes": "cogofthesoul"
+	},
+	// Crucifix
+	{
+		"name": "Crucifix",
+		"type": "toggle",
+		"img": "images/Icon_crucifix.png",
+		"loop": "true",
+		"codes": "crucifix"
+	},
+	// Crystal Skull
+	{
+		"name": "Crystal Skull",
+		"type": "toggle",
+		"img": "images/Icon_crystalskull.png",
+		"loop": "true",
+		"codes": "crystalskull"
+	},
+	
+	// Death Village
+	{
+		"name": "Death Village",
+		"type": "toggle",
+		"img": "images/Icon_deathv.png",
+		"loop": "true",
+		"codes": "deathvexe"
+	},
+	// Diary
+	{
+		"name": "Diary",
+		"type": "toggle",
+		"img": "images/Icon_diary.png",
+		"loop": "true",
+		"codes": "diary"
+	},
+	// Dimensional Key
+	{
+		"name": "Dimensional Key",
+		"type": "toggle",
+		"img": "images/Icon_dimensionalkey.png",
+		"loop": "true",
+		"codes": "dimensionalkey"
+	},
+	// Djed Pillar
+	{
+		"name": "Djed Pillar",
+		"type": "toggle",
+		"img": "images/Icon_djedpillar.png",
+		"loop": "true",
+		"codes": "djedpillar"
+	},
+	// Dragon Bone
+	{
+		"name": "Dragon Bone",
+		"type": "toggle",
+		"img": "images/Icon_dragonbone.png",
+		"loop": "true",
+		"codes": "dragonbone"
+	},
+	// Earth Spear
+	{
+		"name": "Earth Spear",
+		"type": "toggle",
+		"img": "images/Icon_earthspear.png",
+		"loop": "true",
+		"codes": "earthspear"
+	},
+	// Enga Musica
+	{
+		"name": "Enga Musica",
+		"type": "toggle",
+		"img": "images/Icon_emusic.png",
+		"loop": "true",
+		"codes": "emusic"
+	},
+	// Eye of Truth
+	{
+		"name": "Eye of Truth",
+		"type": "toggle",
+		"img": "images/Icon_eyeoftruth.png",
+		"loop": "true",
+		"codes": "eyeoftruth"
+	},
+	// Fairy Clothes
+	{
+		"name": "Fairy Clothes",
+		"type": "toggle",
+		"img": "images/Icon_fairyclothes.png",
+		"loop": "true",
+		"codes": "fairyclothes"
+	},
+	// Feather
+	{
+		"name": "Feather",
+		"type": "toggle",
+		"img": "images/Icon_feather.png",
+		"loop": "true",
+		"codes": "feather"
+	},
+	// Flare Gun
+	{
+		"name": "Flare Gun",
+		"type": "toggle",
+		"img": "images/Icon_flaregun.png",
+		"loop": "true",
+		"codes": "flaregun"
+	},
+	// Fruit of Eden
+	{
+		"name": "Fruit of Eden",
+		"type": "toggle",
+		"img": "images/Icon_fruitofeden.png",
+		"loop": "true",
+		"codes": "fruitofeden"
+	},
+	// Gauntlet
+	{
+		"name": "Gauntlet",
+		"type": "toggle",
+		"img": "images/Icon_gauntlet.png",
+		"loop": "true",
+		"codes": "gauntlet"
+	},
+	// Glove
+	{
+		"name": "Glove",
+		"type": "toggle",
+		"img": "images/Icon_glove.png",
+		"loop": "true",
+		"codes": "glove"
+	},
+	// Grapple Claw
+	{
+		"name": "Grapple Claw",
+		"type": "toggle",
+		"img": "images/Icon_grappleclaw.png",
+		"loop": "true",
+		"codes": "grappleclaw"
+	},
+	// Guild
+	{
+		"name": "Guild",
+		"type": "toggle",
+		"img": "images/Icon_guild.png",
+		"loop": "true",
+		"codes": "guildexe"
+	},
+	// Hand Scanner
+	{
+		"name": "Hand Scanner",
+		"type": "toggle",
+		"img": "images/Icon_handscanner.png",
+		"loop": "true",
+		"codes": "handscanner"
+	},
+	// Heatproof Case
+	{
+		"name": "Heatproof Case",
+		"type": "toggle",
+		"img": "images/Icon_heatproofcase.png",
+		"loop": "true",
+		"codes": "heatproofcase"
+	},
+	// Helmet
+	{
+		"name": "Helmet",
+		"type": "toggle",
+		"img": "images/Icon_helmet.png",
+		"loop": "true",
+		"codes": "helmet"
+	},
+	// Hermes Boots
+	{
+		"name": "Hermes Boots",
+		"type": "toggle",
+		"img": "images/Icon_hermesboots.png",
+		"loop": "true",
+		"codes": "hermesboots"
+	},
+	// Holy Grail
+	{
+		"name": "Holy Grail",
+		"type": "toggle",
+		"img": "images/Icon_holygrail.png",
+		"loop": "true",
+		"codes": "holygrail"
+	},
+	// Ice Cape
+	{
+		"name": "Ice Cape",
+		"type": "toggle",
+		"img": "images/Icon_icecape.png",
+		"loop": "true",
+		"codes": "icecape"
+	},
+	// Isis Pendant
+	{
+		"name": "Isis Pendant",
+		"type": "toggle",
+		"img": "images/Icon_isispendant.png",
+		"loop": "true",
+		"codes": "isispendant"
+	},
+	// Katana
+	{
+		"name": "Katana",
+		"type": "toggle",
+		"img": "images/Icon_katana.png",
+		"loop": "true",
+		"codes": "katana"
+	},
+	// Key of Eternity
+	{
+		"name": "Key of Eternity",
+		"type": "toggle",
+		"img": "images/Icon_keyofeternity.png",
+		"loop": "true",
+		"codes": "keyofeternity"
+	},
+	// Keysword
+	{
+		"name": "Keysword",
+		"type": "progressive",
+		"stages": [
+			{
+				"img": "images/Icon_keysword.png",
+				"loop": "true",
+				"codes": "keysword"
+			},
+			{
+				"img": "images/Icon_keyswordplus.png",
+				"loop": "true",
+				"codes": "keyswordplus"
+			}
+		]
+	},
+	// Knife
+	{
+		"name": "Knife",
+		"type": "toggle",
+		"img": "images/Icon_knife.png",
+		"loop": "true",
+		"codes": "knife"
+	},
+	// Lamp of Time
+	{
+		"name": "Lamp of Time",
+		"type": "toggle",
+		"img": "images/Icon_lampoftime.png",
+		"loop": "true",
+		"codes": "lampoftime"
+	},
+	// La-mulana
+	{
+		"name": "La-mulana",
+		"type": "toggle",
+		"img": "images/Icon_lamulana.png",
+		"loop": "true",
+		"codes": "lamulanaexe"
+	},
+	
+	// Magatama Jewel
+	{
+		"name": "Magatama Jewel",
+		"type": "toggle",
+		"img": "images/Icon_magatamajewel.png",
+		"loop": "true",
+		"codes": "magatamajewel"
+	},
+	// Map of Shrine of the Mother
+	{
+		"name": "Map of Shrine of the Mother",
+		"type": "toggle",
+		"img": "images/Icon_map_shrine.png",
+		"loop": "true",
+		"codes": "shrinemap"
+	},
+	// Woman Statue
+	{
+		"name": "Woman Statue",
+		"type": "toggle",
+		"img": "images/Icon_womanstatue.png",
+		"loop": "true",
+		"codes": "womanstatue"
+	},
+	// Vessel
+	{
+		"name": "Vessel",
+		"type": "progressive_toggle",
+		"stages": [
+			{
+				"img": "images/Icon_vessel.png",
+				"loop": "true",
+				"codes": "vessel"
+			},
+			{
+				"img": "images/Icon_medicineofthemind.png",
+				"loop": "true",
+				"codes": "medicineofthemind"
+			}
+		]
+	},
+	// Mini doll
+	{
+		"name": "Mini doll",
+		"type": "toggle",
+		"img": "images/Icon_minidoll.png",
+		"loop": "true",
+		"codes": "minidoll"
+	},
+	// Mantra
+	{
+		"name": "Mantra",
+		"type": "toggle",
+		"img": "images/Icon_mantra.png",
+		"loop": "true",
+		"codes": "mantraexe"
+	},
+	// Mekuri Master
+	{
+		"name": "Mekuri Master",
+		"type": "toggle",
+		"img": "images/Icon_mekuri.png",
+		"loop": "true",
+		"codes": "mekuriexe"
+	},
+	// Miracle Witch
+	{
+		"name": "Miracle Witch",
+		"type": "toggle",
+		"img": "images/Icon_miracle.png",
+		"loop": "true",
+		"codes": "miracleexe"
+	},
+	// Mirai
+	{
+		"name": "Mirai",
+		"type": "toggle",
+		"img": "images/Icon_mirai.png",
+		"loop": "true",
+		"codes": "miraiexe"
+	},
+	// Move
+	{
+		"name": "Move",
+		"type": "toggle",
+		"img": "images/Icon_move.png",
+		"loop": "true",
+		"codes": "moveexe"
+	},
+	// MSX2
+	{
+		"name": "MSX2",
+		"type": "toggle",
+		"img": "images/Icon_msx2.png",
+		"loop": "true",
+		"codes": "msx2"
+	},
+	// Mulana Talisman
+	{
+		"name": "Mulana Talisman",
+		"type": "toggle",
+		"img": "images/Icon_mulanatalisman.png",
+		"loop": "true",
+		"codes": "mulanatalisman"
+	},
+
+	// Pepper
+	{
+		"name": "Pepper",
+		"type": "toggle",
+		"img": "images/Icon_pepper.png",
+		"loop": "true",
+		"codes": "pepper"
+	},
+	// Perfume
+	{
+		"name": "Perfume",
+		"type": "toggle",
+		"img": "images/Icon_perfume.png",
+		"loop": "true",
+		"codes": "perfume"
+	},
+	// Philosopher's Ocarina
+	{
+		"name": "Philosopher's Ocarina",
+		"type": "toggle",
+		"img": "images/Icon_philosophersocarina.png",
+		"loop": "true",
+		"codes": "philosophersocarina"
+	},
+	// Pistol
+	{
+		"name": "Pistol",
+		"type": "toggle",
+		"img": "images/Icon_pistol.png",
+		"loop": "true",
+		"codes": "pistol"
+	},
+	// Plane Model
+	{
+		"name": "Plane Model",
+		"type": "toggle",
+		"img": "images/Icon_planemodel.png",
+		"loop": "true",
+		"codes": "planemodel"
+	},
+	// Pochette Key
+	{
+		"name": "Pochette Key",
+		"type": "toggle",
+		"img": "images/Icon_pochettekey.png",
+		"loop": "true",
+		"codes": "pochettekey"
+	},
+	// Rose and Camilla
+	{
+		"name": "Rose and Camilla",
+		"type": "toggle",
+		"img": "images/Icon_randc.png",
+		"loop": "true",
+		"codes": "randcexe"
+	},
+	// Glyph Reader
+	{
+		"name": "Glyph Reader",
+		"type": "toggle",
+		"img": "images/Icon_reader.png",
+		"loop": "true",
+		"codes": "readerexe"
+	},
+	// Ring
+	{
+		"name": "Ring",
+		"type": "toggle",
+		"img": "images/Icon_ring.png",
+		"loop": "true",
+		"codes": "ring"
+	},
+	// Rolling Shuriken
+	{
+		"name": "Rolling Shuriken",
+		"type": "toggle",
+		"img": "images/Icon_rollingshuriken.png",
+		"loop": "true",
+		"codes": "rollingshuriken"
+	},
+	// Sacred Orb
+	{
+		"name": "Sacred Orb",
+		"type": "consumable",
+		"img": "images/Icon_sacredorb.png",
+		"codes": "sacredorb",
+		"increment": 32,
+		"min_quantity": 32,
+		"max_quantity": 352
+	},
+	// Scalesphere
+	{
+		"name": "Scalesphere",
+		"type": "toggle",
+		"img": "images/Icon_scalesphere.png",
+		"loop": "true",
+		"codes": "scalesphere"
+	},
+	// Scriptures
+	{
+		"name": "Scriptures",
+		"type": "toggle",
+		"img": "images/Icon_scriptures.png",
+		"loop": "true",
+		"codes": "scriptures"
+	},
+	// Serpent Staff
+	{
+		"name": "Serpent Staff",
+		"type": "toggle",
+		"img": "images/Icon_serpentstaff.png",
+		"loop": "true",
+		"codes": "serpentstaff"
+	},
+	// Shell Horn
+	{
+		"name": "Shell Horn",
+		"type": "toggle",
+		"img": "images/Icon_shellhorn.png",
+		"loop": "true",
+		"codes": "shellhorn"
+	},
+	// Shuriken
+	{
+		"name": "Shuriken",
+		"type": "toggle",
+		"img": "images/Icon_shuriken.png",
+		"loop": "true",
+		"codes": "shuriken"
+	},
+	// Spaulder
+	{
+		"name": "Spaulder",
+		"type": "toggle",
+		"img": "images/Icon_spaulder.png",
+		"loop": "true",
+		"codes": "spaulder"
+	},
+	// Swimsuit
+	{
+		"name": "Swimsuit",
+		"type": "toggle",
+		"img": "images/Icon_swimsuit.png",
+		"loop": "true",
+		"codes": "swimsuit"
+	},
+	// Talisman
+	{
+		"name": "Talisman",
+		"type": "toggle",
+		"img": "images/Icon_talisman.png",
+		"loop": "true",
+		"codes": "talisman"
+	},
+	// Snapshot
+	{
+		"name": "Snapshot",
+		"type": "toggle",
+		"img": "images/Icon_torude.png",
+		"loop": "true",
+		"codes": "torudeexe"
+	},
+	// Treasures
+	{
+		"name": "Treasures",
+		"type": "toggle",
+		"img": "images/Icon_treasures.png",
+		"loop": "true",
+		"codes": "treasures"
+	},
+	// Twin Statue
+	{
+		"name": "Twin Statue",
+		"type": "toggle",
+		"img": "images/Icon_twinstatue.png",
+		"loop": "true",
+		"codes": "twinstatue"
+	},
+	// Waterproof Case
+	{
+		"name": "Waterproof Case",
+		"type": "toggle",
+		"img": "images/Icon_waterproofcase.png",
+		"loop": "true",
+		"codes": "waterproofcase"
+	},
+	// Xelpud Mailer
+	{
+		"name": "Xelpud Mailer",
+		"type": "toggle",
+		"img": "images/Icon_xmailer.png",
+		"loop": "true",
+		"codes": "xmailer"
+	},
+	// Yagoo Map
+	{
+		"name": "Yagoo Map",
+		"type": "toggle",
+		"img": "images/Icon_yagomap.png",
+		"loop": "true",
+		"codes": "yagomapexe"
+	},
+	// Yagoo Map Street
+	{
+		"name": "Yagoo Map Street",
+		"type": "toggle",
+		"img": "images/Icon_yagostr.png",
+		"loop": "true",
+		"codes": "yagostrexe"
+	},
+	// Origin Sigil
+	{
+		"name": "Origin Sigil",
+		"type": "toggle",
+		"img": "images/items/sigil_origin.png",
+		"loop": "true",
+		"codes": "originsigil"
+	},
+	// Birth Sigil
+	{
+		"name": "Birth Sigil",
+		"type": "toggle",
+		"img": "images/items/sigil_birth.png",
+		"loop": "true",
+		"codes": "birthsigil"
+	},
+	// Life Sigil
+	{
+		"name": "Life Sigil",
+		"type": "toggle",
+		"img": "images/items/sigil_life.png",
+		"loop": "true",
+		"codes": "lifesigil"
+	},
+	// Death Sigil
+	{
+		"name": "Death Sigil",
+		"type": "toggle",
+		"img": "images/items/sigil_death.png",
+		"loop": "true",
+		"codes": "deathsigil"
+	},
+	// Amphisbaena
+	{
+		"name": "Amphisbaena",
+		"type": "progressive",
+		"loop": "false",
+		"stages": [
+			{
+				"img": "images/Boss_amphisbaena.png",
+				"codes": "boss,amphisbaena"
+			},
+			{
+				"img": "images/Boss_amphisbaena.png",
+				"img_mods": "overlay|images/overlays/boss-wedge.png",
+				"codes": "wedge"
+			}
+		]
+	},
+	// Sakit
+	{
+		"name": "Sakit",
+		"type": "progressive",
+		"loop": "false",
+		"stages": [
+			{
+				"img": "images/Boss_sakit.png",
+				"codes": "boss,sakit"
+			},
+			{
+				"img": "images/Boss_sakit.png",
+				"img_mods": "overlay|images/overlays/boss-wedge.png",
+				"codes": "wedge"
+			}
+		]
+	},
+	// Ellmac
+	{
+		"name": "Ellmac",
+		"type": "progressive",
+		"loop": "false",
+		"stages": [
+			{
+				"img": "images/Boss_ellmac.png",
+				"codes": "boss,ellmac"
+			},
+			{
+				"img": "images/Boss_ellmac.png",
+				"img_mods": "overlay|images/overlays/boss-wedge.png",
+				"codes": "wedge"
+			}
+		]
+	},
+	// Bahamut
+	{
+		"name": "Bahamut",
+		"type": "progressive",
+		"loop": "false",
+		"stages": [
+			{
+				"img": "images/Boss_bahamut.png",
+				"codes": "boss,bahamut"
+			},
+			{
+				"img": "images/Boss_bahamut.png",
+				"img_mods": "overlay|images/overlays/boss-wedge.png",
+				"codes": "wedge"
+			}
+		]
+	},
+	// Viy
+	{
+		"name": "Viy",
+		"type": "progressive",
+		"loop": "false",
+		"stages": [
+			{
+				"img": "images/Boss_viy.png",
+				"codes": "boss,viy"
+			},
+			{
+				"img": "images/Boss_viy.png",
+				"img_mods": "overlay|images/overlays/boss-wedge.png",
+				"codes": "wedge"
+			}
+		]
+	},
+	// Palenque
+	{
+		"name": "Palenque",
+		"type": "progressive",
+		"loop": "false",
+		"stages": [
+			{
+				"img": "images/Boss_palenque.png",
+				"codes": "boss,palenque"
+			},
+			{
+				"img": "images/Boss_palenque.png",
+				"img_mods": "overlay|images/overlays/boss-wedge.png",
+				"codes": "wedge"
+			}
+		]
+	},
+	// Baphomet
+	{
+		"name": "Baphomet",
+		"type": "progressive",
+		"loop": "false",
+		"stages": [
+			{
+				"img": "images/Boss_baphomet.png",
+				"codes": "boss,baphomet"
+			},
+			{
+				"img": "images/Boss_baphomet.png",
+				"img_mods": "overlay|images/overlays/boss-wedge.png",
+				"codes": "wedge"
+			}
+		]
+	},
+	// Tiamat
+	{
+		"name": "Tiamat",
+		"type": "progressive",
+		"loop": "false",
+		"stages": [
+			{
+				"img": "images/Boss_tiamat.png",
+				"codes": "boss,tiamat"
+			},
+			{
+				"img": "images/Boss_tiamat.png",
+				"img_mods": "overlay|images/overlays/boss-wedge.png",
+				"codes": "wedge"
+			}
+		]
+	},
+	// Single Ankh Jewel
+	{
+		"name": "Single Ankh Jewel",
+		"type": "toggle",
+		"img": "images/Icon_ankhjewel.png",
+		"loop": "true",
+		"codes": "singlejewel"
+	},
+	// Single Orb
+	{
+		"name": "Single Sacred Orb",
+		"type": "toggle",
+		"img": "images/Icon_sacredorb.png",
+		"loop": "true",
+		"codes": "singleorb"
+	},
+	// Shuriken Ammo
+	{
+		"name": "Shuriken Ammo",
+		"type": "toggle",
+		"img": "images/Icon_shuriken.png",
+		"img_mods": "overlay|images/Icon_ammo.png",
+		"loop": "true",
+		"codes": "ammo_shuriken"
+	},
+	// Shuriken and Ammos
+	{
+		"name": "Shuriken and Ammos",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_shuriken",
+		"item_left": "shuriken",
+		"item_right": "ammo_shuriken",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_shuriken.png",
+				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_ammo.png",
+				"img_mods": "@disabled, overlay|images/Icon_shuriken.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_shuriken.png",
+				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_shuriken.png",
+				"img_mods": "overlay|images/Icon_ammo.png"
+			}
+		]
+	},
+	// Rolling Shuriken Ammo
+	{
+		"name": "Rolling Shuriken Ammo",
+		"type": "toggle",
+		"img": "images/Icon_rollingshuriken.png",
+		"img_mods": "overlay|images/Icon_ammo.png",
+		"loop": "true",
+		"codes": "ammo_rollingshuriken"
+	},
+	// Rolling Shuriken and Ammos
+	{
+		"name": "Rolling Shuriken and Ammos",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_rollingshuriken",
+		"item_left": "rollingshuriken",
+		"item_right": "ammo_rollingshuriken",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_rollingshuriken.png",
+				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_ammo.png",
+				"img_mods": "@disabled, overlay|images/Icon_rollingshuriken.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_rollingshuriken.png",
+				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_rollingshuriken.png",
+				"img_mods": "overlay|images/Icon_ammo.png"
+			}
+		]
+	},
+	// Earth Spear Ammo
+	{
+		"name": "Earth Spear Ammo",
+		"type": "toggle",			
+		"img": "images/Icon_earthspear.png",
+		"img_mods": "overlay|images/Icon_ammo.png",
+		"loop": "true",
+		"codes": "ammo_earthspear"
+	},
+	// Earth Spear and Ammos
+	{
+		"name": "Earth Spear and Ammos",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_earthspear",
+		"item_left": "earthspear",
+		"item_right": "ammo_earthspear",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_earthspear.png",
+				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_ammo.png",
+				"img_mods": "@disabled, overlay|images/Icon_earthspear.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_earthspear.png",
+				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_earthspear.png",
+				"img_mods": "overlay|images/Icon_ammo.png"
+			}
+		]
+	},
+	// Flare Gun Ammo
+	{
+		"name": "Flare Gun Ammo",
+		"type": "toggle",
+		"img": "images/Icon_flaregun.png",
+		"img_mods": "overlay|images/Icon_ammo.png",
+		"loop": "true",
+		"codes": "ammo_flaregun"
+	},
+	// Flare Gun and Ammos
+	{
+		"name": "Flare Gun and Ammos",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_flaregun",
+		"item_left": "flaregun",
+		"item_right": "ammo_flaregun",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_flaregun.png",
+				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_ammo.png",
+				"img_mods": "@disabled, overlay|images/Icon_flaregun.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_flaregun.png",
+				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_flaregun.png",
+				"img_mods": "overlay|images/Icon_ammo.png"
+			}
+		]
+	},
+	// Bomb Ammo
+	{
+		"name": "Bomb Ammo",
+		"type": "toggle",
+		"img": "images/Icon_bomb.png",
+		"img_mods": "overlay|images/Icon_ammo.png",
+		"loop": "true",
+		"codes": "ammo_bomb"
+	},
+	// Bomb and Ammos
+	{
+		"name": "Bomb and Ammos",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_bomb",
+		"item_left": "bomb",
+		"item_right": "ammo_bomb",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_bomb.png",
+				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_ammo.png",
+				"img_mods": "@disabled, overlay|images/Icon_bomb.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_bomb.png",
+				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_bomb.png",
+				"img_mods": "overlay|images/Icon_ammo.png"
+			}
+		]
+	},
+	// Chakram Ammo
+	{
+		"name": "Chakram Ammo",
+		"type": "toggle",
+		"img": "images/Icon_chakram.png",
+		"img_mods": "overlay|images/Icon_ammo.png",
+		"loop": "true",
+		"codes": "ammo_chakram"
+	},
+	// Chakram and Ammos
+	{
+		"name": "Chakram and Ammos",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_chakram",
+		"item_left": "chakram",
+		"item_right": "ammo_chakram",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_chakram.png",
+				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_ammo.png",
+				"img_mods": "@disabled, overlay|images/Icon_chakram.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_chakram.png",
+				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_chakram.png",
+				"img_mods": "overlay|images/Icon_ammo.png"
+			}
+		]
+	},
+	// Caltrops Ammo
+	{
+		"name": "Caltrops Ammo",
+		"type": "toggle",
+		"img": "images/Icon_caltrops.png",
+		"img_mods": "overlay|images/Icon_ammo.png",
+		"loop": "true",
+		"codes": "ammo_caltrops"
+	},
+	// Caltrops and Ammos
+	{
+		"name": "Caltrops and Ammos",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_caltrops",
+		"item_left": "caltrops",
+		"item_right": "ammo_caltrops",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_caltrops.png",
+				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_ammo.png",
+				"img_mods": "@disabled, overlay|images/Icon_caltrops.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_caltrops.png",
+				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_caltrops.png",
+				"img_mods": "overlay|images/Icon_ammo.png"
+			}
+		]
+	},
+	// Pistol Ammo
+	{
+		"name": "Pistol Ammo",
+		"type": "toggle",
+		"img": "images/Icon_pistol.png",
+		"img_mods": "overlay|images/Icon_ammo.png",
+		"loop": "true",
+		"codes": "ammo_pistol"
+	},
+	// Pistol and Ammos
+	{
+		"name": "Pistol and Ammos",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_pistol",
+		"item_left": "pistol",
+		"item_right": "ammo_pistol",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_pistol.png",
+				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_ammo.png",
+				"img_mods": "@disabled, overlay|images/Icon_pistol.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_pistol.png",
+				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_pistol.png",
+				"img_mods": "overlay|images/Icon_ammo.png"
+			}
+		]
+	},
+	// Scanner and Reader
+	{
+		"name": "Literacy",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_handscanner",
+		"item_left": "handscanner",
+		"item_right": "readerexe",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_reader.png",
+				"img_mods": "overlay|images/Icon_handscanner.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_reader.png",
+				"img_mods": "@disabled, overlay|images/Icon_handscanner.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_readerOnly.png",
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_reader.png",
+				"img_mods": "overlay|images/Icon_handscanner.png"
+			}
+		]
+	},
+	// Warp
+	{
+		"name": "GrailMirai",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_holygrail",
+		"item_left": "holygrail",
+		"item_right": "miraiexe",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_mirai.png",
+				"img_mods": "overlay|images/Icon_holygrail.png, @disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_mirai.png",
+				"img_mods": "@disabled, overlay|images/Icon_holygrail.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_miraiOnly.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_mirai.png",
+				"img_mods": "overlay|images/Icon_holygrail.png"
+			}
+		]
+	},
+	// TODO: Remove? v
+	// KeyFairy
+	// {
+	// 	"name": "Key Fairy",
+	// 	"type": "toggle",
+	// 	"img": "images/Icon_keyfairyVerbal.png",
+	// 	"loop": "true",
+	// 	"codes": "miracleexe,mekuriexe,KeyFairy"
+	// },
+	// Dragon Bone Placing combo (Yagomap, yagostr and Shrine Map)
+	{
+		"name": "Dragon Bone Placing",
+		"type": "progressive",
+		"allow_disabled": false,
+		"stages": [
+			{
+				"img": "images/Icon_placingBone0.png",
+				"loop": "true",
+				"codes": "DBPlace"
+			},
+			{
+				"img": "images/Icon_placingBone1.png",
+				"loop": "true",
+				"codes": "DBPlace"
+			},
+			{
+				"img": "images/Icon_placingBone2.png",
+				"loop": "true",
+				"codes": "DBPlace"
+			},
+			{
+				"img": "images/Icon_placingBone3.png",
+				"loop": "true",
+				"codes": "DBPlace,yagostrexe,yagomapexe,MapShrineoftheMother"
+			}
+		]
+	},
+	// Djed Pillar and Mantra.exe
+	{
+		"name": "Djed Pillar and Mantra.exe",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_djedpillar",
+		"item_left": "djedpillar",
+		"item_right": "mantraexe",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/Icon_djedandmantra.png",
+				"img_mods": "@disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/Icon_djedOnly.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/Icon_mantraOnly.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/Icon_djedandmantra.png"
+			}
+		]
+	}
+	//TODO: Remove v
+	//Location Labels
+	// {
+	// 	"name": "Surface Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblSurface.png",
+	// 	"codes": "lblSurface"
+	// },
+	// {
+	// 	"name": "Gate of Guidance Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblGuidance.png",
+	// 	"codes": "lblGuidance"
+	// },
+	// {
+	// 	"name": "Mausoleum of Giants Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblMausoleum.png",
+	// 	"codes": "lblMausoleum"
+	// },
+	// {
+	// 	"name": "Temple of Sun Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblSun.png",
+	// 	"codes": "lblSun"
+	// },
+	// {
+	// 	"name": "Spring in the Sky Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblSpring.png",
+	// 	"codes": "lblSpring"
+	// },
+	// {
+	// 	"name": "Inferno Cavern Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblInferno.png",
+	// 	"codes": "lblInferno"
+	// },
+	// {
+	// 	"name": "Chamber of Extinction Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblExtinction.png",
+	// 	"codes": "lblExtinction"
+	// },
+	// {
+	// 	"name": "Twin Labyrinths Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblTwin.png",
+	// 	"codes": "lblTwin"
+	// },
+	// {
+	// 	"name": "Endless Corridor Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblEndless.png",
+	// 	"codes": "lblEndless"
+	// },
+	// {
+	// 	"name": "Shrine of the Mother Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblShrine.png",
+	// 	"codes": "lblShrine"
+	// },
+	// {
+	// 	"name": "Gate of Illusion Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblIllusion.png",
+	// 	"codes": "lblIllusion"
+	// },
+	// {
+	// 	"name": "Graveyard of Giants Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblGraveyard.png",
+	// 	"codes": "lblGraveyard"
+	// },
+	// {
+	// 	"name": "Temple of Moonlight Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblMoonlight.png",
+	// 	"codes": "lblMoonlight"
+	// },
+	// {
+	// 	"name": "Tower of the Goddess Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblGoddess.png",
+	// 	"codes": "lblGoddess"
+	// },
+	// {
+	// 	"name": "Tower of Ruins Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblRuins.png",
+	// 	"codes": "lblRuins"
+	// },
+	// {
+	// 	"name": "Chamber of Birth Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblBirth.png",
+	// 	"codes": "lblBirth"
+	// },
+	// {
+	// 	"name": "Dimensional Corridor Label",
+	// 	"type": "static",
+	// 	"img": "images/Location_Marker/lblDimensional.png",
+	// 	"codes": "lblDimensional"
+	// }
+]
+

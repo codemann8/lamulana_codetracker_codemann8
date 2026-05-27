@@ -1,0 +1,170 @@
+[
+    // Subweapons
+    {
+        "name": "Shuriken",
+        "access_rules": [ "shuriken,ammo_shuriken" ]
+    },
+    {
+        "name": "Rolling Shuriken",
+        "access_rules": [ "rollingshuriken,ammo_rollingshuriken" ]
+    },
+    {
+        "name": "Earth Spear",
+        "access_rules": [ "earthspear,ammo_earthspear" ]
+    },
+    {
+        "name": "Flare Gun",
+        "access_rules": [ "flaregun,ammo_flaregun" ]
+    },
+    {
+        "name": "Bombs",
+        "access_rules": [ "bomb,ammo_bomb" ]
+    },
+    {
+        "name": "Chakram",
+        "access_rules": [ "chakram,ammo_chakram" ]
+    },
+    {
+        "name": "Caltrops",
+        "access_rules": [ "caltrop,ammo_caltrop" ]
+    },
+    {
+        "name": "Pistol",
+        "access_rules": [ "pistol,ammo_pistol,[@Treasure Fairy Access]" ]
+    },
+
+	{
+		"name": "Attack",
+		"sections": [
+			{
+				"name": "Above",
+				"access_rules": [
+					"whip",
+					"axe"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "S-Above",
+				"access_rules": [
+					"@Flare Gun",
+					"@Caltrops"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Below",
+				"access_rules": [
+					"axe",
+					"knife",
+					"katana"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Far",
+				"access_rules": [
+					"whip",
+					"keysword",
+					"axe"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Main",
+				"access_rules": [
+					"whip",
+					"keysword",
+					"knife",
+					"katana",
+					"axe"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "5+",
+				"access_rules": [
+					"katana",
+					"axe",
+					"keyswordplus"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "4+",
+				"access_rules": [
+					"chainwhip",
+					"@Attack/5+"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "DPS",
+				"access_rules": [
+					"chainwhip",
+					"katana,gauntlet",
+					"axe,gauntlet",
+					"keyswordplus"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "S-Straight",
+				"access_rules": [
+					"@Shuriken",
+					"@Chakram",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Forward",
+				"access_rules": [
+					"@Attack/Main",
+					"@Attack/S-Straight",
+					"@Rolling Shuriken",
+					"@Bomb",
+					"@Caltrops"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Chest",
+				"access_rules": [
+					"@Attack/Forward",
+					"@Earth Spear"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Chest-Any",
+				"access_rules": [
+					"@Attack/Chest",
+					"@Flare Gun"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Vertical",
+				"access_rules": [
+					"@Flare Gun,@Earth Spear"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Subweapon",
+				"access_rules": [
+					"@Shuriken",
+					"@Rolling Shuriken",
+					"@Earth Spear",
+					"@Flare Gun",
+					"@Bomb",
+					"@Chakram",
+					"@Caltrops",
+					"@Pistol"
+				],
+				"item_count": 1
+			}
+		]
+	}
+]

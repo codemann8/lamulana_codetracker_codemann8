@@ -1,0 +1,128 @@
+﻿[
+	{
+		"name": "surface",
+		"img": "images/maps/surface.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "gate_of_guidance",
+		"img": "images/maps/guidance.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "gate_of_illusion",
+		"img": "images/maps/illusion.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "mausoleum_of_giants",
+		"img": "images/maps/mausoleum.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "graveyard_of_giants",
+		"img": "images/maps/graveyard.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "temple_of_sun",
+		"img": "images/maps/sun.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "temple_of_moonlight",
+		"img": "images/maps/moonlight.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "spring_in_the_sky",
+		"img": "images/maps/spring.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "tower_of_the_goddess",
+		"img": "images/maps/goddess.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "inferno_cavern",
+		"img": "images/maps/inferno.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "tower_of_ruin",
+		"img": "images/maps/ruin.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "chamber_of_extinction",
+		"img": "images/maps/extinction.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "chamber_of_birth",
+		"img": "images/maps/birth.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "twin_labyrinths",
+		"img": "images/maps/twin.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "endless_corridor",
+		"img": "images/maps/endless.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "dimensional_corridor",
+		"img": "images/maps/dimensional.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "shrine_of_the_mother",
+		"img": "images/maps/shrine.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "true_shrine",
+		"img": "images/maps/trueshrine.png",
+		"location_size": 80,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "gate_of_time",
+		"img": "images/maps/time.png",
+		"location_size": 120,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "hell_temple",
+		"img": "images/maps/hell.png",
+		"location_size": 100,
+		"location_border_thickness": 8
+	},
+	{
+		"name": "world",
+		"img": "images/maps/world.png",
+		"location_size": 20,
+		"location_border_thickness": 1
+	}
+]

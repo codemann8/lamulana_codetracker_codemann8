@@ -1,0 +1,115 @@
+[
+    {
+        "name": "Software",
+        "sections": [
+            {
+                "name": "Key Fairy",
+                "access_rules": [ "miracleexe,mekuriexe" ]
+            },
+            {
+                "name": "Treasure Fairy",
+                "access_rules": [ "miracleexe,capstarexe" ]
+            },
+            
+            {
+                "name": "Iframes",
+                "access_rules": [ "deathvexe,moveexe" ]
+            },
+            {
+                "name": "Revive",
+                "access_rules": [ "moveexe,randcexe" ]
+            },
+            {
+                "name": "Whip",
+                "access_rules": [ "lamulanaexe,moveexe" ]
+            },
+            {
+                "name": "Non-Whip",
+                "access_rules": [ "mekuriexe,randcexe" ]
+            },
+            {
+                "name": "Iframes Revive",
+                "access_rules": [ "msx2,deathvexe,moveexe,randcexe" ]
+            },
+            {
+                "name": "Iframes Whip",
+                "access_rules": [ "msx2,deathvexe,lamulanaexe,moveexe" ]
+            },
+            {
+                "name": "Iframes Non-Whip",
+                "access_rules": [ "msx2,deathvexe,mekuriexe,moveexe,randcexe" ]
+            },
+            {
+                "name": "Revive Whip",
+                "access_rules": [ "msx2,lamulanaexe,moveexe,randcexe" ]
+            },
+            {
+                "name": "Revive Non-Whip",
+                "access_rules": [ "msx2,mekuriexe,moveexe,randcexe" ]
+            }
+        ]
+    },
+    {
+        "name": "1-Orb HP",
+        "access_rules": [
+            "sacredorb:64",
+            "@Software/Revive"
+        ]
+    },
+    {
+        "name": "2-Orb HP",
+        "access_rules": [
+            "sacredorb:96",
+            "sacredorb:64,@Software/Revive"
+        ]
+    },
+    {
+        "name": "3-Orb HP",
+        "access_rules": [
+            "sacredorb:128",
+            "sacredorb:96,@Software/Revive"
+        ]
+    },
+    {
+        "name": "4-Orb HP",
+        "access_rules": [
+            "sacredorb:160",
+            "sacredorb:128,@Software/Revive"
+        ]
+    },
+    {
+        "name": "5-Orb HP",
+        "access_rules": [
+            "sacredorb:192",
+            "sacredorb:160,@Software/Revive"
+        ]
+    },
+    {
+        "name": "6-Orb HP",
+        "access_rules": [
+            "sacredorb:224",
+            "sacredorb:192,@Software/Revive"
+        ]
+    },
+    {
+        "name": "7-Orb HP",
+        "access_rules": [
+            "sacredorb:256",
+            "sacredorb:224,@Software/Revive"
+        ]
+    },
+    {
+        "name": "8-Orb HP",
+        "access_rules": [
+            "sacredorb:288",
+            "sacredorb:256,@Software/Revive"
+        ]
+    },
+    {
+        "name": "10-Orb HP",
+        "access_rules": [
+            "sacredorb:352",
+            "sacredorb:320,@Software/Revive"
+        ]
+    }
+]

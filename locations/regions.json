@@ -1,0 +1,439 @@
+[
+	// Surface
+	{
+		"name": "Surface Main",
+		"access_rules": [
+			"start_surface",
+			"start_unknown",
+			"reg_surface"
+		]
+	},
+	{
+		"name": "Surface Tunnel",
+		"access_rules": [
+			"reg_surface_tunnel"
+		]
+	},
+	// Gate of Guidance
+	{
+		"name": "Guidance Main",
+		"access_rules": [
+			"start_guidance",
+			"reg_guidance",
+			"reg_guidance_door"
+		]
+	},
+	{
+		"name": "Guidance Door",
+		"access_rules": [
+			"reg_guidance_door"
+		]
+	},
+	// Mausoleum of Giants
+	{
+		"name": "Mausoleum Main",
+		"access_rules": [
+			"start_mausoleum",
+			"reg_mausoleum"
+		]
+	},
+	// Temple of the Sun
+	{
+		"name": "Sun Main",
+		"access_rules": [
+			"start_sun",
+			"reg_sun",
+			"reg_sun_east",
+			"reg_sun_sphinx"
+		]
+	},
+	{
+		"name": "Sun Buer",
+		"access_rules": [
+			"reg_sun_buer"
+		]
+	},
+	{
+		"name": "Sun Sphinx",
+		"access_rules": [
+			"reg_sun_sphinx"
+		]
+	},
+	{
+		"name": "Sun East",
+		"access_rules": [
+			"reg_sun_east",
+			"@Sun Sphinx"
+		]
+	},
+	// Spring in the Sky
+	{
+		"name": "Sky Main",
+		"access_rules": [
+			"start_sky",
+			"reg_sky"
+		]
+	},
+	{
+		"name": "Sky Waterfall",
+		"access_rules": [
+			"reg_sky_waterfall"
+		]
+	},
+	// Inferno Cavern
+	{
+		"name": "Inferno Main",
+		"access_rules": [
+			"start_inferno",
+			"reg_inferno"
+		]
+	},
+	{
+		"name": "Inferno West",
+		"access_rules": [
+			"reg_inferno,seal_inferno,grappleclaw",
+			"reg_inferno,seal_inferno,feather"
+		]
+	},
+	{
+		"name": "Inferno Boss",
+		"access_rules": [
+			"reg_inferno_boss"
+		]
+	},
+	{
+		"name": "Inferno Spikes",
+		"access_rules": [
+			"reg_inferno_spikes"
+		]
+	},
+	// Chamber of Extinction
+	{
+		"name": "Extinction Main",
+		"access_rules": [
+			"start_extinction",
+			"reg_extinction"
+		]
+	},
+	{
+		"name": "Extinction Northwest",
+		"access_rules": [
+			"reg_extinction_northwest"
+		]
+	},
+	{
+		"name": "Extinction Boss",
+		"access_rules": [
+			"reg_extinction_boss"
+		]
+	},
+	{
+		"name": "Extinction Magatama",
+		"access_rules": [
+			"reg_extinction_magatama"
+		]
+	},
+	// Twin Labyrinths
+	{
+		"name": "Twin Lower",
+		"access_rules": [
+			"start_twinback",
+			"reg_twin_lower"
+		]
+	},
+	{
+		"name": "Twin Maze",
+		"access_rules": [
+			"reg_twin_maze"
+		]
+	},
+	{
+		"name": "Twin Poison",
+		"access_rules": [
+			"reg_twin_poison"
+		]
+	},
+	{
+		"name": "Twin Upper Left",
+		"access_rules": [
+			"reg_twin_upleft"
+		]
+	},
+	{
+		"name": "Twin Upper Right",
+		"access_rules": [
+			"start_twinfront",
+			"reg_twin_upright"
+		]
+	},
+	// Endless Corridor
+	{
+		"name": "Endless Main",
+		"access_rules": [
+			"start_endless",
+			"reg_endless"
+		]
+	},
+	{
+		"name": "Endless Second",
+		"access_rules": [
+			"reg_endless_second"
+		]
+	},
+	{
+		"name": "Endless Bottom",
+		"access_rules": [
+			"reg_endless_bottom"
+		]
+	},
+	// Gate of Time
+	{
+		"name": "Time Mausoleum",
+		"access_rules": [
+			"reg_time_mausoleum"
+		]
+	},
+	{
+		"name": "Time Guidance",
+		"access_rules": [
+			"reg_time_guidance"
+		]
+	},
+	{
+		"name": "Time Surface",
+		"access_rules": [
+			"reg_time_surface"
+		]
+	},
+	// Gate of Illusion
+	{
+		"name": "Illusion Middle",
+		"access_rules": [
+			"start_illusion",
+			"reg_illusion_middle",
+			"reg_illusion_ruin,seal_illusion"
+		]
+	},
+	{
+		"name": "Illusion Ruin",
+		"access_rules": [
+			"reg_illusion_ruin",
+			"reg_illusion_middle"
+		]
+	},
+	{
+		"name": "Illusion Lower",
+		"access_rules": [
+			"reg_illusion_lower",
+			"@Illusion Middle"
+		]
+	},
+	// Graveyard of the Giants
+	{
+		"name": "Graveyard Main",
+		"access_rules": [
+			"reg_graveyard"
+		]
+	},
+	{
+		"name": "Graveyard East",
+		"access_rules": [
+			"start_graveyard",
+			"reg_graveyard_east"
+		]
+	},
+	// Temple of the Moonlight
+	{
+		"name": "Moonlight Pyramid",
+		"access_rules": [
+			"reg_moonlight"
+		]
+	},
+	{
+		"name": "Moonlight Upper",
+		"access_rules": [
+			"start_moonlight",
+			"reg_moonlight_upper",
+			"reg_moonlight"
+		]
+	},
+	{
+		"name": "Moonlight Lower",
+		"access_rules": [
+			"reg_moonlight_lower",
+			"reg_moonlight_upper",
+			"reg_moonlight"
+		]
+	},
+	{
+		"name": "Moonlight East",
+		"access_rules": [
+			"reg_moonlight_east",
+			"@Moonlight Lower,seal_moonlight,"
+		]
+	},
+	// Tower of the Goddess
+	{
+		"name": "Goddess Main",
+		"access_rules": [
+			"start_goddess",
+			"reg_goddess"
+		]
+	},
+	// Tower of Ruin
+	{
+		"name": "Ruin Pyramid",
+		"access_rules": [
+			"reg_ruin_pyramid"
+		]
+	},
+	{
+		"name": "Ruin Medicine",
+		"access_rules": [
+			"reg_ruin_medicine",
+			"reg_ruin_pyramid"
+		]
+	},
+	{
+		"name": "Ruin Trio",
+		"access_rules": [
+			"reg_ruin_trio",
+			"reg_ruin_medicine,icecape",
+			"reg_ruin_pyramid,seal_ruin",
+			"reg_ruin_pyramid,icecape"
+		]
+	},
+	{
+		"name": "Ruin Upper",
+		"access_rules": [
+			"start_ruin",
+			"reg_ruin_upper",
+			"@Ruin Trio"
+		]
+	},
+	{
+		"name": "Ruin Main",
+		"access_rules": [
+			"reg_ruin",
+			"reg_ruin_upper",
+			"@Ruin Upper"
+		]
+	},
+	{
+		"name": "Ruin Basement",
+		"access_rules": [
+			"reg_ruin_basement",
+			"@Ruin Trio,@Earth Spear"
+		]
+	},
+	// Chamber of Birth
+	{
+		"name": "Birth West",
+		"access_rules": [
+			"start_birth",
+			"reg_birth_west"
+		]
+	},
+	{
+		"name": "Birth Skanda",
+		"access_rules": [
+			"reg_birth_skanda"
+		]
+	},
+	{
+		"name": "Birth Bottom",
+		"access_rules": [
+			"reg_birth_bottom"
+		]
+	},
+	{
+		"name": "Birth Northeast",
+		"access_rules": [
+			"reg_birth_northeast"
+		]
+	},
+	// Dimensional Corridor
+	{
+		"name": "Dimensional Lower",
+		"access_rules": [
+			"start_dimension",
+			"reg_dimension_lower"
+		]
+	},
+	{
+		"name": "Dimensional Upper",
+		"access_rules": [
+			"reg_dimension_upper"
+		]
+	},
+	// Dimensional Corridor
+	{
+		"name": "Mother Main",
+		"access_rules": [
+			"reg_mother"
+		]
+	},
+	{
+		"name": "Mother Lower",
+		"access_rules": [
+			"reg_mother_lower"
+		]
+	},
+	{
+		"name": "Mother West",
+		"access_rules": [
+			"reg_mother_west"
+		]
+	},
+	{
+		"name": "Mother East",
+		"access_rules": [
+			"reg_mother_east"
+		]
+	},
+	{
+		"name": "True Mother",
+		"access_rules": [
+			"reg_mother_true"
+		]
+	},
+	// Hell Temple
+	{
+		"name": "Hell Temple",
+		"access_rules": [
+			"reg_hell"
+		]
+	},
+
+	// Additional
+    {
+        "name": "Fairy Point",
+        "access_rules": [
+			"@Sky Main",
+			"@Extinction Main",
+			"@Twin Lower",
+			"@Endless Bottom",
+			"@Mother Main",
+			"@Illusion Middle",
+			"@Moonlight Lower",
+			"@Goddess Main",
+			"@Hell Temple"
+		]
+    },
+	//TODO: do fairies better, needs to include fairy point activation
+	//State: Key Fairy Access =>
+    {
+        "name": "Key Fairy Access",
+		"parent": "Fairy Point",
+        "access_rules": [
+			"@Software/Key Fairy"
+		]
+    },
+    {
+        "name": "Treasure Fairy Access",
+		"parent": "Fairy Point",
+        "access_rules": [
+			"@Software/Treasure Fairy"
+		]
+    }
+]

@@ -1,0 +1,171 @@
+{
+	"tracker_horizontal": {
+		"type": "container",
+		"background": "#877373",
+		"content": {
+			"type": "dock",
+			"dropshadow": true,
+			"content": [
+				{
+					"type": "dock",
+					"dock": "left",
+					"content": 
+					[
+						{
+							"type": "dock",
+							"v_alignment": "stretch",
+							"margin": "0,0,3,0",
+							"content": 
+							[
+								{
+									"type": "group",
+									"header": "Items",
+									"-header_content": {
+										"type": "button_popup",
+										"margin": "0, 0, 20, 0",
+										"style": "image",
+										"image": "images/Setting_btn.png",
+										"layout": "setting_grid"
+									},
+									"dock": "top",
+									"content": {
+										"type": "layout",
+										"key": "shared_item_grid"
+									}
+								},
+								{
+									"type": "group",
+									"header": "Modes",
+									"header_content": {
+										"type": "button_popup",
+										"margin": "0, 0, 20, 0",
+										"style": "image",
+										"image": "images/Setting_btn.png",
+										"layout": "setting_grid"
+									},
+									"dock": "top",
+									"content": {
+										"type": "layout",
+										"key": "shared_mode_grid"
+									}
+								},
+								{
+									"type": "itemgrid",
+									"h_alignment": "left",
+									"dock": "top",
+									"item_margin": "1,1",
+									"item_height": 40,
+									"item_width": 120,
+									"rows": [
+										[
+											"start_random_item"
+										]
+									]
+								},
+								{
+									"type": "group",
+									"header": "Pinned Locations",
+									"max_width": 276,
+									"content": {
+										"type": "recentpins",
+										"style": "wrap",
+										"h_alignment": "left",
+										"v_alignment": "stretch",
+										"orientation": "horizontal",
+										"compact": true
+									}
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "group",
+					"dock": "top",
+					"content": {
+						"type": "layout",
+						"key": "map_tabs"
+					}
+				}
+			]
+		}
+	},
+	"tracker_vertical": {
+		"type": "container",
+		"background": "#877373",
+		"content": {
+			"type": "dock",
+			"dropshadow": true,
+			"content": [
+				{
+					"type": "dock",
+					"dock": "bottom",
+					"v_alignment": "stretch",
+					"content": 
+					[
+						{
+							"type": "dock",
+							"content": 
+							[
+								{
+									"type": "group",
+									"header": "Items",
+									"header_content": {
+										"type": "button_popup",
+										"margin": "0, 0, 20, 0",
+										"style": "image",
+										"image": "images/Setting_btn.png",
+										"layout": "setting_grid"
+											},
+									"margin": "0,0,3,0",
+									"dock": "top",
+									"content": {
+									"type": "layout",
+									"key": "shared_item_grid"
+									}
+								},
+								{
+									"type": "group",
+									"header": "Modes",
+									"margin": "0,0,3,0",
+									"header_content": {
+										"type": "button_popup",
+										"margin": "0, 0, 20, 0",
+										"style": "image",
+										"image": "images/Setting_btn.png",
+										"layout": "setting_grid"
+									},
+									"dock": "bottom",
+									"content": {
+										"type": "layout",
+										"key": "shared_mode_grid"
+									}
+								}
+							]
+						},
+						{
+							"type": "group",
+							"header": "Pinned Locations",
+							"content": {
+								"type": "recentpins",
+								"style": "wrap",
+								"h_alignment": "stretch",
+								"v_alignment": "stretch",
+								"orientation": "vertical",
+								"compact": true
+							}
+						}
+					]
+				},
+				{
+					"type": "group",
+					"dock": "top",
+					"content": {
+						"type": "layout",
+						"key": "map_tabs"
+					}
+				}
+			]
+		}
+	}
+}

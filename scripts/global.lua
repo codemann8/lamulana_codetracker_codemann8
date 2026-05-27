@@ -1,0 +1,123 @@
+STATUS = {}
+STATUS.START_CLOCK = os.clock()
+STATUS.START_DATE = os.date("*t")
+STATUS.TRACKER_READY = false
+STATUS.ACCESS_COUNTER = 0
+
+CACHE = {}
+INSTANCE = {}
+INSTANCE.LOCATION_CACHE = {}
+INSTANCE.MISSING_SECTIONS = {}
+
+function loadModes()
+    CACHE.MODES = {
+        ['gate_mode'] = GateMode(false):linkSurrogate(GateMode(true)),
+        ['door_mode'] = DoorMode(false):linkSurrogate(DoorMode(true)),
+        ['entrance_mode'] = EntranceMode(false):linkSurrogate(EntranceMode(true))
+    }
+end
+
+function loadStartLocations()
+    StartLocation("Reset Starting Location", "random")
+    StartLocation("Start At Surface", "surface")
+    StartLocation("Start At Gate of Guidance", "guidance")
+    StartLocation("Start At Mausoleum of Giants", "mausoleum")
+    StartLocation("Start At Temple of the Sun", "sun")
+    StartLocation("Start At Spring in the Sky", "sky")
+    StartLocation("Start At Inferno Cavern", "inferno")
+    StartLocation("Start At Chamber of Extinction", "extinction")
+    StartLocation("Start At Endless Corridor", "endless")
+    StartLocation("Start At Twin Labyrinths (Front)", "twinfront")
+    StartLocation("Start At Gate of Illusion", "illusion")
+    StartLocation("Start At Graveyard of the Giants", "graveyard")
+    StartLocation("Start At Temple of the Moonlight", "moonlight")
+    StartLocation("Start At Tower of Goddess", "goddess")
+    StartLocation("Start At Tower of Ruin", "ruin")
+    StartLocation("Start At Chamber of Birth", "birth")
+    StartLocation("Start At Dimensional Corridor", "dimension")
+    StartLocation("Start At Twin Labyrinths (Back)", "twinback")
+end
+
+function loadSealLocations()
+    SealLocation("Surface Waterfall Seal", "surface_waterfall")
+    SealLocation("Surface Above Hot Spring Seal", "surface_hotspring")
+    SealLocation("Light the Heavens Seal", "guidance")
+    SealLocation("Mulbruk Seal", "sun_mulbruk")
+    SealLocation("Unlock East Exit Seal", "sun_exit")
+    SealLocation("Unlock Discount Shop Seal", "sun_shop")
+    SealLocation("Sky Chest Seal", "sky_chest")
+    SealLocation("Fishman Shop Seal", "sky_shop")
+    SealLocation("Bahamut Seal", "sky_bahamut")
+    SealLocation("Inferno Seal", "inferno")
+    SealLocation("Extinction Seal", "extinction")
+    SealLocation("Endless Corridor Shop Seal", "endless")
+    SealLocation("Illusion Seal", "illusion")
+    SealLocation("Graveyard Seal", "graveyard")
+    SealLocation("Moonlight Seal", "moonlight")
+    SealLocation("Tower of Ruin Seal", "ruin")
+    SealLocation("Dimensional Corridor Seal", "dimension")
+    SealLocation("Mother Quad Seal 1", "mother_quad1")
+    SealLocation("Mother Quad Seal 2", "mother_quad2")
+    SealLocation("Mother Quad Seal 3", "mother_quad3")
+    SealLocation("Mother Quad Seal 4", "mother_quad4")
+    SealLocation("Mother Spike Chest Seal", "mother_spike")
+end
+
+function initialize()
+    if Tracker.ActiveVariantUID == "standard" then
+        initMissingSections()
+        CACHE.CaptureBadges = {}
+    end
+    updateLayout()
+end
+
+function initMissingSections()
+    --It is possible to define locations in separate pieces that use an identical Location Header name,
+    --and they all do correctly show up on their respective maps, but the problem is only the first
+    --Location Header is able to be retrieved by Tracker:FindObjectForCode(), so this bit of code
+    --loops thru all the Map Locations and stores the locations that FindObjectForCode() cannot.
+    --Beware, the locations that end up here probably cannot be referenced in logic access rules.
+    local maps = Layout:FindLayout("search_maps").Root.Maps:GetEnumerator()
+    maps:MoveNext()
+    while (maps.Current ~= nil) do
+        local locations = maps.Current.Locations:GetEnumerator()
+        locations:MoveNext()
+        while (locations.Current ~= nil) do
+            if maps.Current.Name == "world" then
+                INSTANCE.LOCATION_CACHE[locations.Current.Location.Name] = locations.Current.Location
+            end
+            local sections = locations.Current.Location.Sections:GetEnumerator()
+            sections:MoveNext()
+            while (sections.Current ~= nil) do
+                if not Tracker:FindObjectForCode("@" .. locations.Current.Location.Name .. "/" .. sections.Current.Name) then
+                    INSTANCE.MISSING_SECTIONS["@" .. locations.Current.Location.Name .. "/" .. sections.Current.Name] = sections.Current
+                end
+                sections:MoveNext()
+            end
+            locations:MoveNext()
+        end
+        maps:MoveNext()
+    end
+end
+
+function updateLayout(setting)
+    if Tracker.ActiveVariantUID == "standard" then
+        if CONFIG.PREFERENCE_ENABLE_DEBUG_LOGGING then
+            print("Updating layout")
+        end
+
+        Tracker.DisplayAllLocations = true
+        Tracker.AlwaysAllowClearing = true
+    end
+end
+
+function findObjectForCode(code)
+    if code:find("^@") then
+        local loc = Tracker:FindObjectForCode(code)
+        if not loc then
+            loc = INSTANCE.MISSING_SECTIONS[code]
+        end
+        return loc
+    end
+    return Tracker:FindObjectForCode(code)
+end

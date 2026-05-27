@@ -1,0 +1,159 @@
+{
+	"shared_item_grid": {
+		"type": "itemgrid",
+		"h_alignment": "center",
+		"item_margin": "1,1",
+		"item_size": 30,
+		"rows": [
+			[
+				"whip",
+				"knife",
+				"keysword",
+				"axe",
+				"katana",
+				"sacredorb",
+				"ankhjewel",
+				"shield"
+			],
+			[
+				"full_shuriken",
+				"full_rollingshuriken",
+				"full_earthspear",
+				"full_flaregun",
+				"full_bomb",
+				"full_chakram",
+				"full_caltrops",
+				"full_pistol"
+			],
+			[
+				"full_handscanner",
+				"full_djedpillar",
+				"vessel",
+				"full_holygrail",
+				"philosophersocarina",
+				"hermesboots",
+				"grappleclaw",
+				"feather"
+			],
+			[
+				"lampoftime",
+				"isispendant",
+				"bronzemirror",
+				"",
+				"originsigil",
+				"birthsigil",
+				"lifesigil",
+				"deathsigil"
+			],
+			[
+				"helmet",
+				"fruitofeden",
+				"twinstatue",
+				"planemodel",
+				"keyofeternity",
+				"dimensionalkey",
+				"cogofthesoul",
+				"torudeexe"
+			],
+			[
+				"womanstatue",
+				"dragonbone",
+				"DBPlace",
+				"crystalskull",
+				"serpentstaff",
+				"ring",
+				"",
+				"mulanatalisman"
+			],
+			[
+				"diary",
+				"talisman",
+				"eyeoftruth",
+				"pepper",
+				"treasures",
+				"pochettekey",
+				"minidoll",
+				"magatamajewel"
+			],
+			[
+				"bookofthedead",
+				"scalesphere",
+				"icecape",
+				"",
+				"glove",
+				"anchor",
+				"guildexe",
+				"gauntlet"
+			],
+			[
+				"amphisbaena",
+				"sakit",
+				"ellmac",
+				"bahamut",
+				"viy",
+				"palenque",
+				"baphomet",
+				"tiamat"
+			],
+			[
+				"msx2",
+				"miracleexe",
+				"mekuriexe",
+				"randcexe",
+				"moveexe",
+				"deathvexe",
+				"lamulanaexe",
+				"fairyclothes"
+			]
+			//[
+			//],
+			//[
+			//	"spaulder",
+			//	"waterproofcase",
+			//	"heatproofcase",
+			//	"xmailer",
+			//	"bunemon",
+			//	"bunplus",
+			//	"emusic",
+			//	"beolamu"
+			//],
+			//[
+			//	"shellhorn",
+			//	"glove",
+			//	"crucifix",
+			//	"scriptures",
+			//	"bracelet",
+			//	"perfume",
+			//	"capstar",
+			//	"bounce"
+			//]
+		]
+	},
+	"shared_mode_grid": {
+		"type": "itemgrid",
+		"h_alignment": "left",
+		"item_margin": "1,1",
+		"item_size": 40,
+		"rows": [
+			[
+				"gate_shuffle_small",
+				"door_shuffle_small",
+				"entrance_shuffle_small"
+			]
+		]
+	},
+	//TODO: Remove v
+	"starting_location_grid": {
+		"type": "itemgrid",
+		"h_alignment": "center",
+		"item_margin": "1,1",
+		"item_height": 40,
+		"item_width": 80,
+		"rows": [
+			
+			[
+				"startingAreaLocationIsSurface","startingWeaponPistol"
+			]
+		]
+	}
+}

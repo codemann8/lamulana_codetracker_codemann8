@@ -1,0 +1,572 @@
+[
+	{
+		"name": "Bosses",
+		"sections": [
+			{
+				"name": "Anubis",
+				"access_rules": [
+					"@Attack/Main",
+					"@Shuriken,ring",
+					"@Rolling Shuriken",
+					"@Chakram",
+					"@Caltrops",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Argus",
+				"access_rules": [
+					"@Attack/Main",
+					"@Shuriken",
+					"@Rolling Shuriken,lamp",
+					"@Earth Spear,lamp",
+					"@Flare Gun,lamp",
+					"@Bomb",
+					"@Chakram",
+					"@Caltrops",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Ba",
+				"access_rules": [
+					"@Attack/Main",
+					"@Attack/S-Above"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Backbeard & Tai Sui",
+				"access_rules": [
+					"@Attack/Main,@2-Orb HP",
+					"katana",
+					"axe",
+					"knife",
+					//TODO: Subweapon only
+					"subonly,@Shuriken,ring,@6-Orb HP",
+					"subonly,@Shuriken,@Rolling Shuriken,ring,@2-Orb HP",
+					"subonly,@Shuriken,@Earth Spear,ring,@2-Orb HP",
+					"subonly,@Shuriken,@Flare Gun,ring,@2-Orb HP",
+					"subonly,@Shuriken,@Bomb,ring,@2-Orb HP",
+					"subonly,@Shuriken,@Chakram,ring,@2-Orb HP",
+					"subonly,@Shuriken,@Caltrops,ring,@2-Orb HP",
+					"subonly,@Shuriken,@Pistol,ring,@4-Orb HP",
+					"subonly,@Rolling Shuriken,@Earth Spear,ring,@2-Orb HP",
+					"subonly,@Rolling Shuriken,@Flare Gun,ring,@2-Orb HP",
+					"subonly,@Rolling Shuriken,@Chakram,ring,@2-Orb HP",
+					"subonly,@Rolling Shuriken,@Caltrops,ring,@2-Orb HP",
+					"subonly,@Rolling Shuriken,@Pistol,ring,@4-Orb HP",
+					"subonly,@Attack/Vertical,ring,feather,hermesboots,@6-Orb HP",
+					"subonly,@Caltrops,@Chakram,ring,@2-Orb HP",
+					"subonly,@Caltrops,@Pistol,ring,@4-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Buer",
+				"access_rules": [
+					"axe",
+					"chainwhip",
+					"keyswordplus",
+					"@Attack/Subweapon",
+					"katana,@1-Orb HP",
+					"knife,@2-Orb HP",
+					"keysword,@2-Orb HP",
+					"whip,@2-Orb HP",
+					//TODO: D-Boost
+					"dboost,@Attack/Main"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Centimani",
+				"access_rules": [
+					"@Attack/4+,@1-Orb HP",
+					"@Attack/Main,@3-Orb HP",
+					"@Flare Gun,ring,@4-Orb HP",
+					"@Chakram,ring",
+					"@Pistol",
+					//TODO: Subweapon only
+					"subonly,@Shuriken,ring,@Flare Gun,@2-Orb HP",
+					"subonly,@Rolling Shuriken,@Flare Gun,@2-Orb HP",
+					"subonly,@Earth Spear,@Flare Gun,@2-Orb HP",
+					"subonly,@Bomb,@Flare Gun,@2-Orb HP",
+					"subonly,@Chakram,@1-Orb HP",
+					"subonly,@Caltrops,@1-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Chi You",
+				"access_rules": [
+					"chainwhip,@5-Orb HP",
+					"chainwhip,sacredorb:160,@Software/Whip",
+					"chainwhip,sacredorb:128,@Software/Revive Whip",
+					"flailwhip,@3-Orb HP,@Attack/Forward",
+					"katana,@4-Orb HP,@Attack/Forward",
+					"katana,sacredorb:128,@Software/Non-Whip",
+					"katana,sacredorb:96,@Software/Revive Non-Whip",
+					"axe,@4-Orb HP,@Attack/Forward",
+					"axe,sacredorb:128,@Software/Non-Whip",
+					"axe,sacredorb:96,@Software/Revive Non-Whip",
+					"@Chakram,ring",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Kamaitachi",
+				"access_rules": [
+					"@Attack/Main",
+					"@Shuriken,ring",
+					"@Rolling Shuriken,@4-Orb HP",
+					"@Earth Spear,feather,@4-Orb HP",
+					"@Flare Gun,ring,@4-Orb HP",
+					"@Bomb",
+					"@Chakram",
+					"@Caltrops",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Nuckelavee",
+				"access_rules": [
+					"@Attack/Far",
+					"katana",
+					"knife,feather",
+					"@Earth Spear,feather",
+					"@Flare Gun,lamp",
+					"@Shuriken",
+					"@Bomb",
+					"@Chakram,ring",
+					"@Caltrops",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Nuwa",
+				"access_rules": [
+					"@Attack/DPS,feather,lamp",
+					"@Attack/4+,@3-Orb HP,feather,lamp,silvershield",
+					"@Chakram,ring,@5-Orb HP,feather",
+					"@Pistol,feather",
+					//TODO: Featherless?
+					"featherless,@Attack/DPS,lamp",
+					"featherless,@Attack/4+,@3-Orb HP,lamp,silvershield",
+					"featherless,@Chakram,ring,@5-Orb HP",
+					"featherless,@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Ox-head & Horse-face",
+				"access_rules": [
+					"@Attack/4+,feather,@4-Orb HP,silvershield",
+					"feather,@Pistol",
+					//TODO: Subweapon only
+					"subonly,@Shuriken,ring,feather,@6-Orb HP,silvershield",
+					"subonly,@Shuriken,@Rolling Shuriken,feather,@6-Orb HP,silvershield",
+					"subonly,@Shuriken,@Caltrops,feather,@6-Orb HP,silvershield",
+					"subonly,@Rolling Shuriken,@Bomb,feather,@6-Orb HP,silvershield",
+					"subonly,@Rolling Shuriken,@Caltrops,feather,@6-Orb HP,silvershield",
+					"subonly,@Bomb,@Caltrops,feather,@6-Orb HP,silvershield",
+					//TODO: Featherless?
+					"featherless,axe,@4-Orb HP,silvershield",
+					"featherless,@Chakram,ring,@4-Orb HP,silvershield"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Pazuzu",
+				"access_rules": [
+					"@Attack/4+,lamp",
+					"chainwhip,@5-Orb HP",
+					"axe,@4-Orb HP",
+					"katana,@4-Orb HP",
+					"flailwhip,@3-Orb HP",
+					"chainwhip,sacredorb:160,@Software/Whip",
+					"chainwhip,sacredorb:128,@Software/Revive Whip",
+					"axe,sacredorb:128,@Software/Non-Whip",
+					"axe,sacredorb:96,@Software/Revive Non-Whip",
+					"katana,sacredorb:128,@Software/Non-Whip",
+					"katana,sacredorb:96,@Software/Revive Non-Whip",
+					"@Shuriken",
+					"@Chakram",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Peryton",
+				"access_rules": [
+					"knife",
+					"katana",
+					"@Earth Spear",
+					"@Attack/4+,lamp",
+					"chainwhip,@4-Orb HP",
+					"chainwhip,@3-Orb HP,gauntlet",
+					"chainwhip,sacredorb:128,@Software/Whip",
+					"chainwhip,sacredorb:96,@Software/Revive Whip",
+					"chainwhip,gauntlet,sacredorb:96,@Software/Whip",
+					"axe,@3-Orb HP",
+					"axe,@2-Orb HP,gauntlet",
+					"@Attack/Main,@Flare Gun,@6-Orb HP,gauntlet",
+					"@Attack/Main,@Rolling Shuriken,ring,@6-Orb HP,gauntlet",
+					//TODO: Subweapon only
+					"subonly,@Chakram,ring,@4-Orb HP",
+					"subonly,@Pistol,@4-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Skanda",
+				"access_rules": [
+					"chainwhip,@6-Orb HP",
+					"axe,@6-Orb HP",
+					"katana,@6-Orb HP",
+					"flailwhip,@4-Orb HP",
+					"chainwhip,sacredorb:192,@Software/Whip",
+					"chainwhip,sacredorb:160,@Software/Revive Whip",
+					"axe,sacredorb:192,@Software/Non-Whip",
+					"axe,sacredorb:160,@Software/Revive Non-Whip",
+					"katana,sacredorb:192,@Software/Non-Whip",
+					"katana,sacredorb:160,@Software/Revive Non-Whip",
+					"@Attack/DPS,lamp",
+					"@Pistol",
+					//TODO: Subweapon only
+					"subonly,@Shuriken,ring,feather,@8-Orb HP",
+					"subonly,@Rolling Shuriken,feather,@8-Orb HP",
+					"subonly,@Earth Spear,feather,@8-Orb HP",
+					"subonly,@Earth Spear,ring,feather,@6-Orb HP",
+					"subonly,@Chakram,feather,@8-Orb HP",
+					"subonly,@Chakram,ring,feather,@6-Orb HP",
+					"subonly,@Caltrops,@6-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Thunderbird",
+				"access_rules": [
+					"@Attack/4+,sacredorb:96",
+					"@Attack/Main,lamp",
+					"@Shuriken,ring,lamp",
+					"@Earth Spear,lamp",
+					"@Flare Gun,ring,feather,lamp",
+					"diff_normal,@Shuriken,ring,@4-Orb HP,feather",
+					"@Shuriken,ring,@6-Orb HP,feather",
+					"@Earth Spear,@4-Orb HP,feather",
+					"@Chakram,feather",
+					"@Caltrops,@4-Orb HP,feather",
+					"@Attack/Main,@2-Orb HP,silvershield",
+					"@Attack/Subweapon,ring,@6-Orb HP,silvershield",
+					"@Chakram,ring",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Vimana",
+				"access_rules": [
+					"@Attack/Main,@2-Orb HP",
+					"@Attack/Subweapon,@2-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Zu",
+				"access_rules": [
+					"flailwhip,@3-Orb HP",
+					"axe,@4-Orb HP",
+					"chainwhip,@4-Orb HP",
+					"@Attack/4+,lamp",
+					"@Chakram,ring,lamp",
+					"@Caltrops,lamp",
+					"@Pistol,lamp"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Hell Temple Bosses",
+				"access_rules": [
+					"flailwhip,@8-Orb HP,lamp,hermesboots",
+					"diff_normal,katana,@8-Orb HP,lamp,hermesboots",
+					"diff_normal,keyswordplus,@8-Orb HP,lamp,hermesboots",
+					"diff_normal,flailwhip,@8-Orb HP,hermesboots",
+					"diff_normal,flailwhip,@8-Orb HP,lamp",
+					"diff_normal,sacredorb:288,hermesboots,axe,gauntlet,@Software/Iframes",
+					"diff_normal,sacredorb:256,hermesboots,axe,gauntlet,@Software/Iframes Revive",
+					"diff_normal,sacredorb:288,lamp,axe,gauntlet,@Software/Iframes",
+					"diff_normal,sacredorb:256,lamp,axe,gauntlet,@Software/Iframes Revive",
+					//TODO: Subweapon only
+					"subonly,@Chakram,ring,@8-Orb HP,lamp,hermesboots",
+					"subonly,@Pistol,@Bomb,@Earth Spear,@8-Orb HP,lamp,hermesboots",
+					"subonly,diff_normal,sacredorb:288,hermesboots,@Pistol,@Bomb,@Earth Spear,@Software/Iframes",
+					"subonly,diff_normal,sacredorb:256,hermesboots,@Pistol,@Bomb,@Earth Spear,@Software/Iframes Revive",
+					"subonly,diff_normal,sacredorb:288,lamp,@Pistol,@Bomb,@Earth Spear,@Software/Iframes",
+					"subonly,diff_normal,sacredorb:256,lamp,@Pistol,@Bomb,@Earth Spear,@Software/Iframes Revive",
+				],
+				"item_count": 1
+			},
+
+			// Dimensional Bosses
+			{
+				"name": "Kulullu",
+				"access_rules": [
+					"chainwhip,@6-Orb HP,helmet",
+					"axe,@5-Orb HP,helmet",
+					"flailwhip,@4-Orb HP,helmet",
+					"chainwhip,sacredorb:192,@Software/Whip,helmet",
+					"chainwhip,sacredorb:160,@Software/Revive Whip,helmet",
+					"axe,sacredorb:160,@Software/Non-Whip,helmet",
+					"axe,sacredorb:128,@Software/Revive Non-Whip,helmet",
+					"flailwhip,sacredorb:160,@Software/Whip,helmet",
+					"flailwhip,sacredorb:128,@Software/Whip,helmet",
+					"@Shuriken,ring,@3-Orb HP",
+					"@Chakram,@3-Orb HP",
+					"@Pistol,@3-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Dimensional Left",
+				"access_rules": [
+					"@Bosses/Kulullu,@Attack/Main",
+					"@Chakram,lamp",
+					"@Chakram,ring",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Angel Shield Children",
+				"access_rules": [
+					"chainwhip,@6-Orb HP",
+					"axe,@5-Orb HP",
+					"whip,sacredorb:192,@Software/Whip",
+					"whip,sacredorb:160,@Software/Revive Whip",
+					"axe,sacredorb:160,@Software/Non-Whip",
+					"axe,sacredorb:128,@Software/Revive Non-Whip",
+					"flailwhip,@4-Orb HP",
+					"keyswordplus,@4-Orb HP",
+					"chainwhip,sacredorb:160,@Software/Whip",
+					"chainwhip,sacredorb:128,@Software/Revive Whip",
+					//TODO: Subweapon only
+					"subonly,diff_normal,@Rolling Shuriken,@Caltrops,@6-Orb HP",
+					"subonly,@Flare Gun,@Chakram,ring,@5-Orb HP",
+					"subonly,@Flare Gun,@Pistol,ring,@5-Orb HP,hermesboots",
+					"subonly,@Flare Gun,@Bomb,@Pistol,@5-Orb HP,hermesboots",
+					"subonly,@Flare Gun,@Bomb,@Caltrops,@Shuriken,@5-Orb HP",
+					"subonly,@Flare Gun,@Bomb,@Caltrops,@Rolling Shuriken,@5-Orb HP",
+					"subonly,@Flare Gun,@Bomb,@Caltrops,@Earth Spear,@5-Orb HP",
+					"subonly,@Flare Gun,@Bomb,@Caltrops,@Chakram,@5-Orb HP",
+					"subonly,@Flare Gun,@Bomb,@Caltrops,@Pistol,@5-Orb HP",
+					"subonly,@Flare Gun,@Caltrops,@Chakram,@5-Orb HP",
+					"subonly,@Flare Gun,@Caltrops,@Pistol,@5-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Dimensional Right",
+				"access_rules": [
+					"@Attack/Main,@8-Orb HP,silvershield",
+					"@Attack/Main,@6-Orb HP,lamp",
+					"@Chakram,@8-Orb HP,silvershield",
+					"@Chakram,@6-Orb HP,lamp",
+					"@Pistol,@8-Orb HP,silvershield",
+					"@Pistol,@6-Orb HP,lamp",
+					"@Shuriken,@Earth Spear,ring,@8-Orb HP,lamp",
+					"@Shuriken,@Rolling Shuriken,ring,@8-Orb HP,lamp",
+					"@Rolling Shuriken,@Earth Spear,@Bomb,@8-Orb HP,lamp",
+					"@Rolling Shuriken,@Caltrops,@8-Orb HP,lamp",
+					"@Rolling Shuriken,@Pistol,@8-Orb HP,lamp",
+					"@Earth Spear,@Caltrops,@8-Orb HP,lamp"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Ushumgallu",
+				"access_rules": [
+					"axe,feather,@4-Orb HP",
+					"chainwhip,feather,@4-Orb HP",
+					"@Chakram,feather,@4-Orb HP",
+					"@Caltrops,feather,@4-Orb HP",
+					"@Pistol,feather,@4-Orb HP",
+					"@Shuriken,ring,feather,@4-Orb HP,silvershield",
+					"@Rolling Shuriken,feather,@4-Orb HP,silvershield"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Mushussu",
+				"access_rules": [
+					"flailwhip,gauntlet,hermesboots,@8-Orb HP",
+					"axe,gauntlet,hermesboots,@8-Orb HP",
+					"flailwhip,feather,@4-Orb HP",
+					"axe,feather,@4-Orb HP",
+					"keyswordplus,feather,@4-Orb HP",
+					"katana,feather,@6-Orb HP",
+					"@Attack/Main,feather,@8-Orb HP",
+					"@Chakram,feather,@6-Orb HP",
+					"@Chakram,ring,feather,@4-Orb HP",
+					"diff_normal,@Caltrops,feather,@8-Orb HP",
+					"@Pistol,feather",
+					//TODO: Subweapon only
+					"subonly,@Shuriken,ring,feather,@8-Orb HP",
+					"subonly,@Shuriken,@Rolling Shuriken,feather,@8-Orb HP",
+					"subonly,@Rolling Shuriken,diff_normal,feather,@8-Orb HP",
+					"subonly,@Rolling Shuriken,@Bomb,feather,@8-Orb HP",
+					"subonly,@Rolling Shuriken,@Caltrops,feather,@8-Orb HP",
+					"subonly,diff_normal,@Flare Gun,ring,feather,@8-Orb HP",
+					"subonly,@Flare Gun,@Bomb,ring,feather,@8-Orb HP",
+					"subonly,@Flare Gun,@Caltrops,ring,feather,@8-Orb HP"
+				],
+				"item_count": 1
+			},
+
+			// Guardians
+			{
+				"name": "Amphisbaena",
+				"access_rules": [
+					"@Attack/Main",
+					"@Shuriken",
+					"@Rolling Shuriken,hermesboots",
+					"@Earth Spear,hermesboots",
+					"@Earth Spear,lamp",
+					"@Flare Gun",
+					"@Bomb",
+					"@Chakram",
+					"@Caltrops,hermesboots",
+					"@Caltrops,lamp",
+					"@Pistol"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Sakit",
+				"access_rules": [
+					"@Attack/Main,@2-Orb HP",
+					"@Flare Gun,@2-Orb HP",
+					"@Bomb,@Shuriken,@2-Orb HP",
+					"@Bomb,ring,@2-Orb HP",
+					"@Bomb,@Rolling Shuriken,@4-Orb HP",
+					"@Bomb,@Caltrops,@2-Orb HP",
+					"@Chakram,@2-Orb HP",
+					"@Pistol,@2-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Ellmac",
+				"access_rules": [
+					"@Attack/4+,@3-Orb HP",
+					"@Shuriken,@3-Orb HP",
+					"@Chakram,ring,@3-Orb HP",
+					"@Pistol,@3-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Bahamut",
+				"access_rules": [
+					"@Attack/Main,@4-Orb HP",
+					"@Flare Gun,@4-Orb HP",
+					"@Caltrops,@4-Orb HP",
+					"@Pistol,@4-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Viy",
+				"access_rules": [
+					"@Attack/4+,@5-Orb HP",
+					"@Attack/Main,@5-Orb HP,hermesboots",
+					"@Attack/Main,@5-Orb HP,feather",
+					"@Chakram,ring,@5-Orb HP",
+					"@Pistol,@5-Orb HP",
+					//TODO: Subweapon only
+					"subonly,@Shuriken,@Rolling Shuriken,ring,@5-Orb HP,silvershield,hermesboots",
+					"subonly,@Shuriken,@Rolling Shuriken,ring,@5-Orb HP,silvershield,feather",
+					"subonly,@5-Orb HP,Ring,@Shuriken,@Earth Spear,silvershield,hermesboots",
+					"subonly,@5-Orb HP,Ring,@Shuriken,@Earth Spear,silvershield,feather",
+					"subonly,@5-Orb HP,@Shuriken,@Chakram,silvershield,hermesboots",
+					"subonly,@5-Orb HP,@Shuriken,@Chakram,silvershield,feather",
+					"subonly,@5-Orb HP,Ring,@Shuriken,@Caltrops,silvershield,hermesboots",
+					"subonly,@5-Orb HP,Ring,@Shuriken,@Caltrops,silvershield,feather",
+					"subonly,@5-Orb HP,@Rolling Shuriken,@Earth Spear,silvershield,hermesboots",
+					"subonly,@5-Orb HP,@Rolling Shuriken,@Earth Spear,silvershield,feather",
+					"subonly,@5-Orb HP,@Rolling Shuriken,@Chakram,silvershield,hermesboots",
+					"subonly,@5-Orb HP,@Rolling Shuriken,@Chakram,silvershield,feather",
+					"subonly,@5-Orb HP,@Rolling Shuriken,@Caltrops,silvershield,hermesboots",
+					"subonly,@5-Orb HP,@Rolling Shuriken,@Caltrops,silvershield,feather",
+					"subonly,@5-Orb HP,@Earth Spear,@Chakram,silvershield,hermesboots",
+					"subonly,@5-Orb HP,@Earth Spear,@Chakram,silvershield,feather",
+					"subonly,@5-Orb HP,@Earth Spear,@Caltrops,silvershield,hermesboots",
+					"subonly,@5-Orb HP,@Earth Spear,@Caltrops,silvershield,feather",
+					"subonly,@5-Orb HP,@Chakram,@Caltrops,silvershield,hermesboots",
+					"subonly,@5-Orb HP,@Chakram,@Caltrops,silvershield,feather"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Palenque",
+				"access_rules": [
+					"@Rolling Shuriken,@6-Orb HP",
+					"@Chakram,@6-Orb HP",
+					"@Earth Spear,@6-Orb HP",
+					"@Pistol,@6-Orb HP"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Baphomet",
+				"access_rules": [
+					"@Bosses/Zu,@Bosses/Peryton,@7-Orb HP,silvershield,feather",
+					"@Bosses/Zu,@Bosses/Peryton,axe,@7-Orb HP,silvershield,hermesboots",
+					"@Bosses/Zu,@Bosses/Peryton,@Chakram,ring,@7-Orb HP,silvershield,hermesboots",
+					"@Bosses/Zu,@Bosses/Peryton,@Chakram,ring,@7-Orb HP,silvershield,feather",
+					"@Bosses/Zu,@Bosses/Peryton,@Pistol,@7-Orb HP,silvershield,hermesboots",
+					"@Bosses/Zu,@Bosses/Peryton,@Pistol,@7-Orb HP,silvershield,feather",
+					//TODO: Subweapon only
+					"subonly,@Bosses/Zu,@Bosses/Peryton,@Shuriken,@Caltrops,ring,@7-Orb HP,silvershield,hermesboots",
+					"subonly,@Bosses/Zu,@Bosses/Peryton,@Shuriken,@Caltrops,ring,@7-Orb HP,silvershield,feather",
+					"subonly,@Bosses/Zu,@Bosses/Peryton,@Rolling Shuriken,@Caltrops,ring,@7-Orb HP,silvershield,feather"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Tiamat",
+				"access_rules": [
+					"flailwhip,@8-Orb HP,feather",
+					"axe,@8-Orb HP,feather",
+					"chainwhip,@8-Orb HP,feather,angelshield",
+					"chainwhip,sacredorb:288,@Software/Iframes,@Caltrops",
+					"chainwhip,sacredorb:256,@Software/Iframes Revive,@Caltrops",
+					"katana,gauntlet,sacredorb:288,@Software/Iframes,@Caltrops",
+					"katana,gauntlet,sacredorb:256,@Software/Iframes Revive,@Caltrops",
+					"keyswordplus,sacredorb:288,@Software/Iframes,@Caltrops",
+					"keyswordplus,sacredorb:256,@Software/Iframes Revive,@Caltrops",
+					"axe,gauntlet,sacredorb:288,@Software/Iframes,@Caltrops",
+					"axe,gauntlet,sacredorb:256,@Software/Iframes Revive,@Caltrops",
+					//TODO: Subweapon only
+					"subonly,@Bomb,@Flare Gun,ring,sacredorb:288,@Software/Iframes,feather,@Caltrops,angelshield,fairyclothes",
+					"subonly,@Bomb,@Flare Gun,ring,sacredorb:352,@Software/Iframes,feather,@Caltrops,angelshield"
+				],
+				"item_count": 1
+			},
+			{
+				"name": "Mother",
+				"access_rules": [
+					"@Attack/Main,@8-Orb HP,feather",
+					//TODO: Subweapon only
+					"subonly,@Flare Gun,@Chakram,@Bomb,ring,@8-Orb HP,feather,silvershield",
+					"subonly,@Flare Gun,@Chakram,@Caltrops,ring,@8-Orb HP,feather,silvershield"
+				],
+				"item_count": 1
+			}
+		]
+	}
+]

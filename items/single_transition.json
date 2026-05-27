@@ -1,0 +1,512 @@
+﻿[
+	{
+		"name": "tran_surface_r1",
+		"type": "toggle",
+		"img": "images/Single_Transition/SurfaceR1.png",
+		"codes": "tran_surface_r1"
+	},
+	{
+		"name": "tran_surface_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/SurfaceD1.png",
+		"codes": "tran_surface_d1"
+	},
+	{
+		"name": "tran_surface_d2",
+		"type": "toggle",
+		"img": "images/Single_Transition/SurfaceD2.png",
+		"codes": "tran_surface_d2"
+	},
+	{
+		"name": "tran_guidance_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GuidanceL1.png",
+		"codes": "tran_guidance_l1"
+	},
+	{
+		"name": "tran_guidance_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GuidanceU1.png",
+		"codes": "tran_guidance_u1"
+	},
+	{
+		"name": "tran_guidance_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GuidanceD1.png",
+		"codes": "tran_guidance_d1"
+	},
+	{
+		"name": "tran_guidance_d2",
+		"type": "toggle",
+		"img": "images/Single_Transition/GuidanceD2.png",
+		"codes": "tran_guidance_d2"
+	},
+	{
+		"name": "tran_mausoleum_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/MausoleumL1.png",
+		"codes": "tran_mausoleum_l1"
+	},
+	{
+		"name": "tran_mausoleum_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/MausoleumU1.png",
+		"codes": "tran_mausoleum_u1"
+	},
+	{
+		"name": "tran_mausoleum_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/MausoleumD1.png",
+		"codes": "tran_mausoleum_d1"
+	},
+	{
+		"name": "tran_sun_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/SunU1.png",
+		"codes": "tran_sun_u1"
+	},
+	{
+		"name": "tran_sun_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/SunL1.png",
+		"codes": "tran_sun_l1"
+	},
+	{
+		"name": "tran_sun_r1",
+		"type": "toggle",
+		"img": "images/Single_Transition/SunR1.png",
+		"codes": "tran_sun_r1"
+	},
+	{
+		"name": "tran_sun_r2",
+		"type": "toggle",
+		"img": "images/Single_Transition/SunR2.png",
+		"codes": "tran_sun_r2"
+	},
+	{
+		"name": "tran_spring_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/SpringD1.png",
+		"codes": "tran_spring_d1"
+	},
+	{
+		"name": "tran_inferno_r1",
+		"type": "toggle",
+		"img": "images/Single_Transition/InfernoR1.png",
+		"codes": "tran_inferno_r1"
+	},
+	{
+		"name": "tran_inferno_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/InfernoU1.png",
+		"codes": "tran_inferno_u1"
+	},
+	{
+		"name": "tran_inferno_u2",
+		"type": "toggle",
+		"img": "images/Single_Transition/InfernoU2.png",
+		"codes": "tran_inferno_u2"
+	},
+	{
+		"name": "tran_inferno_w1",
+		"type": "toggle",
+		"img": "images/Single_Transition/InfernoW1.png",
+		"codes": "tran_inferno_w1"
+	},
+	{
+		"name": "tran_extinction_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/ExtinctionL1.png",
+		"codes": "tran_extinction_l1"
+	},
+	{
+		"name": "tran_extinction_l2",
+		"type": "toggle",
+		"img": "images/Single_Transition/ExtinctionL2.png",
+		"codes": "tran_extinction_l2"
+	},
+	{
+		"name": "tran_extinction_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/ExtinctionU1.png",
+		"codes": "tran_extinction_u1"
+	},
+	{
+		"name": "tran_extinction_u2",
+		"type": "toggle",
+		"img": "images/Single_Transition/ExtinctionU2.png",
+		"codes": "tran_extinction_u2"
+	},
+	{
+		"name": "tran_extinction_u3",
+		"type": "toggle",
+		"img": "images/Single_Transition/ExtinctionU3.png",
+		"codes": "tran_extinction_u3"
+	},
+	{
+		"name": "tran_twin_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/TwinU1.png",
+		"codes": "tran_twin_u1"
+	},
+	{
+		"name": "tran_twin_u2",
+		"type": "toggle",
+		"img": "images/Single_Transition/TwinU2.png",
+		"codes": "tran_twin_u2"
+	},
+	{
+		"name": "tran_twin_u3",
+		"type": "toggle",
+		"img": "images/Single_Transition/TwinU3.png",
+		"codes": "tran_twin_u3"
+	},
+	{
+		"name": "tran_twin_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/TwinD1.png",
+		"codes": "tran_twin_d1"
+	},
+	{
+		"name": "tran_twin_d2",
+		"type": "toggle",
+		"img": "images/Single_Transition/TwinD2.png",
+		"codes": "tran_twin_d2"
+	},
+	{
+		"name": "tran_endless_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/EndlessL1.png",
+		"codes": "tran_endless_l1"
+	},
+	{
+		"name": "tran_endless_r1",
+		"type": "toggle",
+		"img": "images/Single_Transition/EndlessR1.png",
+		"codes": "tran_endless_r1"
+	},
+	{
+		"name": "tran_endless_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/EndlessU1.png",
+		"codes": "tran_endless_u1"
+	},
+	{
+		"name": "tran_endless_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/EndlessD1.png",
+		"codes": "tran_endless_d1"
+	},
+	{
+		"name": "tran_shrine_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/ShrineU1.png",
+		"codes": "tran_shrine_u1"
+	},
+	{
+		"name": "tran_shrine_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/ShrineD1.png",
+		"codes": "tran_shrine_d1"
+	},
+	{
+		"name": "tran_shrine_d2",
+		"type": "toggle",
+		"img": "images/Single_Transition/ShrineD2.png",
+		"codes": "tran_shrine_d2"
+	},
+	{
+		"name": "tran_shrine_d3",
+		"type": "toggle",
+		"img": "images/Single_Transition/ShrineD3.png",
+		"codes": "tran_shrine_d3"
+	},
+	{
+		"name": "tran_illusion_r1",
+		"type": "toggle",
+		"img": "images/Single_Transition/IllusionR1.png",
+		"codes": "tran_illusion_r1"
+	},
+	{
+		"name": "tran_illusion_r2",
+		"type": "toggle",
+		"img": "images/Single_Transition/IllusionR2.png",
+		"codes": "tran_illusion_r2"
+	},
+	{
+		"name": "tran_illusion_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/IllusionD1.png",
+		"codes": "tran_illusion_d1"
+	},
+	{
+		"name": "tran_illusion_d2",
+		"type": "toggle",
+		"img": "images/Single_Transition/IllusionD2.png",
+		"codes": "tran_illusion_d2"
+	},
+	{
+		"name": "tran_graveyard_r1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GraveyardR1.png",
+		"codes": "tran_graveyard_r1"
+	},
+	{
+		"name": "tran_graveyard_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GraveyardL1.png",
+		"codes": "tran_graveyard_l1"
+	},
+	{
+		"name": "tran_graveyard_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GraveyardU1.png",
+		"codes": "tran_graveyard_u1"
+	},
+	{
+		"name": "tran_graveyard_u2",
+		"type": "toggle",
+		"img": "images/Single_Transition/GraveyardU2.png",
+		"codes": "tran_graveyard_u2"
+	},
+	{
+		"name": "tran_graveyard_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GraveyardD1.png",
+		"codes": "tran_graveyard_d1"
+	},
+	{
+		"name": "tran_moonlight_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/MoonlightL1.png",
+		"codes": "tran_moonlight_l1"
+	},
+	{
+		"name": "tran_moonlight_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/MoonlightU1.png",
+		"codes": "tran_moonlight_u1"
+	},
+	{
+		"name": "tran_moonlight_u2",
+		"type": "toggle",
+		"img": "images/Single_Transition/MoonlightU2.png",
+		"codes": "tran_moonlight_u2"
+	},
+	{
+		"name": "tran_goddess_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GoddessL1.png",
+		"codes": "tran_goddess_l1"
+	},
+	{
+		"name": "tran_goddess_l2",
+		"type": "toggle",
+		"img": "images/Single_Transition/GoddessL2.png",
+		"codes": "tran_goddess_l2"
+	},
+	{
+		"name": "tran_goddess_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GoddessU1.png",
+		"codes": "tran_goddess_u1"
+	},
+	{
+		"name": "tran_goddess_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GoddessD1.png",
+		"codes": "tran_goddess_d1"
+	},
+	{
+		"name": "tran_goddess_w1",
+		"type": "toggle",
+		"img": "images/Single_Transition/GoddessW1.png",
+		"codes": "tran_goddess_w1"
+	},
+	{
+		"name": "tran_ruin_r1",
+		"type": "toggle",
+		"img": "images/Single_Transition/RuinR1.png",
+		"codes": "tran_ruin_r1"
+	},
+	{
+		"name": "tran_ruin_r2",
+		"type": "toggle",
+		"img": "images/Single_Transition/RuinR2.png",
+		"codes": "tran_ruin_r2"
+	},
+	{
+		"name": "tran_ruin_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/RuinL1.png",
+		"codes": "tran_ruin_l1"
+	},
+	{
+		"name": "tran_birth_r1",
+		"type": "toggle",
+		"img": "images/Single_Transition/BirthR1.png",
+		"codes": "tran_birth_r1"
+	},
+	{
+		"name": "tran_birth_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/BirthL1.png",
+		"codes": "tran_birth_l1"
+	},
+	{
+		"name": "tran_birth_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/BirthU1.png",
+		"codes": "tran_birth_u1"
+	},
+	{
+		"name": "tran_birth_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/BirthD1.png",
+		"codes": "tran_birth_d1"
+	},
+	{
+		"name": "tran_dimensional_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/DimensionalD1.png",
+		"codes": "tran_dimensional_d1"
+	},
+	{
+		"name": "tran_retromausoleum_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/RetromausoleumD1.png",
+		"codes": "tran_retromausoleum_d1"
+	},
+	{
+		"name": "tran_retromausoleum_u1",
+		"type": "toggle",
+		"img": "images/Single_Transition/RetromausoleumU1.png",
+		"codes": "tran_retromausoleum_u1"
+	},
+	{
+		"name": "tran_retroguidance_d1",
+		"type": "toggle",
+		"img": "images/Single_Transition/RetroguidanceD1.png",
+		"codes": "tran_retroguidance_d1"
+	},
+	{
+		"name": "tran_retroguidance_l1",
+		"type": "toggle",
+		"img": "images/Single_Transition/RetroguidanceL1.png",
+		"codes": "tran_retroguidance_l1"
+	},
+	{
+		"name": "tran_retrosurface_r1",
+		"type": "toggle",
+		"img": "images/Single_Transition/RetrosurfaceR1.png",
+		"codes": "tran_retrosurface_r1"
+	},
+	{
+		"name": "DoorF1",
+		"type": "toggle",
+		"img": "images/Door/Door_Illusion.png",
+		"codes": "DoorF1"
+	},
+	{
+		"name": "DoorF2",
+		"type": "toggle",
+		"img": "images/Door/Door_Graveyard.png",
+		"codes": "DoorF2"
+	},
+	{
+		"name": "DoorF3",
+		"type": "toggle",
+		"img": "images/Door/Door_Moon.png",
+		"codes": "DoorF3"
+	},
+	{
+		"name": "DoorF4",
+		"type": "toggle",
+		"img": "images/Door/Door_Babel.png",
+		"codes": "DoorF4"
+	},
+	{
+		"name": "DoorF5",
+		"type": "toggle",
+		"img": "images/Door/Door_Goddess.png",
+		"codes": "DoorF5"
+	},
+	{
+		"name": "DoorF6",
+		"type": "toggle",
+		"img": "images/Door/Door_Birth.png",
+		"codes": "DoorF6"
+	},
+	{
+		"name": "DoorF7",
+		"type": "toggle",
+		"img": "images/Door/Door_Nuwa.png",
+		"codes": "DoorF7"
+	},
+	{
+		"name": "DoorF8",
+		"type": "toggle",
+		"img": "images/Door/Door_DC.png",
+		"codes": "DoorF8"
+	},
+	{
+		"name": "DoorF9",
+		"type": "toggle",
+		"img": "images/Door/Door_Time.png",
+		"codes": "DoorF9"
+	},
+	{
+		"name": "DoorB1",
+		"type": "toggle",
+		"img": "images/Door/Door_Guidance.png",
+		"codes": "DoorB1"
+	},
+	{
+		"name": "DoorB2",
+		"type": "toggle",
+		"img": "images/Door/Door_Mausoleum.png",
+		"codes": "DoorB2"
+	},
+	{
+		"name": "DoorB3",
+		"type": "toggle",
+		"img": "images/Door/Door_Sun.png",
+		"codes": "DoorB3"
+	},
+	{
+		"name": "DoorB4",
+		"type": "toggle",
+		"img": "images/Door/Door_Viy.png",
+		"codes": "DoorB4"
+	},
+	{
+		"name": "DoorB5",
+		"type": "toggle",
+		"img": "images/Door/Door_Surface.png",
+		"codes": "DoorB5"
+	},
+	{
+		"name": "DoorB6",
+		"type": "toggle",
+		"img": "images/Door/Door_Jewel.png",
+		"codes": "DoorB6"
+	},
+	{
+		"name": "DoorB7",
+		"type": "toggle",
+		"img": "images/Door/Door_Spikes.png",
+		"codes": "DoorB7"
+	},
+	{
+		"name": "DoorB8",
+		"type": "toggle",
+		"img": "images/Door/Door_Endless.png",
+		"codes": "DoorB8"
+	},
+	{
+		"name": "DoorB9",
+		"type": "toggle",
+		"img": "images/Door/Door_Extinction.png",
+		"codes": "DoorB9"
+	}
+]

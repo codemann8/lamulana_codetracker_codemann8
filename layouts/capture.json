@@ -1,0 +1,320 @@
+{
+	"capture_item_grid": {
+		"type": "container",
+		"content": {
+			"type": "itemgrid",
+			"h_alignment": "center",
+			"item_margin": "1,2",
+			"rows": [
+				[
+					"ChainWhip",
+					"FlailWhip",
+					"Knife",
+					"keysword",
+					"Axe",
+					"Katana"
+				],
+				[
+					"single_orb",
+					"single_jewel",
+					"Buckler",
+					"SilverShield",
+					"AngelShield"
+				],
+				[
+					"Shuriken",
+					"RollingShuriken",
+					"EarthSpear",
+					"FlareGun",
+					"Bomb",
+					"Chakram",
+					"Caltrops",
+					"Pistol"
+				],
+				[
+					"ShurikenAmmo",
+					"RollingShurikenAmmo",
+					"EarthSpearAmmo",
+					"FlareGunAmmo",
+					"BombAmmo",
+					"ChakramAmmo",
+					"CaltropsAmmo",
+					"PistolAmmo"
+				],
+				[
+					"HandScanner",
+					"readerexe",
+					"DjedPillar",
+					"mantraexe",
+					"HolyGrail",
+					"miraiexe",
+					"Vessel",
+					"WomanStatue"
+				],
+				[
+					"DragonBone",
+					"DBPlace",
+					"",
+					"IsisPendant",
+					"BronzeMirror",
+					"HermesBoots",
+					"GrappleClaw",
+					"Feather"
+				],
+				[
+					"MiniDoll",
+					"MagatamaJewel",
+					"CogoftheSoul",
+					"LampofTime",
+					"PochetteKey",
+					"CrystalSkull",
+					"Pepper",
+					"KeyofEternity"
+				],
+				[
+					"SerpentStaff",
+					"MulanaTalisman",
+					"Diary",
+					"Talisman",
+					"OriginSeal",
+					"BirthSeal",
+					"LifeSeal",
+					"DeathSeal"
+				],
+				[
+					"Helmet",
+					"EyeofTruth",
+					"Ring",
+					"Scalesphere",
+					"Treasures",
+					"Anchor",
+					"PlaneModel",
+					"PhilosophersOcarina",
+				],
+				[
+					"BookoftheDead",
+					"FruitofEden",
+					"TwinStatue",
+					"DimensionalKey",
+					"IceCape",
+					"guildexe",
+					"torudeexe",
+					"Gauntlet"
+				],
+				[
+					"msx2",
+					"miracleexe",
+					"mekuriexe",
+					"randcexe",
+					"moveexe",
+					"deathvexe",
+					"lamulanaexe",
+					"fairy_clothes"
+				],
+				[
+				],
+				[
+				"spaulder",
+				"waterproof_case",
+				"heatproof_case",
+				"xmailer",
+				"bunemon",
+				"bunplus",
+				"emusic",
+				"beolamu"
+				],
+				[
+				"shell_horn",
+				"glove",
+				"crucifix",
+				"scriptures",
+				"bracelet",
+				"perfume",
+				"capstar",
+				"bounce"
+				]
+			]
+		}
+	},
+	"capture_transition_left_grid": {
+		"type": "itemgrid",
+		"h_alignment": "center",
+		"item_margin": "1,1",
+		"item_size": 60,
+		"rows": [
+			[
+				"cap_surface_d",
+				"cap_sun_r",
+				"cap_sun_r2",
+				"cap_inferno_ur",
+				"cap_endless_u",
+				"cap_time_u"
+			],
+			[
+				"cap_illusion_ur",
+				"cap_illusion",
+				"cap_graveyard_r",
+				"cap_ruin_dr",
+				"cap_ruin_ur",
+				"cap_birth_dl"
+			]
+		]
+	},
+	"capture_transition_right_grid": {
+		"type": "itemgrid",
+		"h_alignment": "center",
+		"item_margin": "1,1",
+		"item_size": 60,
+		"rows": [
+			[
+				"cap_guidance_ul",
+				"cap_mausoleum_l",
+				"cap_sun_l",
+				"cap_extinction_l",
+				"cap_extinction_l2",
+				"cap_time_u"
+			],
+			[
+				"cap_graveyard_dl",
+				"cap_moonlight_dl",
+				"cap_goddess_ur",
+				"cap_goddess_d",
+				"cap_ruin_l",
+				"cap_birth_r"
+			]
+		]
+	},
+	"capture_transition_up_grid": {
+		"type": "itemgrid",
+		"h_alignment": "center",
+		"item_margin": "1,1",
+		"item_size": 60,
+		"rows": [
+			[
+				"cap_surface",
+				"cap_guidance_dl",
+				"cap_guidance_dr",
+				"cap_mausoleum_r",
+				"cap_sky",
+				"cap_inferno_d",
+				"cap_twin_dl",
+				"cap_twin_dr",
+				"cap_time_u",
+				"cap_time_dr"
+			],
+			[
+				"cap_illusion_dl",
+				"cap_illusion_dr",
+				"cap_graveyard_dr",
+				"cap_goddess_ur",
+				"cap_birth_l",
+				"cap_endless_d",
+				"cap_dimension",
+				"cap_mother_l",
+				"cap_mother_r",
+				"cap_mother_dr"
+			]
+		]
+	},
+	"capture_transition_down_grid": {
+		"type": "itemgrid",
+		"h_alignment": "center",
+		"item_margin": "1,1",
+		"item_size": 60,
+		"rows": [
+			[
+				"cap_guidance_ur",
+				"cap_mausoleum_ul",
+				"cap_sun_ul",
+				"cap_inferno_ur",
+				"cap_inferno_ul",
+				"cap_extinction_u",
+				"cap_extinction_ur",
+				"cap_extinction_dr",
+				"cap_endless_u",
+				"cap_mother_u"
+			],
+			[
+				"cap_graveyard_ul",
+				"cap_graveyard_r",
+				"cap_moonlight_ul",
+				"cap_moonlight_u",
+				"cap_goddess_ul",
+				"cap_birth_u2",
+				"cap_twin",
+				"cap_twin_u",
+				"cap_twin_ur",
+				"cap_time_d"
+			]
+		]
+	},
+	"capture_ruindoor_grid": {
+		"type": "itemgrid",
+		"h_alignment": "center",
+		"item_margin": "1,1",
+		"item_size": 60,
+		"rows": [
+			[
+				"cap_surface_r",
+				"cap_guidance",
+				"cap_mausoleum",
+				"cap_sun_d",
+				"cap_inferno_d",
+				"cap_inferno_ul",
+				"cap_extinction_dr",
+				"cap_extinction_u2",
+				"cap_endless_u"
+			],
+			[
+				"cap_illusion_ul",
+				"cap_moonlight_dl",
+				"cap_graveyard",
+				"cap_goddess_d",
+				"cap_ruin_d",
+				"cap_ruin_ur",
+				"cap_birth_u2",
+				"cap_dimension",
+				"cap_time_d"
+			]
+		]
+	},
+	"capture_entrance_grid": {
+		"type": "itemgrid",
+		"h_alignment": "center",
+		"item_margin": "1,1",
+		"item_size": 30,
+		"rows": [
+			[
+				"cap_npc_xelpud",
+				"cap_npc_mulbruk",
+				"cap_npc_fairyqueen",
+				"cap_npc_strayfairy",
+				"cap_npc_slushfund",
+				"cap_npc_giantmopiran"
+			],
+			[
+				"cap_philosopher_alsedana",
+				"cap_philosopher_samaranta",
+				"cap_philosopher_giltoriyo",
+				"cap_philosopher_fobos"
+			],
+			[
+				"cap_shop",
+				"cap_shop_star",
+				"cap_shop_nebur",
+				"cap_shop_gyonin",
+				"cap_shop_littlebro",
+				"cap_shop_bigbro"
+			],
+			[
+				"cap_ammo_shuriken",
+				"cap_ammo_rolling",
+				"cap_ammo_spear",
+				"cap_ammo_flare",
+				"cap_ammo_bomb",
+				"cap_ammo_chakram",
+				"cap_ammo_caltrop"
+			]
+		]
+	}
+}

@@ -1,0 +1,685 @@
+[
+	{
+		"name": "Surface To Goddess Door",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 6620,
+				"y": 1290,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 936,
+				"y": 170,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"viy"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_surface",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Guidance To Illusion Door",
+		"parent": "Guidance Door",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 200,
+				"y": 1135,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1160,
+				"y": 151,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"bronzemirror,amphisbaena"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_guidance_door",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Mausoleum To Graveyard Door",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 2020,
+				"y": 1290,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2106,
+				"y": 212,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"bronzemirror,sakit"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_mausoleum",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Sun To Moonlight Door",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 2400,
+				"y": 2100,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 389,
+				"y": 597,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"bronzemirror,ellmac"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_sun",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Inferno To Ruin Pyramid Door",
+		"parent": "Inferno Spikes",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 715,
+				"y": 95,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1982,
+				"y": 1032,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_inferno_spikes",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Inferno To Ruin Lava Door",
+		"parent": "Inferno Boss",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2075,
+				"y": 2090,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2170,
+				"y": 1303,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_inferno_boss",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Extinction To Birth Door",
+		"parent": "Extinction Magatama",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 1335,
+				"y": 90,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 246,
+				"y": 795,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"bronzemirror,palenque"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_extinction_magatama",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Extinction To Time Door",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 4160,
+				"y": 2000,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 635,
+				"y": 1063,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"@Key Fairy Access"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_extinction",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Time To Extinction Door",
+		"parent": "Time Mausoleum",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "gate_of_time",
+				"x": 2235,
+				"y": 5135,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2817,
+				"y": 748,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_time_mausoleum",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Illusion To Guidance Door",
+		"parent": "Illusion Middle",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 1360,
+				"y": 580,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1515,
+				"y": 479,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"bronzemirror,amphisbaena"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_illusion_middle",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Graveyard To Mausoleum Door",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 1375,
+				"y": 1135,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2203,
+				"y": 661,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"bronzemirror,sakit"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_graveyard",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Moonlight To Sun Door",
+		"parent": "Moonlight Lower",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 1500,
+				"y": 2175,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 959,
+				"y": 701,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"bronzemirror,ellmac"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_moonlight_lower",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Goddess To Surface Door",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 960,
+				"y": 4220,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1569,
+				"y": 1499,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_goddess",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Ruin To Inferno Viy Door",
+		"parent": "Ruin Basement",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 2240,
+				"y": 2660,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2749,
+				"y": 1183,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_ruin_basement",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Ruin To Inferno Spikes Door",
+		"parent": "Ruin Pyramid",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 3520,
+				"y": 135,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2928,
+				"y": 832,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_ruin_pyramid",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Birth To Extinction Door",
+		"parent": "Birth Northeast",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 2240,
+				"y": 870,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 313,
+				"y": 1240,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [
+					"bronzemirror,palenque"
+				],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_birth_northeast",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Dimension To Endless Door",
+		"parent": "Dimensional Lower",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 950,
+				"y": 2725,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1729,
+				"y": 1849,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": [],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_dimension_lower",
+				"item_count": 1
+			}
+		]
+	}
+]
