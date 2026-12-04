@@ -3387,7 +3387,7 @@
 	},
 	{
 		"name": "Fountain of Heat",
-		"parent": "Ruin Main",
+		"parent": "Ruin Upper",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
 		"map_locations": [
@@ -3412,7 +3412,7 @@
 	},
 	{
 		"name": "Monument of Name",
-		"parent": "Ruin Main",
+		"parent": "Ruin Upper",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
 		"map_locations": [
@@ -3437,7 +3437,7 @@
 	},
 	{
 		"name": "Approach of the Philosophers",
-		"parent": "Ruin Main",
+		"parent": "Ruin Illusion",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
 		"map_locations": [
@@ -3462,7 +3462,7 @@
 	},
 	{
 		"name": "Efspi's Shop",
-		"parent": "Ruin Main",
+		"parent": "Ruin Upper",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
 		"map_locations": [
@@ -3544,7 +3544,8 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				// rando: Djed Pillar => Location: Tower of Ruin [Top], Mulana Talisman
+				"access_rules": [ "mulanatalisman" ]
 			}
 		]
 	},

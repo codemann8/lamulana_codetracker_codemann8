@@ -111,5 +111,58 @@
             "sacredorb:352",
             "sacredorb:320,@Software/Revive"
         ]
+    },
+
+    // ── State token helpers — item-based ───────────────────────────────────────
+
+    // State: Block Pushing
+    {
+        "name": "Block Pushing",
+        "access_rules": ["glove"]
+    },
+    // State: Literacy
+    {
+        "name": "Literacy",
+        "access_rules": ["handscanner,readerexe"]
+    },
+    // State: Mobility  (Feather OR Hermes' Boots)
+    {
+        "name": "Mobility",
+        "access_rules": ["feather", "hermesboots"]
+    },
+    // State: Can Reach East Sun  (Hermes' Boots to reach the east room of Sun)
+    {
+        "name": "Can Reach East Sun",
+        "access_rules": ["hermesboots"]
+    },
+    // State: Can Reach Illusion Dracuet  (Hand Scanner to open the Hand Scanner door)
+    {
+        "name": "Can Reach Illusion Dracuet",
+        "access_rules": ["handscanner"]
+    },
+    // State: Can Climb to Dimensional Grail  (Feather to reach the high platform)
+    {
+        "name": "Can Climb to Dimensional Grail",
+        "access_rules": ["feather"]
+    },
+    // State: Can Reach Mini Doll  (Anchor to reach the mini doll location via lava)
+    {
+        "name": "Can Reach Mini Doll",
+        "access_rules": ["anchor"]
+    },
+    // State: Can Cross Tower of Ruin  (Ice Cape to survive lava OR Mobility to skip it)
+    {
+        "name": "Can Cross Tower of Ruin",
+        "access_rules": ["icecape", "@Mobility"]
+    },
+    // State: Lesser Lava Dip  (Ice Cape — Lava HP setting is ignored in Phase 1)
+    {
+        "name": "Lesser Lava Dip",
+        "access_rules": ["icecape"]
+    },
+    // State: Can Swim From Lava Warp  (Ice Cape — Lava HP setting is ignored in Phase 1)
+    {
+        "name": "Can Swim From Lava Warp",
+        "access_rules": ["icecape"]
     }
 ]

@@ -2124,7 +2124,7 @@
 	{
 		"name": "Ruin To Illusion Gate",
 		"short_name": "Ruin To Illusion",
-		"parent": "Ruin Main",
+		"parent": "Ruin Upper",
 		"chest_unopened_img": "images/objects/transition-left.png",
 		"chest_opened_img": "images/objects/transition-left.png",
 		"map_locations": [
@@ -2401,7 +2401,6 @@
 			}
 		]
 	},
-	//TODO: Remove this? v
 	{
 		"name": "Dimension To Twin Gate",
 		"short_name": "Dimension To Twin",
@@ -2434,7 +2433,7 @@
 				"clear_on_capture": true,
 				"capture_item_layout": "capture_transition_down_grid",
 				"hosted_item": "tran_dimensional_d1",
-				"item_count": 0
+				"item_count": 1
 			}
 		]
 	},

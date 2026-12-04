@@ -1,5 +1,5 @@
 Tracker:AddItems("items/common.json")
-Tracker:AddItems("items/regions.json")
+--Tracker:AddItems("items/regions.json")
 Tracker:AddItems("items/single_transition.json")
 Tracker:AddItems("items/capture.json")
 Tracker:AddItems("items/modes.json")

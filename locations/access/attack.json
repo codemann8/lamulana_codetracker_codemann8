@@ -166,5 +166,75 @@
 				"item_count": 1
 			}
 		]
-	}
+	},
+
+    // ── Attack-dependent helpers (moved from helper.json to preserve evaluation order) ──────────────
+
+    // State: Extinction Light  (= having a Flare Gun with ammo)
+    {
+        "name": "Extinction Light",
+        "access_rules": ["@Flare Gun"]
+    },
+    // State: Can Climb Watchtower  (= Attack: Chest-Any — any weapon that can hit ahead or Flare Gun)
+    {
+        "name": "Can Climb Watchtower",
+        "access_rules": ["@Attack/Chest-Any"]
+    },
+    // State: Can Reach Moonlight Eden Entrance  (= Chest-Any to get past the pot in the way)
+    {
+        "name": "Can Reach Moonlight Eden Entrance",
+        "access_rules": ["@Attack/Chest-Any"]
+    },
+    // State: Moonlight Face Weapon  (subweapon that can hit the moon-face blocks horizontally)
+    {
+        "name": "Moonlight Face Weapon",
+        "access_rules": [
+            "@Caltrops",
+            "@Shuriken",
+            "@Rolling Shuriken",
+            "@Chakram",
+            "@Pistol",
+            "@Bombs"
+        ]
+    },
+    // State: Can Open Moonlight Path  (Attack: Below + a face weapon to open the path in Lower Moonlight)
+    {
+        "name": "Can Open Moonlight Path",
+        "access_rules": ["@Attack/Below,@Moonlight Face Weapon"]
+    },
+    // State: Can Reach Sun Warp  (Attack: Above or S-Above to hit the Sun warp target on the ceiling)
+    {
+        "name": "Can Reach Sun Warp",
+        "access_rules": ["@Attack/Above", "@Attack/S-Above"]
+    },
+    // State: Can Reach West Sun  (various weapons/mobility to pass watchtower west side)
+    {
+        "name": "Can Reach West Sun",
+        "access_rules": [
+            "@Attack/Main",
+            "@Earth Spear",
+            "grappleclaw",
+            "feather",
+            "hermesboots,knife",
+            "hermesboots,@Attack/S-Straight"
+        ]
+    },
+    // State: Can Reach Illusion Elevator  (Block Pushing to move the block + Far/Bomb to activate)
+    {
+        "name": "Can Reach Illusion Elevator",
+        "access_rules": [
+            "@Block Pushing,@Attack/Far",
+            "@Block Pushing,@Bombs"
+        ]
+    },
+    // State: Can Reach Skanda  (Serpent Staff + Chakram + Cog of the Soul to pass Birth Grail path)
+    {
+        "name": "Can Reach Skanda",
+        "access_rules": ["serpentstaff,@Chakram,cogofthesoul"]
+    },
+    // State: Can Reach Ruin Exit Door  (Earth Spear + Block Pushing to open the SW door)
+    {
+        "name": "Can Reach Ruin Exit Door",
+        "access_rules": ["@Earth Spear,@Block Pushing"]
+    }
 ]
