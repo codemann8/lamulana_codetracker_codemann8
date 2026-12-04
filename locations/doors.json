@@ -25,9 +25,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"viy"
-				],
+				"access_rules": ["$lmr|d_surface_to_goddess_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -66,9 +64,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"bronzemirror,amphisbaena"
-				],
+				"access_rules": ["$lmr|d_guidance_to_illusion_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -107,9 +103,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"bronzemirror,sakit"
-				],
+				"access_rules": ["$lmr|d_mausoleum_to_graveyard_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -148,9 +142,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"bronzemirror,ellmac"
-				],
+				"access_rules": ["$lmr|d_sun_to_moonlight_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -189,7 +181,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [],
+				"access_rules": ["$lmr|d_inferno_to_ruin_pyramid_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -228,7 +220,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [],
+				"access_rules": ["$lmr|d_inferno_to_ruin_lava_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -267,9 +259,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"bronzemirror,palenque"
-				],
+				"access_rules": ["$lmr|d_extinction_to_birth_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -308,9 +298,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"@Key Fairy Access"
-				],
+				"access_rules": ["$lmr|d_extinction_to_time_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -349,7 +337,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [],
+				"access_rules": ["$lmr|d_time_to_extinction_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -388,9 +376,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"bronzemirror,amphisbaena"
-				],
+				"access_rules": ["$lmr|d_illusion_to_guidance_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -429,9 +415,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"bronzemirror,sakit"
-				],
+				"access_rules": ["$lmr|d_graveyard_to_mausoleum_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -470,9 +454,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"bronzemirror,ellmac"
-				],
+				"access_rules": ["$lmr|d_moonlight_to_sun_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -511,7 +493,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [],
+				"access_rules": ["$lmr|d_goddess_to_surface_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -550,7 +532,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [],
+				"access_rules": ["$lmr|d_ruin_to_inferno_viy_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -589,7 +571,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [],
+				"access_rules": ["$lmr|d_ruin_to_inferno_spikes_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -628,9 +610,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [
-					"bronzemirror,palenque"
-				],
+				"access_rules": ["$lmr|d_birth_to_extinction_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],
@@ -669,7 +649,7 @@
 		"sections": [
 			{
 				"name": "Ruin Door",
-				"access_rules": [],
+				"access_rules": ["$lmr|d_dimension_to_endless_door"],
 				"visibility_rules": [
 					"door_shuffle_on"
 				],

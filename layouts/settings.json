@@ -1,0 +1,354 @@
+{
+    // Settings popup, same structure as the CodeTracker packs (layouts/settings.json there):
+    // a "settings"-style button_popup in tracker.json opens shared_settings / shared_v_settings.
+    // Checkbox = 2-stage progressive item (box / box + X); multichoice = progressive item.
+    // The items live in items/settings.json and are read by scripts/logic/lmr_solver.lua.
+    "settings_logic": {
+        "type": "array",
+        "orientation": "vertical",
+        "v_alignment": "top",
+        "margin": "10,2,10,2",
+        "content": [
+            {
+                "type": "text",
+                "h_alignment": "left",
+                "margin": "0,0,0,2",
+                "text": "Logic Settings:"
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_boss_easier",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Boss Logic: E = Easier, H = Harder"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_randomize_seals_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Randomize Seals"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_alternate_mother_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Alternate Mother Ankh (9 jewels)"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_automatic_mantras_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Automatic Mantras"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_subweapon_only_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Subweapon-Only Boss Logic"
+                    }
+                ]
+            }
+        ]
+    },
+    "settings_glitches": {
+        "type": "array",
+        "orientation": "vertical",
+        "v_alignment": "top",
+        "margin": "10,2,10,2",
+        "content": [
+            {
+                "type": "text",
+                "h_alignment": "left",
+                "margin": "0,0,0,2",
+                "text": "Glitches:"
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_glitch_lamp_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Lamp Glitch"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_glitch_cat_pause_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Cat Pause"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_glitch_raindrop_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Raindrop"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_glitch_ice_raindrop_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Ice Raindrop"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_glitch_pot_clip_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Pot Clip"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_glitch_object_zip_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Object Zip"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_glitch_screen_mash_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Screen Mash"
+                    }
+                ]
+            }
+        ]
+    },
+    "shared_settings": {
+        "type": "container",
+        "background": "#60303030",
+        "v_alignment": "top",
+        "h_alignment": "center",
+        "margin": 0,
+        "scale": 1.75,
+        "content": [
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "content": [
+                    {
+                        "type": "array",
+                        "orientation": "horizontal",
+                        "margin": 10,
+                        "content": [
+                            {
+                                "type": "array",
+                                "orientation": "vertical",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "key": "settings_logic"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "array",
+                                "orientation": "vertical",
+                                "content": [
+                                    {
+                                        "type": "layout",
+                                        "key": "settings_glitches"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "shared_v_settings": {
+        "type": "container",
+        "background": "#60303030",
+        "v_alignment": "top",
+        "h_alignment": "center",
+        "margin": 0,
+        "scale": 1.75,
+        "content": [
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "0,4",
+                "content": [
+                    {
+                        "type": "layout",
+                        "key": "settings_logic"
+                    },
+                    {
+                        "type": "layout",
+                        "key": "settings_glitches"
+                    }
+                ]
+            }
+        ]
+    }
+}

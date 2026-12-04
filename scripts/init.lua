@@ -3,6 +3,7 @@ Tracker:AddItems("items/common.json")
 Tracker:AddItems("items/single_transition.json")
 Tracker:AddItems("items/capture.json")
 Tracker:AddItems("items/modes.json")
+Tracker:AddItems("items/settings.json") -- logic settings (settings popup)
 --Tracker:AddItems("items/setting.json")
 
 --User Config
@@ -31,12 +32,18 @@ loadStartLocations()
 -- Layouts
 Tracker:AddLayouts("layouts/layout_custom.json")
 Tracker:AddLayouts("layouts/shared_base.json")
+Tracker:AddLayouts("layouts/settings.json") -- settings popup (shared_settings / shared_v_settings)
 --Tracker:AddLayouts("layouts/setting_grid.json")
 Tracker:AddLayouts("layouts/capture.json")
 
 -- Maps
 Tracker:AddMaps("maps/maps.json")
 Tracker:AddLayouts("layouts/maps.json")
+
+-- Randomizer logic (generated data + fixed-point solver used by "$lmr|..." rules)
+ScriptHost:LoadScript("scripts/logic/lmr_config.lua")
+ScriptHost:LoadScript("scripts/logic/lmr_data.lua")
+ScriptHost:LoadScript("scripts/logic/lmr_solver.lua")
 
 -- Locations
 Tracker:AddLocations("locations/access/helper.json")

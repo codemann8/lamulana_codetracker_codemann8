@@ -4,9 +4,15 @@ end
 
 function tracker_on_finish_loading_save_file()
     STATUS.TRACKER_READY = true
+    if LMR and LMR.invalidate then
+        LMR.invalidate()
+    end
 end
 
 function tracker_on_accessibility_updated()
+    if LMR and LMR.on_accessibility_updated then
+        LMR.on_accessibility_updated()
+    end
     if STATUS.TRACKER_READY then
         STATUS.ACCESS_COUNTER = STATUS.ACCESS_COUNTER + 1
         if CONFIG.PREFERENCE_ENABLE_DEBUG_LOGGING then

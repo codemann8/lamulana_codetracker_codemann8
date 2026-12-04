@@ -20,7 +20,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": [ "serpentstaff,@Bosses/Argus" ]
+				"access_rules": ["$lmr|s_village_altar_chest"]
 			}
 		]
 	},
@@ -45,7 +45,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_modro_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -71,13 +71,13 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_nebur_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			},
 			{
 				"name": "4 Guardian Items",
 				"item_count": 3,
-				"access_rules": [ "boss:4" ],
+				"access_rules": ["$lmr|s_nebur_s_shop_4_guardian_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -103,19 +103,19 @@
 			{
 				"name": "First Item",
 				"item_count": 1,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_xelpud_first_item"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			},
 			{
 				"name": "Show Talisman",
 				"item_count": 1,
-				"access_rules": [ "talisman" ],
+				"access_rules": ["$lmr|s_xelpud_show_talisman"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			},
 			{
 				"name": "Diary Turn In",
 				"item_count": 1,
-				"access_rules": [ "@Mother Main,grappleclaw,diary" ],
+				"access_rules": ["$lmr|s_xelpud_diary_turn_in"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -141,7 +141,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_sidro_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -167,7 +167,7 @@
 			{
 				"name": "Item In Wall",
 				"item_count": 1,
-				"access_rules": [ "@Attack/Forward" ]
+				"access_rules": ["$lmr|s_behind_xelpud_statue_item_in_wall"]
 			}
 		]
 	},
@@ -192,7 +192,7 @@
 			{
 				"name": "Scan Skeleton",
 				"item_count": 1,
-				"access_rules": [ "handscanner" ]
+				"access_rules": ["$lmr|s_surface_skeleton_scan_skeleton"]
 			}
 		]
 	},
@@ -217,7 +217,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": [ "@Attack/Chest" ]
+				"access_rules": ["$lmr|s_sound_canyon_chest"]
 			}
 		]
 	},
@@ -242,11 +242,7 @@
 			{
 				"name": "Seal Chest",
 				"item_count": 1,
-				"access_rules": [
-					"helmet,seal_surface_waterfall,@Attack/Chest,hermesboots",
-					"helmet,seal_surface_waterfall,@Attack/Chest,bahamut",
-					"helmet,seal_surface_waterfall,@Attack/Chest,feather"
-				]
+				"access_rules": ["$lmr|s_bahrun_s_waterfall_seal_chest"]
 			}
 		]
 	},
@@ -271,12 +267,7 @@
 			{
 				"name": "Nigoro Maniac",
 				"item_count": 1,
-				"access_rules": [
-					"@Earth Spear",
-					"katana",
-					"@Attack/Far",
-					"@Attack/S-Straight"
-				],
+				"access_rules": ["$lmr|s_mekuri_master_nigoro_maniac"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -302,7 +293,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": [ "@Attack/Chest" ]
+				"access_rules": ["$lmr|s_bahrun_s_waterfall_source_coin_chest"]
 			}
 		]
 	},
@@ -327,23 +318,7 @@
 			{
 				"name": "Chest In Wall",
 				"item_count": 1,
-				"access_rules": [
-					"hermesboots,helmet,@Pistol",
-					"bahamut,helmet,@Pistol",
-					"hermesboots,helmet,@Shuriken",
-					"bahamut,helmet,@Shuriken",
-					"bahamut,helmet,@Rolling Shuriken",
-					"hermesboots,helmet,@Chakram",
-					"bahamut,helmet,@Chakram",
-					"hermesboots,helmet,@Attack/Above",
-					"hermesboots,helmet,@Bombs",
-					"bahamut,helmet,@Attack/Above",
-					"bahamut,helmet,@Bombs",
-					"bahamut,helmet,feather,@Flare Gun",
-					"hermesboots,helmet,@Attack/S-Above,@Attack/Chest",
-					"feather,helmet,@Attack/Chest",
-					"bahamut,helmet,@Attack/S-Above,@Attack/Chest"
-				]
+				"access_rules": ["$lmr|s_waterfall_of_the_goddess_chest_in_wall"]
 			}
 		]
 	},
@@ -368,7 +343,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": [ "@Bombs" ]
+				"access_rules": ["$lmr|s_gazing_hill_tunnel_coin_chest"]
 			}
 		]
 	},
@@ -393,7 +368,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": [ "seal_surface_hotspring,@Attack/Chest" ]
+				"access_rules": ["$lmr|s_above_hot_spring_coin_chest"]
 			}
 		]
 	},
@@ -418,7 +393,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_pillars_gate_chest"]
 			}
 		]
 	},
@@ -443,7 +418,7 @@
 			{
 				"name": "Pepper Turn In",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_pillars_gate_pepper_turn_in"]
 			}
 		]
 	},
@@ -468,9 +443,7 @@
 			{
 				"name": "Light Up Heaven",
 				"item_count": 1,
-				"access_rules": [
-					"seal_guidance,@Flare Gun"
-				]
+				"access_rules": ["$lmr|s_heavenly_temple_of_the_cross_light_up_heaven"]
 			}
 		]
 	},
@@ -495,7 +468,7 @@
 			{
 				"name": "Prove Courage",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_room_of_courage_prove_courage"]
 			}
 		]
 	},
@@ -520,7 +493,7 @@
 			{
 				"name": "Coin Chest 1",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_room_of_courage_coin_chest_1"]
 			}
 		]
 	},
@@ -545,7 +518,7 @@
 			{
 				"name": "Coin Chest 2",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_room_of_courage_coin_chest_2"]
 			}
 		]
 	},
@@ -570,7 +543,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_heavenly_corridor_map_chest"]
 			}
 		]
 	},
@@ -595,9 +568,7 @@
 			{
 				"name": "Switch Chest",
 				"item_count": 1,
-				"access_rules": [
-					"@Guidance Door"
-				]
+				"access_rules": ["$lmr|s_door_to_eden_switch_chest"]
 			}
 		]
 	},
@@ -622,7 +593,7 @@
 			{
 				"name": "Block Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_pit_of_the_holy_grail_block_chest"]
 			}
 		]
 	},
@@ -647,7 +618,7 @@
 			{
 				"name": "Trap Door Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_gate_of_giant_faces_trap_door_coin_chest"]
 			}
 		]
 	},
@@ -672,7 +643,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_penadvent_of_ghost_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -698,7 +669,7 @@
 			{
 				"name": "Ankh Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_cliff_of_radiance_ankh_chest"]
 			}
 		]
 	},
@@ -723,7 +694,7 @@
 			{
 				"name": "Amphisbaena",
 				"hosted_item": "amphisbaena",
-				"access_rules": []
+				"access_rules": ["$lmr|s_amphisbaena_s_room_amphisbaena"]
 			}
 		]
 	},
@@ -748,7 +719,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_last_shrine_coin_chest"]
 			}
 		]
 	},
@@ -773,7 +744,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_ghost_lord_weapon"]
 			}
 		]
 	},
@@ -798,7 +769,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_approach_of_the_giants_map_chest"]
 			}
 		]
 	},
@@ -823,7 +794,7 @@
 			{
 				"name": "Ankh Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_dolphin_s_room_ankh_chest"]
 			}
 		]
 	},
@@ -848,7 +819,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_greedy_charlie_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -874,7 +845,7 @@
 			{
 				"name": "Futo's Foot",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_star_palace_of_the_giants_futo_s_foot"]
 			}
 		]
 	},
@@ -899,7 +870,7 @@
 			{
 				"name": "Sakit",
 				"hosted_item": "sakit",
-				"access_rules": []
+				"access_rules": ["$lmr|s_sakit_s_room_sakit"]
 			}
 		]
 	},
@@ -924,7 +895,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_watchtower_chest"]
 			}
 		]
 	},
@@ -949,7 +920,7 @@
 			{
 				"name": "Tablet Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_isis_s_room_tablet_chest"]
 			}
 		]
 	},
@@ -974,7 +945,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_altar_of_war_weapon"]
 			}
 		]
 	},
@@ -999,7 +970,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_shalom_iii_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -1009,10 +980,7 @@
 		"parent": "Sun Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
-		"access_rules": [
-			"seal_sun_mulbruk",
-			"entrance_shuffle_on"
-		],
+		"access_rules": [],
 		"map_locations": [
 			{
 				"map": "temple_of_sun",
@@ -1029,9 +997,7 @@
 			{
 				"name": "Anubis Item",
 				"item_count": 1,
-				"access_rules": [
-					"@Moonlight East"
-				],
+				"access_rules": ["$lmr|s_mulbruk_anubis_item"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -1057,7 +1023,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_sun_pyramid_burial_chamber_coin_chest"]
 			}
 		]
 	},
@@ -1082,7 +1048,7 @@
 			{
 				"name": "Kill Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_great_colonnade_left_side_room_kill_chest"]
 			}
 		]
 	},
@@ -1107,9 +1073,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [
-					"seal_sun_shop"
-				],
+				"access_rules": ["$lmr|s_kingvalley_i_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -1135,7 +1099,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_usas_vi_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -1161,7 +1125,7 @@
 			{
 				"name": "Meditate Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_horus_room_of_pillars_meditate_chest"]
 			}
 		]
 	},
@@ -1186,9 +1150,7 @@
 			{
 				"name": "Viy Item",
 				"item_count": 1,
-				"access_rules": [
-					"viy"
-				]
+				"access_rules": ["$lmr|s_great_colonnade_right_side_room_viy_item"]
 			}
 		]
 	},
@@ -1213,7 +1175,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_altar_of_mirrors_chest"]
 			}
 		]
 	},
@@ -1238,7 +1200,7 @@
 			{
 				"name": "Ellmac",
 				"hosted_item": "ellmac",
-				"access_rules": []
+				"access_rules": ["$lmr|s_ellmac_s_room_ellmac"]
 			}
 		]
 	},
@@ -1263,9 +1225,7 @@
 			{
 				"name": "Seal Chest",
 				"item_count": 1,
-				"access_rules": [
-					"seal_sky_chest"
-				]
+				"access_rules": ["$lmr|s_mural_of_oannes_seal_chest"]
 			}
 		]
 	},
@@ -1290,7 +1250,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_goddess_s_water_jug_weapon"]
 			}
 		]
 	},
@@ -1315,7 +1275,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_goddess_s_water_jug_map_chest"]
 			}
 		]
 	},
@@ -1340,7 +1300,7 @@
 			{
 				"name": "Floodgate Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_sacred_lake_floodgate_chest"]
 			}
 		]
 	},
@@ -1365,7 +1325,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_anunnaki_s_stone_basin_coin_chest"]
 			}
 		]
 	},
@@ -1390,17 +1350,14 @@
 			{
 				"name": "Gyonin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_oannes_s_waterfall_gyonin_chest"]
 			}
 		]
 	},
 	{
 		"name": "Gyonin's Shop",
 		"parent": "Sky Waterfall",
-		"access_rules": [
-			"seal_sky_shop",
-			"entrance_shuffle_on"
-		],
+		"access_rules": [],
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
 		"map_locations": [
@@ -1419,13 +1376,13 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_gyonin_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			},
 			{
 				"name": "Secret Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_gyonin_s_shop_secret_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -1451,7 +1408,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_waterfall_approach_chest"]
 			}
 		]
 	},
@@ -1476,7 +1433,7 @@
 			{
 				"name": "Nuckelavee Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_room_of_origin_nuckelavee_chest"]
 			}
 		]
 	},
@@ -1501,9 +1458,7 @@
 			{
 				"name": "Bahamut",
 				"hosted_item": "bahamut",
-				"access_rules": [
-					"seal_sky_bahamut"
-				]
+				"access_rules": ["$lmr|s_bahamut_s_room_bahamut"]
 			}
 		]
 	},
@@ -1528,7 +1483,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_twin_s_footstool_coin_chest"]
 			}
 		]
 	},
@@ -1553,7 +1508,7 @@
 			{
 				"name": "Trap Item",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_twin_s_footstool_trap_item"]
 			}
 		]
 	},
@@ -1578,7 +1533,7 @@
 			{
 				"name": "Snake Enrage Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_twin_s_footstool_snake_enrage_chest"]
 			}
 		]
 	},
@@ -1603,7 +1558,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_serdab_of_light_weapon"]
 			}
 		]
 	},
@@ -1628,7 +1583,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_nemesistwo_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -1654,7 +1609,7 @@
 			{
 				"name": "Item In Wall",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_treasury_of_ice_item_in_wall"]
 			}
 		]
 	},
@@ -1679,7 +1634,7 @@
 			{
 				"name": "Block Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_treasury_of_ice_block_chest"]
 			}
 		]
 	},
@@ -1704,7 +1659,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_pylon_of_power_weapon"]
 			}
 		]
 	},
@@ -1729,7 +1684,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_echidna_s_chamber_coin_chest"]
 			}
 		]
 	},
@@ -1754,7 +1709,7 @@
 			{
 				"name": "Viy",
 				"hosted_item": "viy",
-				"access_rules": []
+				"access_rules": ["$lmr|s_viy_s_room_viy"]
 			}
 		]
 	},
@@ -1779,7 +1734,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_darkness_approach_map_chest"]
 			}
 		]
 	},
@@ -1804,7 +1759,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_darkness_approach_coin_chest"]
 			}
 		]
 	},
@@ -1829,7 +1784,7 @@
 			{
 				"name": "Switch Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_darkness_approach_switch_chest"]
 			}
 		]
 	},
@@ -1854,7 +1809,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_hekatonkheires_s_room_weapon"]
 			}
 		]
 	},
@@ -1879,7 +1834,7 @@
 			{
 				"name": "Scan Mural",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_mural_depicting_the_power_of_words_scan_mural"]
 			}
 		]
 	},
@@ -1904,9 +1859,7 @@
 			{
 				"name": "Seal Chest",
 				"item_count": 1,
-				"access_rules": [
-					"seal_extinction"
-				]
+				"access_rules": ["$lmr|s_mural_of_light_seal_chest"]
 			}
 		]
 	},
@@ -1931,7 +1884,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_combaker_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -1957,7 +1910,7 @@
 			{
 				"name": "Palenque",
 				"hosted_item": "palenque",
-				"access_rules": []
+				"access_rules": ["$lmr|s_palenque_s_room_palenque"]
 			}
 		]
 	},
@@ -1982,7 +1935,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_little_brother_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -2008,7 +1961,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_big_brother_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -2034,7 +1987,7 @@
 			{
 				"name": "Trap Item",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_twin_s_surrounding_wall_trap_item"]
 			}
 		]
 	},
@@ -2059,7 +2012,7 @@
 			{
 				"name": "Chest In Wall",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_west_zodiac_chest_in_wall"]
 			}
 		]
 	},
@@ -2084,7 +2037,7 @@
 			{
 				"name": "Ankh Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_twin_flares_ankh_chest"]
 			}
 		]
 	},
@@ -2109,7 +2062,7 @@
 			{
 				"name": "Wall Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_east_zodiac_wall_weapon"]
 			}
 		]
 	},
@@ -2134,7 +2087,7 @@
 			{
 				"name": "Switch Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_west_zodiac_switch_weapon"]
 			}
 		]
 	},
@@ -2159,7 +2112,7 @@
 			{
 				"name": "Escape Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_west_zodiac_escape_chest"]
 			}
 		]
 	},
@@ -2184,7 +2137,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_west_demon_altar_chest"]
 			}
 		]
 	},
@@ -2209,7 +2162,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_east_demon_altar_coin_chest"]
 			}
 		]
 	},
@@ -2234,7 +2187,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_zu_s_room_coin_chest"]
 			}
 		]
 	},
@@ -2259,7 +2212,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_metagear_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -2285,7 +2238,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_sturdy_snake_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -2311,7 +2264,7 @@
 			{
 				"name": "Baphomet",
 				"hosted_item": "baphomet",
-				"access_rules": []
+				"access_rules": ["$lmr|s_baphomet_s_room_baphomet"]
 			}
 		]
 	},
@@ -2336,9 +2289,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [
-					"seal_endless"
-				],
+				"access_rules": ["$lmr|s_knimare_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -2364,7 +2315,7 @@
 			{
 				"name": "Loop Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_first_endless_corridor_loop_chest"]
 			}
 		]
 	},
@@ -2389,7 +2340,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_second_endless_corridor_weapon"]
 			}
 		]
 	},
@@ -2414,7 +2365,7 @@
 			{
 				"name": "Speed Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_third_endless_corridor_speed_chest"]
 			}
 		]
 	},
@@ -2439,7 +2390,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_third_endless_corridor_coin_chest"]
 			}
 		]
 	},
@@ -2464,7 +2415,7 @@
 			{
 				"name": "Item In Wall",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_retro_surface_item_in_wall"]
 			}
 		]
 	},
@@ -2489,7 +2440,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_entrance_of_illusion_coin_chest"]
 			}
 		]
 	},
@@ -2514,7 +2465,7 @@
 			{
 				"name": "Trap Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_fool_s_confusion_corridor_trap_chest"]
 			}
 		]
 	},
@@ -2539,7 +2490,7 @@
 			{
 				"name": "Real Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_fool_s_confusion_corridor_real_chest"]
 			}
 		]
 	},
@@ -2564,13 +2515,13 @@
 			{
 				"name": "Slushfund Item",
 				"item_count": 1,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_sacred_lake_of_the_sky_slushfund_item"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			},
 			{
 				"name": "Treasure Turn In",
 				"item_count": 1,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_sacred_lake_of_the_sky_treasure_turn_in"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -2596,7 +2547,7 @@
 			{
 				"name": "Given Item",
 				"item_count": 1,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_priest_alest_given_item"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -2622,7 +2573,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_mover_athleland_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -2648,7 +2599,7 @@
 			{
 				"name": "Key Fairy Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_mausoleum_of_fairies_key_fairy_chest"]
 			}
 		]
 	},
@@ -2673,7 +2624,7 @@
 			{
 				"name": "Katana Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_mausoleum_of_fairies_katana_chest"]
 			}
 		]
 	},
@@ -2698,7 +2649,7 @@
 			{
 				"name": "Item",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_chi_you_s_room_item"]
 			}
 		]
 	},
@@ -2723,7 +2674,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_cog_of_life_chest"]
 			}
 		]
 	},
@@ -2748,7 +2699,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_giant_mopiran_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -2774,7 +2725,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_white_silver_altar_weapon"]
 			}
 		]
 	},
@@ -2799,7 +2750,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_first_tomb_coin_chest"]
 			}
 		]
 	},
@@ -2824,7 +2775,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_path_to_the_graveyard_map_chest"]
 			}
 		]
 	},
@@ -2849,9 +2800,7 @@
 			{
 				"name": "Seal Chest",
 				"item_count": 1,
-				"access_rules": [
-					"seal_graveyard"
-				]
+				"access_rules": ["$lmr|s_path_to_the_graveyard_seal_chest"]
 			}
 		]
 	},
@@ -2876,7 +2825,7 @@
 			{
 				"name": "Trap Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_path_to_the_graveyard_trap_chest"]
 			}
 		]
 	},
@@ -2901,7 +2850,7 @@
 			{
 				"name": "Dias Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_third_tomb_dias_chest"]
 			}
 		]
 	},
@@ -2926,7 +2875,7 @@
 			{
 				"name": "Scan Mural",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_altar_of_knowledge_scan_mural"]
 			}
 		]
 	},
@@ -2951,7 +2900,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_altar_of_power_weapon"]
 			}
 		]
 	},
@@ -2976,7 +2925,7 @@
 			{
 				"name": "Sleep Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_moon_pyramid_burial_chamber_sleep_chest"]
 			}
 		]
 	},
@@ -3001,7 +2950,7 @@
 			{
 				"name": "Eden Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_neptune_s_feet_eden_chest"]
 			}
 		]
 	},
@@ -3026,7 +2975,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_moonlight_grail_map_chest"]
 			}
 		]
 	},
@@ -3051,7 +3000,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_stairway_of_eden_coin_chest"]
 			}
 		]
 	},
@@ -3076,7 +3025,7 @@
 			{
 				"name": "Dias Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_boneyard_dias_chest"]
 			}
 		]
 	},
@@ -3101,7 +3050,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_serdab_of_power_weapon"]
 			}
 		]
 	},
@@ -3126,9 +3075,7 @@
 			{
 				"name": "Anubis Chest",
 				"item_count": 1,
-				"access_rules": [
-					"bookofthedead"
-				]
+				"access_rules": ["$lmr|s_underworld_palace_anubis_chest"]
 			}
 		]
 	},
@@ -3153,7 +3100,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_kingvalley_ii_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -3179,7 +3126,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_energetic_belmont_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -3205,7 +3152,7 @@
 			{
 				"name": "Key Fairy Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_path_to_life_key_fairy_chest"]
 			}
 		]
 	},
@@ -3230,7 +3177,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_path_to_power_coin_chest"]
 			}
 		]
 	},
@@ -3255,7 +3202,7 @@
 			{
 				"name": "Vinama Platform Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_skuld_s_tower_vinama_platform_chest"]
 			}
 		]
 	},
@@ -3281,7 +3228,7 @@
 				"name": "Weapon",
 				"short_name": "Weapon (2xR 3xL 2xR Stand L)",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_scales_of_the_heart_weapon"]
 			}
 		]
 	},
@@ -3306,7 +3253,7 @@
 			{
 				"name": "Switch Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_urd_s_tower_switch_chest"]
 			}
 		]
 	},
@@ -3331,7 +3278,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_verdandi_s_tower_chest"]
 			}
 		]
 	},
@@ -3356,7 +3303,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_anterior_chamber_map_chest"]
 			}
 		]
 	},
@@ -3381,7 +3328,7 @@
 			{
 				"name": "Dais Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_fountain_of_heat_dais_chest"]
 			}
 		]
 	},
@@ -3406,7 +3353,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_fountain_of_heat_weapon"]
 			}
 		]
 	},
@@ -3431,7 +3378,7 @@
 			{
 				"name": "Ankh Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_monument_of_name_ankh_chest"]
 			}
 		]
 	},
@@ -3456,7 +3403,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": [ "@Attack/Forward" ]
+				"access_rules": ["$lmr|s_approach_of_the_philosophers_map_chest"]
 			}
 		]
 	},
@@ -3481,19 +3428,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [
-					"grappleclaw,@Earth Spear",
-					"feather,@Earth Spear",
-					"grappleclaw,@Rolling Shuriken",
-					"grappleclaw,@Attack/Below",
-					"grappleclaw,@Caltrops",
-					"grappleclaw,@Bombs",
-					"feather,@Rolling Shuriken",
-					"feather,@Attack/Below",
-					"feather,@Caltrops",
-					"feather,@Bombs",
-					"BoostItem,@Bombs" //TODO: D-Boost
-				],
+				"access_rules": ["$lmr|s_efspi_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -3519,7 +3454,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_approach_of_life_coin_chest"]
 			}
 		]
 	},
@@ -3545,7 +3480,7 @@
 				"name": "Chest",
 				"item_count": 1,
 				// rando: Djed Pillar => Location: Tower of Ruin [Top], Mulana Talisman
-				"access_rules": [ "mulanatalisman" ]
+				"access_rules": ["$lmr|s_nuwa_s_pyramid_chest"]
 			}
 		]
 	},
@@ -3570,7 +3505,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_brahma_s_room_map_chest"]
 			}
 		]
 	},
@@ -3595,7 +3530,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_mud_man_qubert_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -3621,7 +3556,7 @@
 			{
 				"name": "Eternity Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_asura_s_room_eternity_chest"]
 			}
 		]
 	},
@@ -3646,7 +3581,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_skanda_s_room_chest"]
 			}
 		]
 	},
@@ -3671,7 +3606,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_hanuman_s_room_coin_chest"]
 			}
 		]
 	},
@@ -3696,7 +3631,7 @@
 			{
 				"name": "Ninja Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_surrounding_wall_of_spikes_ninja_chest"]
 			}
 		]
 	},
@@ -3721,7 +3656,7 @@
 			{
 				"name": "Deflect Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_surrounding_wall_of_spikes_deflect_chest"]
 			}
 		]
 	},
@@ -3746,7 +3681,7 @@
 			{
 				"name": "Switch Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_shiva_s_room_switch_chest"]
 			}
 		]
 	},
@@ -3771,7 +3706,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_vishnu_s_room_coin_chest"]
 			}
 		]
 	},
@@ -3796,7 +3731,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_parvati_s_room_chest"]
 			}
 		]
 	},
@@ -3821,7 +3756,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_kishar_s_room_map_chest"]
 			}
 		]
 	},
@@ -3846,7 +3781,7 @@
 			{
 				"name": "Coin Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_anshar_s_room_coin_chest"]
 			}
 		]
 	},
@@ -3871,7 +3806,7 @@
 			{
 				"name": "Weapon",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_marduk_s_room_weapon"]
 			}
 		]
 	},
@@ -3896,7 +3831,7 @@
 			{
 				"name": "Scan Mural",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_mushnahhu_s_room_scan_mural"]
 			}
 		]
 	},
@@ -3921,7 +3856,7 @@
 			{
 				"name": "Ankh Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_mushussu_s_room_ankh_chest"]
 			}
 		]
 	},
@@ -3946,9 +3881,7 @@
 			{
 				"name": "Seal Chest",
 				"item_count": 1,
-				"access_rules": [
-					"seal_dimension"
-				]
+				"access_rules": ["$lmr|s_anu_s_room_seal_chest"]
 			}
 		]
 	},
@@ -3973,7 +3906,7 @@
 			{
 				"name": "Item",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_tiamat_s_room_item"]
 			}
 		]
 	},
@@ -3998,7 +3931,7 @@
 			{
 				"name": "Subweapon Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_palenque_s_room_subweapon_chest"]
 			}
 		]
 	},
@@ -4023,7 +3956,7 @@
 			{
 				"name": "Katana Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_viy_s_room_katana_chest"]
 			}
 		]
 	},
@@ -4048,7 +3981,7 @@
 			{
 				"name": "Pillar Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_ellmac_s_room_pillar_chest"]
 			}
 		]
 	},
@@ -4073,9 +4006,7 @@
 			{
 				"name": "Curse Chest",
 				"item_count": 1,
-				"access_rules": [
-					"seal_mother_spike"
-				]
+				"access_rules": ["$lmr|s_sakit_s_room_curse_chest"]
 			}
 		]
 	},
@@ -4100,9 +4031,7 @@
 			{
 				"name": "Four Seals Chest",
 				"item_count": 1,
-				"access_rules": [
-					"seal_mother_quad1,seal_mother_quad2,seal_mother_quad3,seal_mother_quad4"
-				]
+				"access_rules": ["$lmr|s_sakit_s_room_four_seals_chest"]
 			}
 		]
 	},
@@ -4127,7 +4056,7 @@
 			{
 				"name": "Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_east_treasury_chest"]
 			}
 		]
 	},
@@ -4152,7 +4081,7 @@
 			{
 				"name": "Map Chest",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_west_treasury_map_chest"]
 			}
 		]
 	},
@@ -4177,7 +4106,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
-				"access_rules": [],
+				"access_rules": ["$lmr|s_draucet_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
@@ -4203,7 +4132,7 @@
 			{
 				"name": "Tablet",
 				"item_count": 1,
-				"access_rules": []
+				"access_rules": ["$lmr|s_draucet_s_gift_tablet"]
 			}
 		]
 	},

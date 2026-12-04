@@ -2,307 +2,187 @@
 	// Surface
 	{
 		"name": "Surface Main",
-		"access_rules": [
-			"start_surface",
-			"start_unknown",
-			"tran_surface_r1"
-		]
+		"access_rules": ["$lmr_region|r_surface_main"]
 	},
 	{
 		"name": "Surface Tunnel",
-		"access_rules": [
-			"tran_surface_d1",
-			"tran_surface_d2"
-		]
+		"access_rules": ["$lmr_region|r_surface_tunnel"]
 	},
 	// Gate of Guidance
 	{
 		"name": "Guidance Main",
-		"access_rules": [
-			"start_guidance",
-			"tran_guidance_l1",
-			"tran_guidance_u1",
-			"tran_guidance_d1",
-			"tran_guidance_d2"
-		]
+		"access_rules": ["$lmr_region|r_guidance_main"]
 	},
 	{
 		"name": "Guidance Door",
-		"access_rules": [
-			"@Guidance Main"
-		]
+		"access_rules": ["$lmr_region|r_guidance_door"]
 	},
 	// Mausoleum of Giants
 	{
 		"name": "Mausoleum Main",
-		"access_rules": [
-			"start_mausoleum",
-			"tran_mausoleum_l1",
-			"tran_mausoleum_u1",
-			"tran_mausoleum_d1"
-		]
+		"access_rules": ["$lmr_region|r_mausoleum_main"]
 	},
 	// Temple of the Sun
 	{
 		"name": "Sun Main",
-		"access_rules": [
-			"start_sun",
-			// tran_sun_u1 arrives at the top of the Sun Temple (from Graveyard), leading into Sun Main
-			"tran_sun_u1"
-		]
+		"access_rules": ["$lmr_region|r_sun_main"]
 	},
 	// Sun Top Entrance: upper observatory area, only reachable from Sun Main by climbing the Watchtower
 	{
 		"name": "Sun Top Entrance",
-		"access_rules": [
-			"@Sun Main,@Can Climb Watchtower"
-		]
+		"access_rules": ["$lmr_region|r_sun_top_entrance"]
 	},
 	{
 		"name": "Sun Buer",
-		"access_rules": [
-			"tran_sun_l1"
-		]
+		"access_rules": ["$lmr_region|r_sun_buer"]
 	},
 	// Sphinx area: only reachable from Sun Main with Hermes' Boots + Feather (no Exit/Glitch in Phase 1)
 	{
 		"name": "Sun Sphinx",
-		"access_rules": [
-			"@Sun Main,hermesboots,feather"
-		]
+		"access_rules": ["$lmr_region|r_sun_sphinx"]
 	},
 	// Sun East: reachable from Sun Main with Hermes' Boots (State: Can Reach East Sun)
 	// Note: tran_sun_r1/r2 are glitch/exit-only in rando; no direct transition access in Phase 1
 	{
 		"name": "Sun East",
-		"access_rules": [
-			"@Sun Main,@Can Reach East Sun"
-		]
+		"access_rules": ["$lmr_region|r_sun_east"]
 	},
 	// Spring in the Sky
 	{
 		"name": "Sky Main",
-		"access_rules": [
-			"start_sky",
-			"tran_spring_d1"
-		]
+		"access_rules": ["$lmr_region|r_sky_main"]
 	},
 	{
 		"name": "Sky Waterfall",
-		"access_rules": [
-			// Waterfall area: Spring Upper + Helmet required (rando: Spring [Waterfall] => Spring [Upper], Helmet)
-			"@Sky Main,helmet"
-		]
+		"access_rules": ["$lmr_region|r_sky_waterfall"]
 	},
 	// Inferno Cavern
 	{
 		"name": "Inferno Main",
-		"access_rules": [
-			"start_inferno",
-			"tran_inferno_r1",
-			"tran_inferno_u1",
-			// Lava Warp entrance requires swimming through lava: State: Can Swim From Lava Warp = Ice Cape
-			"tran_inferno_w1,icecape"
-		]
+		"access_rules": ["$lmr_region|r_inferno_main"]
 	},
 	{
 		"name": "Inferno West",
-		"access_rules": [
-			"@Inferno Main,seal_inferno,grappleclaw",
-			"@Inferno Main,seal_inferno,feather"
-		]
+		"access_rules": ["$lmr_region|r_inferno_west"]
 	},
 	{
 		"name": "Inferno Boss",
-		"access_rules": [
-			"@Inferno Main"
-		]
+		"access_rules": ["$lmr_region|r_inferno_boss"]
 	},
 	{
 		"name": "Inferno Spikes",
-		"access_rules": [
-			"tran_inferno_u2"
-		]
+		"access_rules": ["$lmr_region|r_inferno_spikes"]
 	},
 	// Chamber of Extinction
 	// Note: NW→Main via Feather removed to avoid backward ref (Extinction Northwest is defined after Main)
 	{
 		"name": "Extinction Main",
-		"access_rules": [
-			"start_extinction",
-			// Transition U1 leads into the main room but the dark cavern requires a light source
-			"tran_extinction_u1,@Extinction Light"
-		]
+		"access_rules": ["$lmr_region|r_extinction_main"]
 	},
 	// Northwest area (Left Main in rando): accessed via L1 transition + light, or from Main by walking left
 	{
 		"name": "Extinction Northwest",
-		"access_rules": [
-			"tran_extinction_l1,@Extinction Light",
-			"@Extinction Main"
-		]
+		"access_rules": ["$lmr_region|r_extinction_northwest"]
 	},
 	{
 		"name": "Extinction Boss",
-		"access_rules": [
-			"@Extinction Main"
-		]
+		"access_rules": ["$lmr_region|r_extinction_boss"]
 	},
 	// Extinction Map: the Bronze Mirror map tablet area, accessible via L2 + Extinction Light or from Main
 	{
 		"name": "Extinction Map",
-		"access_rules": [
-			"tran_extinction_l2,@Extinction Light",
-			"@Extinction Main"
-		]
+		"access_rules": ["$lmr_region|r_extinction_map"]
 	},
 	{
 		"name": "Extinction Magatama",
-		"access_rules": [
-			"tran_extinction_u2"
-		]
+		"access_rules": ["$lmr_region|r_extinction_magatama"]
 	},
 	// Twin Labyrinths
 	{
 		"name": "Twin Lower",
-		"access_rules": [
-			"start_twinback",
-			"tran_twin_d1",
-			"tran_twin_d2"
-		]
+		"access_rules": ["$lmr_region|r_twin_lower"]
 	},
 	{
 		"name": "Twin Maze",
-		"access_rules": [
-			// rando: Loop => tran_twin_u1 | @Lower + Event: Twin Poison Cleared (event, Phase 2+)
-			"tran_twin_u1"
-		]
+		"access_rules": ["$lmr_region|r_twin_maze"]
 	},
 	{
 		"name": "Twin Poison",
-		"access_rules": [
-			"tran_twin_u2"
-		]
+		"access_rules": ["$lmr_region|r_twin_poison"]
 	},
 	// Upper Left: only accessible after Twin Poison Cleared event (= activating both poison dais)
 	// In Phase 1 without event tracking, the only direct access is from start or via Poison 1 event route
 	// Both are event-gated — no direct Phase 1 non-event access, but reachable from Poison 1 area after clearing
 	{
 		"name": "Twin Upper Left",
-		"access_rules": [
-			// rando: Upper Left => Poison 1, Event: Twin Poison Cleared
-			// For Phase 1, approximate as: accessible from Twin Poison area (both poison regions)
-			"@Twin Poison"
-		]
+		"access_rules": ["$lmr_region|r_twin_upper_left"]
 	},
 	// Upper Right (Grail area): start_twinfront or U3 transition
 	// Removing @Twin Maze — Upper Grail requires Twin Poison Cleared event from Maze/Loop, not direct walk
 	{
 		"name": "Twin Upper Right",
-		"access_rules": [
-			"start_twinfront",
-			"tran_twin_u3"
-		]
+		"access_rules": ["$lmr_region|r_twin_upper_right"]
 	},
 	// Endless Corridor
 	{
 		"name": "Endless Main",
-		"access_rules": [
-			"start_endless",
-			"tran_endless_r1"
-		]
+		"access_rules": ["$lmr_region|r_endless_main"]
 	},
 	// Second floor (2F): requires Key of Eternity + Chest attack to break through from 1F
 	// tran_endless_u1 is exit-only in rando (Mausoleum↔Endless boundary), ignored in Phase 1
 	{
 		"name": "Endless Second",
-		"access_rules": [
-			"@Endless Main,keyofeternity,@Attack/Chest"
-		]
+		"access_rules": ["$lmr_region|r_endless_second"]
 	},
 	{
 		"name": "Endless Bottom",
-		"access_rules": [
-			"tran_endless_d1"
-		]
+		"access_rules": ["$lmr_region|r_endless_bottom"]
 	},
 	// Gate of Time
 	{
 		"name": "Time Mausoleum",
-		"access_rules": [
-			"tran_retromausoleum_d1",
-			"tran_retromausoleum_u1"
-		]
+		"access_rules": ["$lmr_region|r_time_mausoleum"]
 	},
 	{
 		"name": "Time Guidance",
-		"access_rules": [
-			"tran_retroguidance_l1",
-			"tran_retroguidance_d1"
-		]
+		"access_rules": ["$lmr_region|r_time_guidance"]
 	},
 	{
 		"name": "Time Surface",
-		"access_rules": [
-			"tran_retrosurface_r1"
-		]
+		"access_rules": ["$lmr_region|r_time_surface"]
 	},
 	// Gate of Illusion
 	// Eden: reached via Illusion D2 transition (the Illusion→Moonlight gate leads here)
 	{
 		"name": "Illusion Eden",
-		"access_rules": [
-			// rando: Eden => Transition: Illusion D2 | Illusion [Grail] + Exit (Exit ignored)
-			"tran_illusion_d2"
-		]
+		"access_rules": ["$lmr_region|r_illusion_eden"]
 	},
 	// Lower: the flooded/dark lower area; only accessible after Illusion Unlocked (Fruit of Eden)
 	{
 		"name": "Illusion Lower",
-		"access_rules": [
-			// rando: Lower => Event: Illusion Unlocked = @Illusion Eden + Fruit of Eden
-			"@Illusion Eden,fruitofeden"
-		]
+		"access_rules": ["$lmr_region|r_illusion_lower"]
 	},
 	// Dracuet: the Hand Scanner / Dracuet statue area below Lower
 	{
 		"name": "Illusion Dracuet",
-		"access_rules": [
-			// rando: Dracuet => Lower + State: Can Reach Illusion Dracuet (= Hand Scanner)
-			"@Illusion Lower,handscanner"
-		]
+		"access_rules": ["$lmr_region|r_illusion_dracuet"]
 	},
 	// Middle: the main central area with start point; can also be reached from Dracuet via ladder mechanism
 	{
 		"name": "Illusion Middle",
-		"access_rules": [
-			"start_illusion",
-			// rando: Middle => Dracuet + Illusion Ladder Unlocked + Can Reach Illusion Elevator
-			// Illusion Ladder Unlocked = @Illusion Lower + Illusion Unlocked (already satisfied) + Can Reach Illusion Ladder Dais
-			// Can Reach Illusion Ladder Dais = Can Reach Illusion Fraud + anchor = handscanner,@Attack/Chest,anchor
-			// Can Reach Illusion Elevator = @Block Pushing,@Attack/Far | @Block Pushing,@Bombs
-			"@Illusion Dracuet,@Attack/Chest,anchor,@Block Pushing,@Attack/Far",
-			"@Illusion Dracuet,@Attack/Chest,anchor,@Block Pushing,@Bombs"
-		]
+		"access_rules": ["$lmr_region|r_illusion_middle"]
 	},
 	// Ruin: the Ruin-adjacent area; all non-glitch Phase 1 rules require Exit (ignored), so only via tran_illusion_r2
 	// rando: Ruin => tran_illusion_r2 + Illusion Unlocked + Exit (Exit ignored, use just tran_r2+unlocked)
 	// Defined before Illusion Grail so Grail can reference it without a backward ref
 	{
 		"name": "Illusion Ruin",
-		"access_rules": [
-			"tran_illusion_r2,fruitofeden"
-		]
+		"access_rules": ["$lmr_region|r_illusion_ruin"]
 	},
 	// Grail: the Holy Grail tablet area; requires Block Pushing from Middle, or Seal B5 from Ruin
 	{
 		"name": "Illusion Grail",
-		"access_rules": [
-			// rando: Grail => Middle + Block Pushing
-			"@Illusion Middle,@Block Pushing",
-			// rando: Grail => Ruin + Seal: B5 (= seal_illusion)
-			"@Illusion Ruin,seal_illusion"
-		]
+		"access_rules": ["$lmr_region|r_illusion_grail"]
 	},
 	// Graveyard of the Giants
 	// Main (= West in rando): transition L1/U1
@@ -310,172 +190,106 @@
 	// The East→Main bomb path is still tracked via East's @Graveyard Main,@Bombs,ring rule
 	{
 		"name": "Graveyard Main",
-		"access_rules": [
-			"tran_graveyard_u1",
-			"tran_graveyard_l1"
-		]
+		"access_rules": ["$lmr_region|r_graveyard_main"]
 	},
 	// East: transitions U2/D1 or from Main by blasting through with Bombs + Ring
 	{
 		"name": "Graveyard East",
-		"access_rules": [
-			"start_graveyard",
-			"tran_graveyard_u2",
-			"tran_graveyard_d1",
-			// rando: Graveyard [East] => Graveyard [West], Attack: Bomb, Ring
-			"@Graveyard Main,@Bombs,ring"
-		]
+		"access_rules": ["$lmr_region|r_graveyard_east"]
 	},
 	// Temple of the Moonlight
 	// Pyramid: reached from Sun Temple by hitting the sun warp target (requires Attack: Above or S-Above)
 	{
 		"name": "Moonlight Pyramid",
-		"access_rules": [
-			// rando: Sun Main + State: Can Reach Sun Warp + Exit (Exit ignored in Phase 1)
-			"@Sun Main,@Can Reach Sun Warp"
-		]
+		"access_rules": ["$lmr_region|r_moonlight_pyramid"]
 	},
 	// Lower: reached via Moonlight L1 transition (rando: L1 + Exit is ignored → just L1)
 	// Defined before Upper so Upper can reference it without a backward ref
 	{
 		"name": "Moonlight Lower",
-		"access_rules": [
-			"tran_moonlight_l1"
-		]
+		"access_rules": ["$lmr_region|r_moonlight_lower"]
 	},
 	// Upper: reached from Pyramid, or from Lower with a face weapon, or from start
 	// Note: @Moonlight Eden removed to avoid backward ref (Eden is defined after Upper)
 	{
 		"name": "Moonlight Upper",
-		"access_rules": [
-			"start_moonlight",
-			"@Moonlight Pyramid",
-			"@Moonlight Lower,@Moonlight Face Weapon"
-		]
+		"access_rules": ["$lmr_region|r_moonlight_upper"]
 	},
 	// Eden: the fruit-of-eden area, reached via Moonlight U1 transition or from Upper (with pot-breaking)
 	{
 		"name": "Moonlight Eden",
-		"access_rules": [
-			// rando: Transition: Moonlight U1 leads directly to Eden
-			"tran_moonlight_u1",
-			// rando: Upper + State: Can Reach Moonlight Eden Entrance + Exit (Exit ignored)
-			"@Moonlight Upper,@Can Reach Moonlight Eden Entrance"
-		]
+		"access_rules": ["$lmr_region|r_moonlight_eden"]
 	},
 	// East (Southeast in rando): reached from Lower after activating the Moonlight seal
 	{
 		"name": "Moonlight East",
-		"access_rules": [
-			// rando: Lower + Seal B6 + Exit (Exit ignored); tran_moonlight_l1 leads to Lower, not East
-			"@Moonlight Lower,seal_moonlight"
-		]
+		"access_rules": ["$lmr_region|r_moonlight_east"]
 	},
 	// Tower of the Goddess
 	{
 		"name": "Goddess Main",
-		"access_rules": [
-			"start_goddess",
-			"tran_goddess_l1",
-			"tran_goddess_l2",
-			"tran_goddess_u1",
-			"tran_goddess_d1",
-			"tran_goddess_w1"
-		]
+		"access_rules": ["$lmr_region|r_goddess_main"]
 	},
 	// Tower of Ruin
 	// [Southwest] + [Grail] (Upper in tracker): start point, L1 + Attack Forward, or from SE via Can Cross
 	{
 		"name": "Ruin Upper",
-		"access_rules": [
-			// rando: [Southwest] = start area
-			"start_ruin",
-			// rando: [Grail] => [Illusion] + Attack: Forward
-			"tran_ruin_l1,@Attack/Forward",
-			// rando: [Southwest] <= [Southeast] + Can Cross Tower of Ruin
-			"@Ruin Main,@Can Cross Tower of Ruin"
-		]
+		"access_rules": ["$lmr_region|r_ruin_upper"]
 	},
 	// [Illusion] (Illusion in tracker): just L1 transition
 	{
 		"name": "Ruin Illusion",
-		"access_rules": [
-			"tran_ruin_l1"
-		]
+		"access_rules": ["$lmr_region|r_ruin_illusion"]
 	},
 	// [Southeast] (Main in tracker): via R2 transition, or from Upper via Can Cross Tower of Ruin
 	{
 		"name": "Ruin Main",
-		"access_rules": [
-			// rando: SE => tran_ruin_r2 + Exit (Exit ignored in Phase 1) => just tran_ruin_r2
-			"tran_ruin_r2",
-			// rando: SE => SW + Can Cross Tower of Ruin
-			"@Ruin Upper,@Can Cross Tower of Ruin"
-		]
+		"access_rules": ["$lmr_region|r_ruin_main"]
 	},
 	// Medicine area: only reachable via the R1 transition (rando: Transition: Ruin R1 + Exit, Exit ignored)
 	// Note: @Ruin Pyramid (SE) does NOT connect to Medicine in the rando
 	{
 		"name": "Ruin Medicine",
-		"access_rules": [
-			"tran_ruin_r1"
-		]
+		"access_rules": ["$lmr_region|r_ruin_medicine"]
 	},
 	// Spirits (Nuwa area): accessed from Medicine area with Lesser Lava Dip (ice cape)
 	// or via Event: Nuwa Accessible (Phase 2+)
 	{
 		"name": "Ruin Trio",
-		"access_rules": [
-			// rando: Spirits => Medicine + State: Lesser Lava Dip (= icecape)
-			"@Ruin Medicine,icecape"
-		]
+		"access_rules": ["$lmr_region|r_ruin_trio"]
 	},
 	// Basement: approximate for deeper Ruin sub-areas requiring Earth Spear navigation + Spirits access
 	// No locations are currently parented to this region (kept for potential future use)
 	{
 		"name": "Ruin Basement",
-		"access_rules": [
-			"@Ruin Trio,@Earth Spear"
-		]
+		"access_rules": ["$lmr_region|r_ruin_basement"]
 	},
 	// [Top] (Pyramid in tracker): only accessible via the Ruin Door (Death Sigil) from Inferno Spikes
 	// rando: Tower of Ruin [Top] => Door: F7 (= Death Sigil) + Exit (Exit ignored Phase 1)
 	{
 		"name": "Ruin Pyramid",
-		"access_rules": [
-			"@Inferno Spikes,deathsigil"
-		]
+		"access_rules": ["$lmr_region|r_ruin_pyramid"]
 	},
 	// Chamber of Birth
 	{
 		"name": "Birth West",
-		"access_rules": [
-			"start_birth",
-			"tran_birth_d1"
-		]
+		"access_rules": ["$lmr_region|r_birth_west"]
 	},
 	// Birth Grail area: requires Crystal Skull + Serpent Staff + Chakram + Feather/Hermes' Boots
 	{
 		"name": "Birth Grail",
-		"access_rules": [
-			"@Birth West,crystalskull,serpentstaff,@Chakram,feather",
-			"@Birth West,crystalskull,serpentstaff,@Chakram,hermesboots"
-		]
+		"access_rules": ["$lmr_region|r_birth_grail"]
 	},
 	// Skanda area: requires Grail access + Serpent Staff + Chakram + Cog of the Soul
 	// tran_birth_r1 (commented out in rando) does NOT provide Skanda access in Phase 1
 	{
 		"name": "Birth Skanda",
-		"access_rules": [
-			"@Birth Grail,serpentstaff,@Chakram,cogofthesoul"
-		]
+		"access_rules": ["$lmr_region|r_birth_skanda"]
 	},
 	// Bottom (Birth West sub-area): accessible from West
 	{
 		"name": "Birth Bottom",
-		"access_rules": [
-			"@Birth West"
-		]
+		"access_rules": ["$lmr_region|r_birth_bottom"]
 	},
 	// Northeast (upper entrance area): tran_birth_u1 or tran_birth_l1 transitions
 	// rando: Northeast => @Southeast,feather | tran_birth_u1 | Door: F6 (exit)
@@ -483,107 +297,69 @@
 	// Simplified: both NE and SE are reachable from their transitions; NE can reach SE with feather
 	{
 		"name": "Birth Northeast",
-		"access_rules": [
-			"tran_birth_u1",
-			"tran_birth_l1"
-		]
+		"access_rules": ["$lmr_region|r_birth_northeast"]
 	},
 	// Dimensional Corridor
 	{
 		"name": "Dimensional Lower",
-		"access_rules": [
-			"start_dimension",
-			"tran_dimensional_d1"
-		]
+		"access_rules": ["$lmr_region|r_dimensional_lower"]
 	},
 	// Grail area: reached from Lower by climbing up with Feather (State: Can Climb to Dimensional Grail)
 	{
 		"name": "Dimensional Grail",
-		"access_rules": [
-			"@Dimensional Lower,feather"
-		]
+		"access_rules": ["$lmr_region|r_dimensional_grail"]
 	},
 	// Upper: requires Feather from Grail, or Dimensional Key + Tiamat Children event (Phase 2+)
 	{
 		"name": "Dimensional Upper",
-		"access_rules": [
-			"@Dimensional Grail,feather"
-		]
+		"access_rules": ["$lmr_region|r_dimensional_upper"]
 	},
 	// Shrine of the Mother
 	// Main: accessible via U1 transition or D1 (keep D1 as entry point if it maps to Main)
 	{
 		"name": "Mother Main",
-		"access_rules": [
-			"tran_shrine_u1",
-			"tran_shrine_d1"
-		]
+		"access_rules": ["$lmr_region|r_mother_main"]
 	},
 	// Lower: requires Feather + Attack to proceed down (all rules are Exit-based but Exit=ignored in Phase 1)
 	{
 		"name": "Mother Lower",
-		"access_rules": [
-			"@Mother Main,feather,@Attack/Forward",
-			"@Mother Main,feather,@Flare Gun"
-		]
+		"access_rules": ["$lmr_region|r_mother_lower"]
 	},
 	// West/East: approximate sub-zones, no specific Phase 1 logic beyond Main access
 	{
 		"name": "Mother West",
-		"access_rules": [
-			"@Mother Main"
-		]
+		"access_rules": ["$lmr_region|r_mother_west"]
 	},
 	{
 		"name": "Mother East",
-		"access_rules": [
-			"@Mother Main"
-		]
+		"access_rules": ["$lmr_region|r_mother_east"]
 	},
 	// True Shrine: requires Event: Shrine Transformed (Phase 2+); for Phase 1 treat as accessible from Main
 	{
 		"name": "True Mother",
-		"access_rules": [
-			"@Mother Main"
-		]
+		"access_rules": ["$lmr_region|r_true_mother"]
 	},
 	// Hell Temple
 	{
 		"name": "Hell Temple",
-		"access_rules": [
-			"@Guidance Main"
-		]
+		"access_rules": ["$lmr_region|r_hell_temple"]
 	},
 
 	// Additional
     {
         "name": "Fairy Point",
-        "access_rules": [
-			"@Sky Main",
-			"@Extinction Main",
-			"@Twin Lower",
-			"@Endless Bottom",
-			"@Mother Main",
-			"@Illusion Middle",
-			"@Moonlight Lower",
-			"@Goddess Main",
-			"@Hell Temple"
-		]
+        "access_rules": ["$lmr_region|r_fairy_point"]
     },
 	//TODO: do fairies better, needs to include fairy point activation
 	//State: Key Fairy Access =>
     {
         "name": "Key Fairy Access",
 		"parent": "Fairy Point",
-        "access_rules": [
-			"@Software/Key Fairy"
-		]
+        "access_rules": ["$lmr_region|r_key_fairy_access"]
     },
     {
         "name": "Treasure Fairy Access",
 		"parent": "Fairy Point",
-        "access_rules": [
-			"@Software/Treasure Fairy"
-		]
+        "access_rules": ["$lmr_region|r_treasure_fairy_access"]
     }
 ]

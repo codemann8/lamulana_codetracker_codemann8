@@ -1,0 +1,40 @@
+-- La-Mulana randomizer logic settings used by scripts/logic/lmr_solver.lua.
+-- Edit these to match the randomizer settings of the seed you are tracking.
+--
+-- NOTE: these options are now in-tracker settings (settings popup, items/settings.json)
+-- and are NOT read from here any more - the tracker setting always wins:
+--   boss_difficulty (Boss Logic: Easier = MEDIUM / Harder = HARD), randomize_seals,
+--   alternate_mother_ankh, automatic_mantras, subweapon_only,
+--   glitches (Lamp Glitch, Cat Pause, Raindrop, Ice Raindrop, Pot Clip,
+--   Object Zip, Screen Mash).
+-- (Defaults = randomizer defaults.)  Reload the pack after changing them.
+LMR_CONFIG = {
+    -- Damage boosts enabled: "Item", "Environment", "Enemy"
+    damage_boosts = {},
+    starting_weapon = "Whip",            -- randomizer starting weapon item name
+    require_software_combo_for_key_fairy = true,
+    require_ice_cape_for_lava = true,
+    require_flares_for_extinction = true,
+    automatic_hardmode = false,
+    automatic_grail_points = false,
+    automatic_translations = false,
+    ushumgallu_assist = true,
+    featherless = false,
+    reduced_boss_count = false,
+    boss_count = 8,                      -- bosses needed to transform the Shrine
+    boss_specific_ankh_jewels = false,   -- "Fixed Jewels"
+    fools2020 = false,
+    fools2021 = false,
+    -- Abnormal boss (randomizer "Abnormal Boss"); nil = follow the tracker's
+    -- "Difficulty Mode" item (diff_hard = Abnormal Boss).
+    abnormal_boss = nil,
+    -- Only used when gate shuffle is on: is Endless Corridor L1 open from the start?
+    endless_l1_open = true,
+    -- Subweapon ammo: true = owning a subweapon counts as having its ammo
+    -- (the tracker has no ammo items you normally click).
+    assume_ammo = true,
+    -- Ankh jewels: "unspent" = jewels counted on the tracker minus guardians
+    -- marked defeated; "collected" = any jewel counted is enough.
+    jewel_mode = "unspent",
+    debug = false,
+}

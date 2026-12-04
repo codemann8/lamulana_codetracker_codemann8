@@ -22,10 +22,9 @@
 									"header": "Items",
 									"-header_content": {
 										"type": "button_popup",
-										"margin": "0, 0, 20, 0",
-										"style": "image",
-										"image": "images/Setting_btn.png",
-										"layout": "setting_grid"
+										"style": "settings",
+										"popup_background": "#55212121",
+										"layout": "shared_settings" // settings.json
 									},
 									"dock": "top",
 									"content": {
@@ -38,10 +37,9 @@
 									"header": "Modes",
 									"header_content": {
 										"type": "button_popup",
-										"margin": "0, 0, 20, 0",
-										"style": "image",
-										"image": "images/Setting_btn.png",
-										"layout": "setting_grid"
+										"style": "settings",
+										"popup_background": "#55212121",
+										"layout": "shared_settings" // settings.json
 									},
 									"dock": "top",
 									"content": {
@@ -112,10 +110,9 @@
 									"header": "Items",
 									"header_content": {
 										"type": "button_popup",
-										"margin": "0, 0, 20, 0",
-										"style": "image",
-										"image": "images/Setting_btn.png",
-										"layout": "setting_grid"
+										"style": "settings",
+										"popup_background": "#55212121",
+										"layout": "shared_v_settings" // settings.json
 											},
 									"margin": "0,0,3,0",
 									"dock": "top",
@@ -130,10 +127,9 @@
 									"margin": "0,0,3,0",
 									"header_content": {
 										"type": "button_popup",
-										"margin": "0, 0, 20, 0",
-										"style": "image",
-										"image": "images/Setting_btn.png",
-										"layout": "setting_grid"
+										"style": "settings",
+										"popup_background": "#55212121",
+										"layout": "shared_v_settings" // settings.json
 									},
 									"dock": "bottom",
 									"content": {

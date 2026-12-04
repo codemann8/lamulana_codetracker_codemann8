@@ -1,0 +1,248 @@
+[
+	// Logic settings (shown in the settings popup, layouts/settings.json).
+	// Read by scripts/logic/lmr_solver.lua. Defaults = randomizer defaults.
+	//
+	// Checkbox settings are 2-stage progressive items drawn as an empty box / box with an X.
+	// Stage 0 provides "<code>_off", stage 1 provides "<code>" (the code the solver reads).
+
+	// Boss Logic (randomizer BossDifficulty: MEDIUM = "Easier" [default], HARD = "Harder")
+	{
+		"name": "Boss Logic",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/settings/boss_logic_easier.png",
+				"inherit_codes": false,
+				"codes": "setting_boss_easier"
+			},
+			{
+				"img": "images/settings/boss_logic_harder.png",
+				"inherit_codes": false,
+				"codes": "setting_boss_harder"
+			}
+		]
+	},
+	// Randomize Seals
+	{
+		"name": "Randomize Seals",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_randomize_seals_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_randomize_seals"
+			}
+		]
+	},
+	// Alternate Mother Ankh (9th Ankh Jewel instead of empowered Key Sword)
+	{
+		"name": "Alternate Mother Ankh",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_alternate_mother_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_alternate_mother"
+			}
+		]
+	},
+	// Automatic Mantras (randomizer "Skip Mantras")
+	{
+		"name": "Automatic Mantras",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_automatic_mantras_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_automatic_mantras"
+			}
+		]
+	},
+	// Subweapon-Only Boss Logic
+	{
+		"name": "Subweapon-Only Logic",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_subweapon_only_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_subweapon_only"
+			}
+		]
+	},
+
+	// Lamp Glitch
+	{
+		"name": "Lamp Glitch",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_lamp_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_lamp"
+			}
+		]
+	},
+	// Cat Pause
+	{
+		"name": "Cat Pause",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_cat_pause_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_cat_pause"
+			}
+		]
+	},
+	// Raindrop
+	{
+		"name": "Raindrop",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_raindrop_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_raindrop"
+			}
+		]
+	},
+	// Ice Raindrop
+	{
+		"name": "Ice Raindrop",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_ice_raindrop_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_ice_raindrop"
+			}
+		]
+	},
+	// Pot Clip
+	{
+		"name": "Pot Clip",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_pot_clip_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_pot_clip"
+			}
+		]
+	},
+	// Object Zip
+	{
+		"name": "Object Zip",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_object_zip_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_object_zip"
+			}
+		]
+	},
+	// Screen Mash
+	{
+		"name": "Screen Mash",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_screen_mash_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_glitch_screen_mash"
+			}
+		]
+	}
+]

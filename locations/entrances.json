@@ -23,7 +23,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_modro_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -59,7 +59,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_nebur_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -95,7 +95,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_sidro_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -131,7 +131,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_xelpud_s_tent"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -167,7 +167,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_hiner_s_tent"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -203,7 +203,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_moger_s_tent"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -239,7 +239,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_mekuri_master_s_tent"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -275,7 +275,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_zarnac"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -311,7 +311,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_penadvent_of_ghost_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -347,7 +347,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_xanado"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -383,7 +383,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_greedy_charlie_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -419,7 +419,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_shalom_iii_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -455,9 +455,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [
-					"seal_sun_mulbruk"
-				],
+				"access_rules": ["$lmr|e_mulbruk"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -493,9 +491,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [
-					"seal_sun_shop"
-				],
+				"access_rules": ["$lmr|e_kingvalley_i_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -531,7 +527,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_usas_vi_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -567,7 +563,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_madomono"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -603,9 +599,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [
-					"seal_sky_shop"
-				],
+				"access_rules": ["$lmr|e_gyonin_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -641,7 +635,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_philosopher_giltoriyo"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -677,7 +671,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_hidlyda"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -713,7 +707,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_nemesistwo_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -749,7 +743,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_gailious"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -785,7 +779,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_romancis"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -821,7 +815,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_combaker_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -857,7 +851,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_triton"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -893,7 +887,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_aramo"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -929,7 +923,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_little_brother_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -965,7 +959,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_big_brother_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1001,7 +995,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_metagear_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1037,7 +1031,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_sturdy_snake_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1073,7 +1067,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_jaguarfiv"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1109,9 +1103,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [
-					"seal_endless"
-				],
+				"access_rules": ["$lmr|e_knimare_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1147,7 +1139,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_fairy_queen"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1183,7 +1175,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_8_bit_elder"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1219,7 +1211,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_mover_athleland_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1255,7 +1247,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_dev_duplex"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1291,7 +1283,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_mr_slushfund"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1327,7 +1319,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_alest"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1363,7 +1355,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_giant_mopiran_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1399,7 +1391,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_giant_thexde"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1435,7 +1427,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_philosopher_alsedana"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1471,7 +1463,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_dev_samieru"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1507,7 +1499,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_kingvalley_ii_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1543,7 +1535,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_philosopher_samaranta"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1579,7 +1571,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_dev_naramura"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1615,9 +1607,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [
-					"lamp"
-				],
+				"access_rules": ["$lmr|e_energetic_belmont_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1653,7 +1643,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_laydoc"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1689,7 +1679,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_efspi_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1725,7 +1715,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_priest_ashgine"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1761,7 +1751,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_mud_man_qubert_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1797,7 +1787,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_philosopher_fobos"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
@@ -1833,7 +1823,7 @@
 		"sections": [
 			{
 				"name": "Entrance",
-				"access_rules": [],
+				"access_rules": ["$lmr|e_draucet_s_shop"],
 				"visibility_rules": [
 					"entrance_shuffle_on"
 				],
