@@ -17,6 +17,7 @@ ScriptHost:LoadScript("scripts/modes/gateshuffle.lua")
 ScriptHost:LoadScript("scripts/modes/doorshuffle.lua")
 ScriptHost:LoadScript("scripts/modes/entranceshuffle.lua")
 ScriptHost:LoadScript("scripts/custom/seallocation.lua")
+ScriptHost:LoadScript("scripts/custom/grailtablet.lua")
 ScriptHost:LoadScript("scripts/custom/startlocation.lua")
 
 -- Essentials
@@ -27,6 +28,7 @@ ScriptHost:LoadScript("scripts/events.lua")
 -- Load Custom Item Instances
 loadModes()
 loadSealLocations()
+loadGrailTablets()
 loadStartLocations()
 
 -- Layouts
@@ -102,6 +104,9 @@ else
 	Tracker:AddLayouts("layouts/transition_tracker.json")
 end
 Tracker:AddLayouts("layouts/broadcast.json") ]]
+
+-- PC memory autotracking. How to add the rest of the items is in scripts/autotracker.lua.
+ScriptHost:LoadScript("scripts/autotracker.lua")
 
 --Initialize variables and object states
 initialize()

@@ -1,5 +1,251 @@
 [
 	{
+		"name": "Rando Shop",
+		"auto_unpin_on_clear": false,
+		"chest_unopened_img": "images/objects/chest-closed.png",
+		"chest_opened_img": "images/objects/chest-opened.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 2079,
+				"y": 889,
+				"restrict_visibility_rules": ["start_guidance"]
+			},
+			{
+				"map": "world",
+				"x": 1423,
+				"y": 121,
+				"restrict_visibility_rules": ["start_guidance"]
+			},
+			{
+				"map": "mausoleum_of_giants",
+				"x": 2745,
+				"y": 1297,
+				"restrict_visibility_rules": ["start_mausoleum"]
+			},
+			{
+				"map": "world",
+				"x": 2202,
+				"y": 216,
+				"restrict_visibility_rules": ["start_mausoleum"]
+			},
+			{
+				"map": "temple_of_sun",
+				"x": 1856,
+				"y": 169,
+				"restrict_visibility_rules": ["start_sun"]
+			},
+			{
+				"map": "world",
+				"x": 313,
+				"y": 332,
+				"restrict_visibility_rules": ["start_sun"]
+			},
+			{
+				"map": "spring_in_the_sky",
+				"x": 794,
+				"y": 3046,
+				"restrict_visibility_rules": ["start_sky"]
+			},
+			{
+				"map": "world",
+				"x": 1037,
+				"y": 1254,
+				"restrict_visibility_rules": ["start_sky"]
+			},
+			{
+				"map": "inferno_cavern",
+				"x": 3517,
+				"y": 1533,
+				"restrict_visibility_rules": ["start_inferno"]
+			},
+			{
+				"map": "world",
+				"x": 2369,
+				"y": 1228,
+				"restrict_visibility_rules": ["start_inferno"]
+			},
+			{
+				"map": "chamber_of_extinction",
+				"x": 3267,
+				"y": 2093,
+				"restrict_visibility_rules": ["start_extinction"]
+			},
+			{
+				"map": "world",
+				"x": 512,
+				"y": 1072,
+				"restrict_visibility_rules": ["start_extinction"]
+			},
+			{
+				"map": "twin_labyrinths",
+				"x": 2696,
+				"y": 409,
+				"restrict_visibility_rules": ["start_twinfront"]
+			},
+			{
+				"map": "world",
+				"x": 392,
+				"y": 1658,
+				"restrict_visibility_rules": ["start_twinfront"]
+			},
+			{
+				"map": "twin_labyrinths",
+				"x": 4038,
+				"y": 2258,
+				"restrict_visibility_rules": ["start_twinback"]
+			},
+			{
+				"map": "world",
+				"x": 565,
+				"y": 1919,
+				"restrict_visibility_rules": ["start_twinback"]
+			},
+			{
+				"map": "endless_corridor",
+				"x": 462,
+				"y": 92,
+				"restrict_visibility_rules": ["start_endless"]
+			},
+			{
+				"map": "world",
+				"x": 1081,
+				"y": 1615,
+				"restrict_visibility_rules": ["start_endless"]
+			},
+			{
+				"map": "gate_of_time",
+				"x": 392,
+				"y": 154,
+				"restrict_visibility_rules": ["start_time"]
+			},
+			{
+				"map": "world",
+				"x": 2563,
+				"y": 54,
+				"restrict_visibility_rules": ["start_time"]
+			},
+			{
+				"map": "gate_of_illusion",
+				"x": 1595,
+				"y": 1055,
+				"restrict_visibility_rules": ["start_illusion"]
+			},
+			{
+				"map": "world",
+				"x": 1546,
+				"y": 547,
+				"restrict_visibility_rules": ["start_illusion"]
+			},
+			{
+				"map": "graveyard_of_giants",
+				"x": 2110,
+				"y": 648,
+				"restrict_visibility_rules": ["start_graveyard"]
+			},
+			{
+				"map": "world",
+				"x": 2305,
+				"y": 595,
+				"restrict_visibility_rules": ["start_graveyard"]
+			},
+			{
+				"map": "temple_of_moonlight",
+				"x": 885,
+				"y": 573,
+				"restrict_visibility_rules": ["start_moonlight"]
+			},
+			{
+				"map": "world",
+				"x": 873,
+				"y": 482,
+				"restrict_visibility_rules": ["start_moonlight"]
+			},
+			{
+				"map": "tower_of_the_goddess",
+				"x": 2242,
+				"y": 249,
+				"restrict_visibility_rules": ["start_goddess"]
+			},
+			{
+				"map": "world",
+				"x": 1749,
+				"y": 946,
+				"restrict_visibility_rules": ["start_goddess"]
+			},
+			{
+				"map": "tower_of_ruin",
+				"x": 2077,
+				"y": 898,
+				"restrict_visibility_rules": ["start_ruin"]
+			},
+			{
+				"map": "world",
+				"x": 2730,
+				"y": 940,
+				"restrict_visibility_rules": ["start_ruin"]
+			},
+			{
+				"map": "chamber_of_birth",
+				"x": 374,
+				"y": 1288,
+				"restrict_visibility_rules": ["start_birth"]
+			},
+			{
+				"map": "world",
+				"x": 52,
+				"y": 1301,
+				"restrict_visibility_rules": ["start_birth"]
+			},
+			{
+				"map": "dimensional_corridor",
+				"x": 775,
+				"y": 2490,
+				"restrict_visibility_rules": ["start_dimension"]
+			},
+			{
+				"map": "world",
+				"x": 1703,
+				"y": 1817,
+				"restrict_visibility_rules": ["start_dimension"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Items",
+				"item_count": 3,
+				"capture_item": true,
+				"-visibility_rules": [ "entrance_shuffle_off" ]
+			}
+		]
+	},
+	{
+		"name": "Surface Grail Tablet",
+		"parent": "Surface Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "surface",
+				"x": 4341,
+				"y": 1527,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 608,
+				"y": 199,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Village Altar",
 		"parent": "Surface Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
@@ -26,6 +272,7 @@
 	},
 	{
 		"name": "Modro's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Surface Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -45,6 +292,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_modro_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -52,6 +300,7 @@
 	},
 	{
 		"name": "Nebur's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Surface Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -71,12 +320,14 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_nebur_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			},
 			{
 				"name": "4 Guardian Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_nebur_s_shop_4_guardian_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -122,6 +373,7 @@
 	},
 	{
 		"name": "Sidro's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Surface Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -141,6 +393,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_sidro_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -369,6 +622,32 @@
 				"name": "Coin Chest",
 				"item_count": 1,
 				"access_rules": ["$lmr|s_above_hot_spring_coin_chest"]
+			}
+		]
+	},
+	{
+		"name": "Gate of Guidance Grail Tablet",
+		"parent": "Guidance Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "gate_of_guidance",
+				"x": 2079,
+				"y": 889,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 1423,
+				"y": 121,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
 			}
 		]
 	},
@@ -624,6 +903,7 @@
 	},
 	{
 		"name": "Penadvent of Ghost Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Guidance Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -643,6 +923,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_penadvent_of_ghost_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -695,6 +976,32 @@
 				"name": "Amphisbaena",
 				"hosted_item": "amphisbaena",
 				"access_rules": ["$lmr|s_amphisbaena_s_room_amphisbaena"]
+			}
+		]
+	},
+	{
+		"name": "Mausoleum of the Giants Grail Tablet",
+		"parent": "Mausoleum Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "mausoleum_of_giants",
+				"x": 2745,
+				"y": 1297,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 2202,
+				"y": 216,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
 			}
 		]
 	},
@@ -800,6 +1107,7 @@
 	},
 	{
 		"name": "Greedy Charlie's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Mausoleum Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -819,6 +1127,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_greedy_charlie_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -871,6 +1180,32 @@
 				"name": "Sakit",
 				"hosted_item": "sakit",
 				"access_rules": ["$lmr|s_sakit_s_room_sakit"]
+			}
+		]
+	},
+	{
+		"name": "Temple of the Sun Grail Tablet",
+		"parent": "Sun Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "temple_of_sun",
+				"x": 1856,
+				"y": 169,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 313,
+				"y": 332,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
 			}
 		]
 	},
@@ -951,6 +1286,7 @@
 	},
 	{
 		"name": "Shalom III's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Sun Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -970,6 +1306,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_shalom_iii_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -1054,6 +1391,7 @@
 	},
 	{
 		"name": "Kingvalley I's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Sun Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -1073,6 +1411,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_kingvalley_i_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -1080,6 +1419,7 @@
 	},
 	{
 		"name": "Usas VI's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Sun Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -1099,6 +1439,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_usas_vi_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -1201,6 +1542,32 @@
 				"name": "Ellmac",
 				"hosted_item": "ellmac",
 				"access_rules": ["$lmr|s_ellmac_s_room_ellmac"]
+			}
+		]
+	},
+	{
+		"name": "Spring in the Sky Grail Tablet",
+		"parent": "Sky Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 794,
+				"y": 3046,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 1037,
+				"y": 1254,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
 			}
 		]
 	},
@@ -1356,6 +1723,7 @@
 	},
 	{
 		"name": "Gyonin's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Sky Waterfall",
 		"access_rules": [],
 		"chest_unopened_img": "images/objects/chest-closed.png",
@@ -1376,12 +1744,14 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_gyonin_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			},
 			{
 				"name": "Secret Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_gyonin_s_shop_secret_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -1459,6 +1829,32 @@
 				"name": "Bahamut",
 				"hosted_item": "bahamut",
 				"access_rules": ["$lmr|s_bahamut_s_room_bahamut"]
+			}
+		]
+	},
+	{
+		"name": "Inferno Cavern Grail Tablet",
+		"parent": "Inferno Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 3517,
+				"y": 1533,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 2369,
+				"y": 1228,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
 			}
 		]
 	},
@@ -1564,6 +1960,7 @@
 	},
 	{
 		"name": "Nemesistwo's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Inferno Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -1583,6 +1980,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_nemesistwo_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -1710,6 +2108,32 @@
 				"name": "Viy",
 				"hosted_item": "viy",
 				"access_rules": ["$lmr|s_viy_s_room_viy"]
+			}
+		]
+	},
+	{
+		"name": "Chamber of Extinction Grail Tablet",
+		"parent": "Extinction Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_extinction",
+				"x": 3267,
+				"y": 2093,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 512,
+				"y": 1072,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
 			}
 		]
 	},
@@ -1865,6 +2289,7 @@
 	},
 	{
 		"name": "Combaker's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Extinction Boss",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -1884,6 +2309,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_combaker_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -1915,7 +2341,60 @@
 		]
 	},
 	{
+		"name": "Twin Labyrinths (Front) Grail Tablet",
+		"parent": "Twin Upper Right",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 2696,
+				"y": 409,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 392,
+				"y": 1658,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Twin Labyrinths (Back) Grail Tablet",
+		"parent": "Twin Lower",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "twin_labyrinths",
+				"x": 4038,
+				"y": 2258,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 565,
+				"y": 1919,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Little Brother's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Twin Maze",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -1935,6 +2414,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_little_brother_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -1942,6 +2422,7 @@
 	},
 	{
 		"name": "Big Brother's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Twin Maze",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -1961,6 +2442,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_big_brother_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -2050,18 +2532,26 @@
 			{
 				"map": "twin_labyrinths",
 				"x": 5440,
-				"y": 575
+				"y": 575,
+				"badge_size": 240,
+				"badge_offset": "0, 60",
+				"badge_alignment": "bottom"
 			},
 			{
 				"map": "world",
 				"x": 761,
-				"y": 1683
+				"y": 1683,
+				"badge_size": 80,
+				"badge_offset": "0, 24",
+				"badge_alignment": "bottom"
 			}
 		],
 		"sections": [
 			{
 				"name": "Wall Weapon",
 				"item_count": 1,
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
 				"access_rules": ["$lmr|s_east_zodiac_wall_weapon"]
 			}
 		]
@@ -2075,18 +2565,26 @@
 			{
 				"map": "twin_labyrinths",
 				"x": 960,
-				"y": 575
+				"y": 575,
+				"badge_size": 240,
+				"badge_offset": "0, 60",
+				"badge_alignment": "bottom"
 			},
 			{
 				"map": "world",
 				"x": 134,
-				"y": 1683
+				"y": 1683,
+				"badge_size": 80,
+				"badge_offset": "0, 24",
+				"badge_alignment": "bottom"
 			}
 		],
 		"sections": [
 			{
 				"name": "Switch Weapon",
 				"item_count": 1,
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
 				"access_rules": ["$lmr|s_west_zodiac_switch_weapon"]
 			}
 		]
@@ -2193,6 +2691,7 @@
 	},
 	{
 		"name": "Metagear's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Twin Lower",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -2212,6 +2711,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_metagear_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -2219,6 +2719,7 @@
 	},
 	{
 		"name": "Sturdy Snake's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Twin Lower",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -2238,6 +2739,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_sturdy_snake_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -2269,7 +2771,34 @@
 		]
 	},
 	{
+		"name": "Endless Corridor Grail Tablet",
+		"parent": "Endless Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 462,
+				"y": 92,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 1081,
+				"y": 1615,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Knimare's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Endless Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -2289,6 +2818,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_knimare_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -2395,6 +2925,31 @@
 		]
 	},
 	{
+		"name": "Gate of Time Grail Tablet",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "gate_of_time",
+				"x": 392,
+				"y": 154,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 2563,
+				"y": 54,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Retro Surface",
 		"parent": "Time Surface",
 		"chest_unopened_img": "images/objects/chest-closed.png",
@@ -2416,6 +2971,32 @@
 				"name": "Item In Wall",
 				"item_count": 1,
 				"access_rules": ["$lmr|s_retro_surface_item_in_wall"]
+			}
+		]
+	},
+	{
+		"name": "Gate of Illusion Grail Tablet",
+		"parent": "Illusion Grail",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "gate_of_illusion",
+				"x": 1595,
+				"y": 1055,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 1546,
+				"y": 547,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
 			}
 		]
 	},
@@ -2554,6 +3135,7 @@
 	},
 	{
 		"name": "Mover Athleland's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Illusion Middle",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -2573,6 +3155,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_mover_athleland_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -2679,7 +3262,34 @@
 		]
 	},
 	{
+		"name": "Graveyard of the Giants Grail Tablet",
+		"parent": "Graveyard Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "graveyard_of_giants",
+				"x": 2110,
+				"y": 648,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 2305,
+				"y": 595,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Giant Mopiran's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Graveyard Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -2699,6 +3309,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_giant_mopiran_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -2905,6 +3516,32 @@
 		]
 	},
 	{
+		"name": "Temple of the Moonlight Grail Tablet",
+		"parent": "Moonlight Upper",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "temple_of_moonlight",
+				"x": 885,
+				"y": 573,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 873,
+				"y": 482,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Moon Pyramid: Burial Chamber",
 		"parent": "Moonlight Pyramid",
 		"chest_unopened_img": "images/objects/chest-closed.png",
@@ -3081,6 +3718,7 @@
 	},
 	{
 		"name": "Kingvalley II's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Moonlight East",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -3100,13 +3738,41 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_kingvalley_ii_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
 		]
 	},
 	{
+		"name": "Tower of the Goddess Grail Tablet",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 2242,
+				"y": 249,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 1749,
+				"y": 946,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Energetic Belmont's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Goddess Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -3126,6 +3792,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_energetic_belmont_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -3308,6 +3975,32 @@
 		]
 	},
 	{
+		"name": "Tower of Ruin Grail Tablet",
+		"parent": "Ruin Upper",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 2077,
+				"y": 898,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 2730,
+				"y": 940,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Fountain of Heat",
 		"parent": "Ruin Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
@@ -3329,6 +4022,31 @@
 				"name": "Dais Chest",
 				"item_count": 1,
 				"access_rules": ["$lmr|s_fountain_of_heat_dais_chest"]
+			}
+		]
+	},
+	{
+		"name": "Sky Fish Knowledge",
+		"parent": "Ruin Main",
+		"chest_unopened_img": "images/objects/tablet.png",
+		"chest_opened_img": "images/objects/tablet-broken.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 1550,
+				"y": 1540
+			},
+			{
+				"map": "world",
+				"x": 2649,
+				"y": 1028
+			}
+		],
+		"sections": [
+			{
+				"name": "Tablet",
+				"item_count": 1,
+				"access_rules": ["$lmr|s_sky_fish_knowledge_tablet"]
 			}
 		]
 	},
@@ -3409,6 +4127,7 @@
 	},
 	{
 		"name": "Efspi's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Ruin Upper",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -3428,6 +4147,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_efspi_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -3485,6 +4205,57 @@
 		]
 	},
 	{
+		"name": "Nuwa's Pyramid",
+		"parent": "Ruin Pyramid",
+		"chest_unopened_img": "images/items/vessel.png",
+		"chest_opened_img": "images/objects/vessel-yellow.png",
+		"map_locations": [
+			{
+				"map": "tower_of_ruin",
+				"x": 4070,
+				"y": 565
+			},
+			{
+				"map": "world",
+				"x": 3010,
+				"y": 900
+			}
+		],
+		"sections": [
+			{
+				"name": "Medicine of the Mind",
+				"item_count": 1,
+				"access_rules": ["$lmr|s_ruin_medicine_of_the_mind"]
+			}
+		]
+	},
+	{
+		"name": "Chamber of Birth Grail Tablet",
+		"parent": "Birth Grail",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 374,
+				"y": 1288,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 52,
+				"y": 1301,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Brahma's Room",
 		"parent": "Birth West",
 		"chest_unopened_img": "images/objects/chest-closed.png",
@@ -3511,6 +4282,7 @@
 	},
 	{
 		"name": "Mud Man Qubert's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Birth West",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -3530,6 +4302,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_mud_man_qubert_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}
@@ -3607,6 +4380,81 @@
 				"name": "Coin Chest",
 				"item_count": 1,
 				"access_rules": ["$lmr|s_hanuman_s_room_coin_chest"]
+			}
+		]
+	},
+	{
+		"name": "Ganesha's Room",
+		"parent": "Birth Bottom",
+		"chest_unopened_img": "images/objects/tablet.png",
+		"chest_opened_img": "images/objects/tablet-broken.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 3520,
+				"y": 2550
+			},
+			{
+				"map": "world",
+				"x": 488,
+				"y": 1480
+			}
+		],
+		"sections": [
+			{
+				"name": "Scan Deity",
+				"item_count": 1,
+				"access_rules": ["$lmr|s_ganesha_scan_deity"]
+			}
+		]
+	},
+	{
+		"name": "Lakshmi's Room",
+		"parent": "Birth Bottom",
+		"chest_unopened_img": "images/objects/tablet.png",
+		"chest_opened_img": "images/objects/tablet-broken.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 4160,
+				"y": 2800
+			},
+			{
+				"map": "world",
+				"x": 583,
+				"y": 1510
+			}
+		],
+		"sections": [
+			{
+				"name": "Dance of Life",
+				"item_count": 1,
+				"access_rules": ["$lmr|s_lakshmi_dance_of_life"]
+			}
+		]
+	},
+	{
+		"name": "Birth Knowledge",
+		"parent": "Birth Northeast",
+		"chest_unopened_img": "images/objects/tablet.png",
+		"chest_opened_img": "images/objects/tablet-broken.png",
+		"map_locations": [
+			{
+				"map": "chamber_of_birth",
+				"x": 2000,
+				"y": 85
+			},
+			{
+				"map": "world",
+				"x": 282,
+				"y": 1132
+			}
+		],
+		"sections": [
+			{
+				"name": "Tablet",
+				"item_count": 1,
+				"access_rules": ["$lmr|s_birth_knowledge_tablet"]
 			}
 		]
 	},
@@ -3732,6 +4580,32 @@
 				"name": "Chest",
 				"item_count": 1,
 				"access_rules": ["$lmr|s_parvati_s_room_chest"]
+			}
+		]
+	},
+	{
+		"name": "Dimensional Corridor Grail Tablet",
+		"parent": "Dimensional Grail",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "dimensional_corridor",
+				"x": 775,
+				"y": 2490,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 1703,
+				"y": 1817,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
 			}
 		]
 	},
@@ -3911,6 +4785,32 @@
 		]
 	},
 	{
+		"name": "Shrine of the Mother Grail Tablet",
+		"parent": "Mother Main",
+		"chest_unopened_img": "images/objects/grailtablet.png",
+		"chest_opened_img": "images/objects/grailtablet-dark.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 1716,
+				"y": 2024,
+				"restrict_visibility_rules": ["nothing"]
+			},
+			{
+				"map": "world",
+				"x": 2295,
+				"y": 1821,
+				"restrict_visibility_rules": ["nothing"]
+			}
+		],
+		"sections": [
+			{
+				"name": "Grail Tablet",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Palenque's Room",
 		"parent": "Mother Main",
 		"chest_unopened_img": "images/objects/chest-closed.png",
@@ -4061,6 +4961,31 @@
 		]
 	},
 	{
+		"name": "Shrine Knowledge",
+		"parent": "Mother East",
+		"chest_unopened_img": "images/objects/tablet.png",
+		"chest_opened_img": "images/objects/tablet-broken.png",
+		"map_locations": [
+			{
+				"map": "shrine_of_the_mother",
+				"x": 3630,
+				"y": 1385
+			},
+			{
+				"map": "world",
+				"x": 2572,
+				"y": 1726
+			}
+		],
+		"sections": [
+			{
+				"name": "Tablet",
+				"item_count": 1,
+				"access_rules": ["$lmr|s_shrine_knowledge_tablet"]
+			}
+		]
+	},
+	{
 		"name": "West Treasury",
 		"parent": "Mother West",
 		"chest_unopened_img": "images/objects/chest-closed.png",
@@ -4087,6 +5012,7 @@
 	},
 	{
 		"name": "Draucet's Shop",
+		"auto_unpin_on_clear": false,
 		"parent": "Hell Temple",
 		"chest_unopened_img": "images/objects/chest-closed.png",
 		"chest_opened_img": "images/objects/chest-opened.png",
@@ -4106,6 +5032,7 @@
 			{
 				"name": "Items",
 				"item_count": 3,
+				"capture_item": true,
 				"access_rules": ["$lmr|s_draucet_s_shop_items"],
 				"visibility_rules": [ "entrance_shuffle_off" ]
 			}

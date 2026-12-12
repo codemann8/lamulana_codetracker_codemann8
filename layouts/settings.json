@@ -321,6 +321,19 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "type": "itemgrid",
+                        "h_alignment": "left",
+                        "dock": "top",
+                        "item_margin": "1,1",
+                        "item_height": 30,
+                        "item_width": 90,
+                        "rows": [
+                            [
+                                "start_random_item"
+                            ]
+                        ]
                     }
                 ]
             }

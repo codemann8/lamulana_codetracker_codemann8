@@ -54,6 +54,10 @@ function StartLocation:onLeftClick()
             item.CurrentStage = 15
         elseif self.areaCode == "twinback" then
             item.CurrentStage = 16
+        elseif self.areaCode == "ruin" then
+            item.CurrentStage = 17
+        elseif self.areaCode == "time" then
+            item.CurrentStage = 18
         end
         Layout:FindLayout("ref_start_location_view").Root.Layout = nil
     end

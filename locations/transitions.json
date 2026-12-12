@@ -260,6 +260,7 @@
 				"y": 350,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "0, 20",
 				"badge_alignment": "center"
 			}
 		],
@@ -492,6 +493,7 @@
 				"y": 1515,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "0, -10",
 				"badge_alignment": "center"
 			},
 			{
@@ -500,6 +502,7 @@
 				"y": 518,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "0, -20",
 				"badge_alignment": "center"
 			}
 		],
@@ -532,6 +535,7 @@
 				"y": 1690,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "0, 10",
 				"badge_alignment": "center"
 			},
 			{
@@ -540,6 +544,7 @@
 				"y": 553,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "0, 20",
 				"badge_alignment": "center"
 			}
 		],
@@ -580,6 +585,7 @@
 				"y": 1245,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "-10, 0",
 				"badge_alignment": "center"
 			}
 		],
@@ -732,6 +738,7 @@
 				"y": 565,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "0, -20",
 				"badge_alignment": "center"
 			},
 			{
@@ -740,6 +747,7 @@
 				"y": 857,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "0, -20",
 				"badge_alignment": "center"
 			}
 		],
@@ -772,6 +780,7 @@
 				"y": 725,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "0, 20",
 				"badge_alignment": "center"
 			},
 			{
@@ -780,6 +789,7 @@
 				"y": 892,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "0, 20",
 				"badge_alignment": "center"
 			}
 		],
@@ -1140,6 +1150,7 @@
 				"y": 1633,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "-10, -10",
 				"badge_alignment": "center"
 			}
 		],
@@ -1172,6 +1183,7 @@
 				"y": 330,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "-30, 0",
 				"badge_alignment": "center"
 			},
 			{
@@ -1180,6 +1192,7 @@
 				"y": 1638,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "-20, 0",
 				"badge_alignment": "center"
 			}
 		],
@@ -1220,6 +1233,7 @@
 				"y": 1660,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "10, 0",
 				"badge_alignment": "center"
 			}
 		],
@@ -1332,6 +1346,7 @@
 				"y": 2955,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "0, 20",
 				"badge_alignment": "center"
 			},
 			{
@@ -1340,6 +1355,7 @@
 				"y": 455,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "0, 10",
 				"badge_alignment": "center"
 			}
 		],
@@ -1372,6 +1388,7 @@
 				"y": 2800,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "0, -30",
 				"badge_alignment": "center"
 			},
 			{
@@ -1380,6 +1397,7 @@
 				"y": 411,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "0, -10",
 				"badge_alignment": "center"
 			}
 		],
@@ -1412,6 +1430,7 @@
 				"y": 500,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "20, 0",
 				"badge_alignment": "center"
 			},
 			{
@@ -1420,6 +1439,7 @@
 				"y": 115,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "14, 0",
 				"badge_alignment": "center"
 			}
 		],
@@ -1452,6 +1472,7 @@
 				"y": 500,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "-20, 0",
 				"badge_alignment": "center"
 			},
 			{
@@ -1460,6 +1481,7 @@
 				"y": 115,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "-8, 0",
 				"badge_alignment": "center"
 			}
 		],
@@ -2292,6 +2314,7 @@
 				"y": 1765,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "-20, 0",
 				"badge_alignment": "center"
 			},
 			{
@@ -2300,6 +2323,7 @@
 				"y": 1369,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "-20, 0",
 				"badge_alignment": "center"
 			}
 		],
@@ -2340,6 +2364,7 @@
 				"y": 1431,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "24, 0",
 				"badge_alignment": "center"
 			}
 		],
@@ -2410,13 +2435,17 @@
 				"map": "dimensional_corridor",
 				"x": 730,
 				"y": 3400,
-				"size": 120
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
 			},
 			{
 				"map": "world",
 				"x": 1702,
 				"y": 1954,
-				"size": 30
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
 			}
 		],
 		"sections": [
@@ -2528,6 +2557,7 @@
 				"y": 1480,
 				"size": 120,
 				"badge_size": 240,
+				"badge_offset": "0, 30",
 				"badge_alignment": "center"
 			},
 			{
@@ -2536,6 +2566,7 @@
 				"y": 1754,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "0, 14",
 				"badge_alignment": "center"
 			}
 		],

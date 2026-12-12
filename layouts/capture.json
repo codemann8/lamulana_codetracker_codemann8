@@ -1,5 +1,5 @@
 {
-	"capture_item_grid": {
+	"tracker_capture_item": {
 		"type": "container",
 		"content": {
 			"type": "itemgrid",
@@ -7,131 +7,132 @@
 			"item_margin": "1,2",
 			"rows": [
 				[
-					"ChainWhip",
-					"FlailWhip",
-					"Knife",
-					"keysword",
-					"Axe",
-					"Katana"
+					"cap_whip",
+					"cap_chainwhip",
+					"cap_flailwhip",
+					"cap_knife",
+					"cap_keysword",
+					"cap_axe",
+					"cap_katana"
 				],
 				[
-					"single_orb",
-					"single_jewel",
-					"Buckler",
-					"SilverShield",
-					"AngelShield"
+					"cap_singleorb",
+					"cap_singlejewel",
+					"cap_buckler",
+					"cap_silvershield",
+					"cap_angelshield"
 				],
 				[
-					"Shuriken",
-					"RollingShuriken",
-					"EarthSpear",
-					"FlareGun",
-					"Bomb",
-					"Chakram",
-					"Caltrops",
-					"Pistol"
+					"cap_shuriken",
+					"cap_rollingshuriken",
+					"cap_earthspear",
+					"cap_flaregun",
+					"cap_bomb",
+					"cap_chakram",
+					"cap_caltrops",
+					"cap_pistol"
 				],
 				[
-					"ShurikenAmmo",
-					"RollingShurikenAmmo",
-					"EarthSpearAmmo",
-					"FlareGunAmmo",
-					"BombAmmo",
-					"ChakramAmmo",
-					"CaltropsAmmo",
-					"PistolAmmo"
+					"cap_ammo_shuriken",
+					"cap_ammo_rollingshuriken",
+					"cap_ammo_earthspear",
+					"cap_ammo_flaregun",
+					"cap_ammo_bomb",
+					"cap_ammo_chakram",
+					"cap_ammo_caltrops",
+					"cap_ammo_pistol"
 				],
 				[
-					"HandScanner",
-					"readerexe",
-					"DjedPillar",
-					"mantraexe",
-					"HolyGrail",
-					"miraiexe",
-					"Vessel",
-					"WomanStatue"
+					"cap_handscanner",
+					"cap_readerexe",
+					"cap_djedpillar",
+					"cap_mantraexe",
+					"cap_holygrail",
+					"cap_miraiexe",
+					"cap_vessel",
+					"cap_womanstatue"
 				],
 				[
-					"DragonBone",
-					"DBPlace",
-					"",
-					"IsisPendant",
-					"BronzeMirror",
-					"HermesBoots",
-					"GrappleClaw",
-					"Feather"
+					"cap_dragonbone",
+					"cap_software_yagofull",
+					"cap_map",
+					"cap_isispendant",
+					"cap_bronzemirror",
+					"cap_hermesboots",
+					"cap_grappleclaw",
+					"cap_feather"
 				],
 				[
-					"MiniDoll",
-					"MagatamaJewel",
-					"CogoftheSoul",
-					"LampofTime",
-					"PochetteKey",
-					"CrystalSkull",
-					"Pepper",
-					"KeyofEternity"
+					"cap_minidoll",
+					"cap_magatamajewel",
+					"cap_cogofthesoul",
+					"cap_lampoftime",
+					"cap_pochettekey",
+					"cap_crystalskull",
+					"cap_pepper",
+					"cap_keyofeternity"
 				],
 				[
-					"SerpentStaff",
-					"MulanaTalisman",
-					"Diary",
-					"Talisman",
-					"OriginSeal",
-					"BirthSeal",
-					"LifeSeal",
-					"DeathSeal"
+					"cap_serpentstaff",
+					"cap_mulanatalisman",
+					"cap_diary",
+					"cap_talisman",
+					"cap_originsigil",
+					"cap_birthsigil",
+					"cap_lifesigil",
+					"cap_deathsigil"
 				],
 				[
-					"Helmet",
-					"EyeofTruth",
-					"Ring",
-					"Scalesphere",
-					"Treasures",
-					"Anchor",
-					"PlaneModel",
-					"PhilosophersOcarina",
+					"cap_helmet",
+					"cap_eyeoftruth",
+					"cap_ring",
+					"cap_scalesphere",
+					"cap_treasures",
+					"cap_anchor",
+					"cap_planemodel",
+					"cap_philosophersocarina"
 				],
 				[
-					"BookoftheDead",
-					"FruitofEden",
-					"TwinStatue",
-					"DimensionalKey",
-					"IceCape",
-					"guildexe",
-					"torudeexe",
-					"Gauntlet"
+					"cap_bookofthedead",
+					"cap_fruitofeden",
+					"cap_twinstatue",
+					"cap_dimensionalkey",
+					"cap_icecape",
+					"cap_guildexe",
+					"cap_torudeexe",
+					"cap_gauntlet"
 				],
 				[
-					"msx2",
-					"miracleexe",
-					"mekuriexe",
-					"randcexe",
-					"moveexe",
-					"deathvexe",
-					"lamulanaexe",
-					"fairy_clothes"
+					"cap_msx2",
+					"cap_miracleexe",
+					"cap_mekuriexe",
+					"cap_randcexe",
+					"cap_moveexe",
+					"cap_deathvexe",
+					"cap_lamulanaexe",
+					"cap_fairyclothes"
 				],
 				[
 				],
 				[
-				"spaulder",
-				"waterproof_case",
-				"heatproof_case",
-				"xmailer",
-				"bunemon",
-				"bunplus",
-				"emusic",
-				"beolamu"
+					"cap_spaulder",
+					"cap_waterproofcase",
+					"cap_heatproofcase",
+					"cap_xmailerexe",
+					"cap_bunemonexe",
+					"cap_bunplusexe",
+					"cap_emusicexe",
+					"cap_beolamuexe"
 				],
 				[
-				"shell_horn",
-				"glove",
-				"crucifix",
-				"scriptures",
-				"bracelet",
-				"perfume",
-				"capstar",
-				"bounce"
+					"cap_shellhorn",
+					"cap_glove",
+					"cap_crucifix",
+					"cap_scriptures",
+					"cap_bracelet",
+					"cap_perfume",
+					"cap_capstarexe",
+					"cap_bounceexe"
 				]
 			]
 		}
@@ -308,12 +309,12 @@
 			],
 			[
 				"cap_ammo_shuriken",
-				"cap_ammo_rolling",
-				"cap_ammo_spear",
-				"cap_ammo_flare",
+				"cap_ammo_rollingshuriken",
+				"cap_ammo_earthspear",
+				"cap_ammo_flaregun",
 				"cap_ammo_bomb",
 				"cap_ammo_chakram",
-				"cap_ammo_caltrop"
+				"cap_ammo_caltrops"
 			]
 		]
 	}

@@ -1009,6 +1009,7 @@ LMR_DATA.names = {
   "Exit: Shrine D3",
   "Exit: Goddess W1",
   "Exit: Dimensional D1",
+  "Event: Shrine Seal Room Open", -- hand-added, id 1008: Remove Shrine Skulls, Shrine Transformed, or Raindrop
 }
 -- clauses: {target, req, req, ...}; negative id = '!' (must NOT have)
 LMR_DATA.clauses = {
@@ -1636,7 +1637,7 @@ LMR_DATA.clauses = {
   {318,629,630},
   {318,631,632},
   {318,633,634},
-  {488,243,108,480,244,481},
+  {488,243,108,480,244,481,109}, -- Skanda also needs the Hand Scanner (Ganesha scan and Dance of Life)
   {635,488,489},
   {353,349,306,636,497,352},
   {258,265,266},
@@ -3373,6 +3374,9 @@ LMR_DATA.clauses = {
   {882,280},
   {322,205,642},
   {883,206},
+  {1008,380}, -- hand-added: Seal room open, as in the Learn La-Mulanese and Death Seal rules
+  {1008,318},
+  {1008,18},
 }
 -- vanilla transition destinations (TransitionGateRandomizer)
 LMR_DATA.vanilla_pairs = {
@@ -3511,7 +3515,7 @@ LMR_DATA.item_codes = {
   [556]="bracelet", -- Bracelet
   [1000]="bronzemirror", -- Bronze Mirror
   [779]="caltrops", -- Caltrops
-  [999]="capstar", -- capstar.exe
+  [999]="capstarexe", -- capstar.exe
   [761]="whip", -- Whip
   [763]="chainwhip", -- Chain Whip
   [764]="flailwhip", -- Flail Whip
@@ -3646,16 +3650,18 @@ LMR_DATA.start_locations = {
   ["start_sun"]={80, 85, true},
   ["start_sky"]={101, 825, true},
   ["start_inferno"]={155, 159, true},
-  ["start_extinction"]={205, 206, true},
+  ["start_extinction"]={205, 206, true, 5},
   ["start_endless"]={278, 280, true},
-  ["start_twinfront"]={265, 268, true},
+  ["start_twinfront"]={265, 268, true, 266},
   ["start_illusion"]={29, 44, false},
   ["start_graveyard"]={61, 70, false},
   ["start_moonlight"]={115, 125, false},
-  ["start_goddess"]={141, 828, false},
+  ["start_goddess"]={141, 828, false, 149},
   ["start_birth"]={232, 235, false},
   ["start_dimension"]={298, 300, false},
   ["start_twinback"]={257, 264, false},
+  ["start_ruin"]={175, 189, false},
+  ["start_time"]={328, 330, true},
 }
 LMR_DATA.transition_codes = {
   ["tran_birth_d1"]=233, -- Transition: Birth D1
@@ -4028,6 +4034,20 @@ LMR_DATA.sections = {
   ["e_mud_man_qubert_s_shop"]={"node", 946},
   ["e_philosopher_fobos"]={"node", 947},
   ["e_draucet_s_shop"]={"node", 949},
+  -- Hand-added checks. "all" means every listed node is reachable.
+  -- Tablets: that room plus State: Literacy (Hand Scanner and reader.exe).
+  -- These three rooms are the ones Event: Learn La-Mulanese already requires.
+  -- The Shrine tablet also needs the Seal room open (id 1008), like Learn La-Mulanese
+  -- and the Death Seal chest: skulls removed (Dragon Bone and maps), Shrine Transformed, or Raindrop.
+  ["s_sky_fish_knowledge_tablet"]={"all", 183, 688},
+  ["s_birth_knowledge_tablet"]={"all", 216, 688},
+  ["s_shrine_knowledge_tablet"]={"all", 313, 688, 1008},
+  -- Ganesha's scan and Lakshmi's dance: the Birth dance room plus Hand Scanner.
+  ["s_ganesha_scan_deity"]={"all", 108, 109},
+  ["s_lakshmi_dance_of_life"]={"all", 108, 109},
+  -- Yellow medicine statue. This is the puzzle, not "you already hold the item".
+  -- Vessel, the birth/death mantras, the statue, both Ruin rooms, Djed Pillar, mantra.exe.
+  ["s_ruin_medicine_of_the_mind"]={"all", 587, 586, 588, 190, 188, 589, 590},
 }
 LMR_DATA.regions = {
   ["r_surface_main"]={{1},{"s_village_altar_chest","s_modro_s_shop_items","s_nebur_s_shop_items","s_nebur_s_shop_4_guardian_items","s_xelpud_first_item","s_xelpud_show_talisman","s_xelpud_diary_turn_in","s_sidro_s_shop_items","s_behind_xelpud_statue_item_in_wall","s_surface_skeleton_scan_skeleton","s_sound_canyon_chest","s_bahrun_s_waterfall_seal_chest","s_mekuri_master_nigoro_maniac","s_bahrun_s_waterfall_source_coin_chest","s_waterfall_of_the_goddess_chest_in_wall","s_above_hot_spring_coin_chest","g_surface_to_guidance_gate","d_surface_to_goddess_door","e_modro_s_shop","e_nebur_s_shop","e_sidro_s_shop","e_xelpud_s_tent","e_hiner_s_tent","e_moger_s_tent","e_mekuri_master_s_tent"}},

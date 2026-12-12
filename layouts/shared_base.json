@@ -11,9 +11,9 @@
 				"keysword",
 				"axe",
 				"katana",
+				"shield",
 				"sacredorb",
-				"ankhjewel",
-				"shield"
+				"ankhjewel"
 			],
 			[
 				"full_shuriken",
@@ -28,62 +28,62 @@
 			[
 				"full_handscanner",
 				"full_djedpillar",
-				"vessel",
+				"minidoll",
+				"magatamajewel",
+				"cogofthesoul",
 				"full_holygrail",
-				"philosophersocarina",
-				"hermesboots",
-				"grappleclaw",
-				"feather"
+				"isispendant",
+				"glove"
 			],
 			[
 				"lampoftime",
-				"isispendant",
+				"pochettekey",
+				"dragonbone",
+				"crystalskull",
+				"vessel",
 				"bronzemirror",
-				"",
+				"eyeoftruth",
+				"ring"
+			],
+			[
+				"pepper",
+				"womanstatue",
+				"keyofeternity",
+				"serpentstaff",
+				"mulanatalisman",
+				"treasures",
+				"planemodel",
+				"philosophersocarina"
+			],
+			[
+				"shrinemap",
+				"hermesboots",
+				"fruitofeden",
+				"twinstatue",
+				"talisman",
+				"anchor",
+				"helmet",
+				"grappleclaw"
+			],
+			[
+				"full_yago",
+				"torudeexe",
+				"dimensionalkey",
+				"icecape",
+				"diary",
+				"fairyclothes",
+				"scalesphere",
+				"gauntlet"
+			],
+			[
 				"originsigil",
 				"birthsigil",
 				"lifesigil",
-				"deathsigil"
-			],
-			[
-				"helmet",
-				"fruitofeden",
-				"twinstatue",
-				"planemodel",
-				"keyofeternity",
-				"dimensionalkey",
-				"cogofthesoul",
-				"torudeexe"
-			],
-			[
-				"womanstatue",
-				"dragonbone",
-				"DBPlace",
-				"crystalskull",
-				"serpentstaff",
-				"ring",
+				"deathsigil",
 				"",
-				"mulanatalisman"
-			],
-			[
-				"diary",
-				"talisman",
-				"eyeoftruth",
-				"pepper",
-				"treasures",
-				"pochettekey",
-				"minidoll",
-				"magatamajewel"
-			],
-			[
-				"bookofthedead",
-				"scalesphere",
-				"icecape",
 				"",
-				"glove",
-				"anchor",
-				"guildexe",
-				"gauntlet"
+				"feather",
+				"bookofthedead"
 			],
 			[
 				"amphisbaena",
@@ -101,9 +101,9 @@
 				"mekuriexe",
 				"randcexe",
 				"moveexe",
-				"deathvexe",
 				"lamulanaexe",
-				"fairyclothes"
+				"deathvexe",
+				"guildexe"
 			]
 			//[
 			//],
@@ -111,11 +111,11 @@
 			//	"spaulder",
 			//	"waterproofcase",
 			//	"heatproofcase",
-			//	"xmailer",
-			//	"bunemon",
-			//	"bunplus",
-			//	"emusic",
-			//	"beolamu"
+			//	"xmailerexe",
+			//	"bunemonexe",
+			//	"bunplusexe",
+			//	"emusicexe",
+			//	"beolamuexe"
 			//],
 			//[
 			//	"shellhorn",
@@ -124,8 +124,8 @@
 			//	"scriptures",
 			//	"bracelet",
 			//	"perfume",
-			//	"capstar",
-			//	"bounce"
+			//	"capstarexe",
+			//	"bounceexe"
 			//]
 		]
 	},

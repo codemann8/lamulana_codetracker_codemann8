@@ -58,6 +58,7 @@
 				"y": 151,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "0, -10",
 				"badge_alignment": "center"
 			}
 		],
@@ -643,6 +644,7 @@
 				"y": 1849,
 				"size": 30,
 				"badge_size": 80,
+				"badge_offset": "-6, 0",
 				"badge_alignment": "center"
 			}
 		],

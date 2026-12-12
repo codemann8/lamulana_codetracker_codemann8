@@ -161,6 +161,16 @@
 				"img": "images/modes/start_twinback.png",
 				"inherit_codes": false,
 				"codes": "start_twinback,start_random"
+			},
+			{
+				"img": "images/modes/start_ruin.png",
+				"inherit_codes": false,
+				"codes": "start_ruin,start_random"
+			},
+			{
+				"img": "images/modes/start_time.png",
+				"inherit_codes": false,
+				"codes": "start_time,start_random"
 			}
 		]
 	},

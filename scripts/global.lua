@@ -5,6 +5,7 @@ STATUS.TRACKER_READY = false
 STATUS.ACCESS_COUNTER = 0
 
 CACHE = {}
+CACHE.FIELD = 0
 INSTANCE = {}
 INSTANCE.LOCATION_CACHE = {}
 INSTANCE.MISSING_SECTIONS = {}
@@ -33,6 +34,7 @@ function loadStartLocations()
     StartLocation("Start At Temple of the Moonlight", "moonlight")
     StartLocation("Start At Tower of Goddess", "goddess")
     StartLocation("Start At Tower of Ruin", "ruin")
+    StartLocation("Start At Gate of Time", "time")
     StartLocation("Start At Chamber of Birth", "birth")
     StartLocation("Start At Dimensional Corridor", "dimension")
     StartLocation("Start At Twin Labyrinths (Back)", "twinback")
@@ -61,6 +63,32 @@ function loadSealLocations()
     SealLocation("Mother Quad Seal 3", "mother_quad3")
     SealLocation("Mother Quad Seal 4", "mother_quad4")
     SealLocation("Mother Spike Chest Seal", "mother_spike")
+end
+
+function loadGrailTablets()
+    GrailTablet("Surface Grail Tablet", "surface")
+    GrailTablet("Gate of Guidance Grail Tablet", "guidance")
+    GrailTablet("Mausoleum of the Giants Grail Tablet", "mausoleum")
+    GrailTablet("Temple of the Sun Grail Tablet", "sun")
+    GrailTablet("Spring in the Sky Grail Tablet", "sky")
+    GrailTablet("Inferno Cavern Grail Tablet", "inferno")
+    GrailTablet("Chamber of Extinction Grail Tablet", "extinction")
+    GrailTablet("Twin Labyrinths (Front) Grail Tablet", "twin")
+    GrailTablet("Twin Labyrinths (Back) Grail Tablet", "twinback")
+    GrailTablet("Endless Corridor Grail Tablet", "endless")
+    GrailTablet("Gate of Illusion Grail Tablet", "illusion")
+    GrailTablet("Graveyard of the Giants Grail Tablet", "graveyard")
+    GrailTablet("Temple of the Moonlight Grail Tablet", "moonlight")
+    GrailTablet("Tower of the Goddess Grail Tablet", "goddess")
+    GrailTablet("Tower of Ruin Grail Tablet", "ruin")
+    GrailTablet("Chamber of Birth Grail Tablet", "birth")
+    GrailTablet("Dimensional Corridor Grail Tablet", "dimension")
+    GrailTablet("Shrine of the Mother Grail Tablet", "mother")
+
+    -- The Starting Location can change without any accessibility change
+    pcall(function()
+        ScriptHost:AddWatchForCode("grailtablet_start_watch", "start_random", function() GrailTablet.refreshAll() end)
+    end)
 end
 
 function initialize()
@@ -109,6 +137,21 @@ function updateLayout(setting)
         Tracker.DisplayAllLocations = true
         Tracker.AlwaysAllowClearing = true
     end
+end
+
+function updateField()
+    local map_layout = DATA.FIELD_MAPS[CACHE.FIELD]
+    if map_layout == nil then
+        -- Not an area (game over, title, loading). Keep the current map.
+        return false
+    end
+    local current = Layout:FindLayout("map_current")
+    local target = Layout:FindLayout(map_layout)
+    if current == nil or target == nil then
+        return false
+    end
+    current.Root.Layout = target
+    return true
 end
 
 function findObjectForCode(code)

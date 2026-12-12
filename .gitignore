@@ -141,3 +141,13 @@ dmypy.json
 
 # Personal setting folders.
 .vscode/
+
+# One machine's shuffled script.rcd. Not part of the pack.
+local/
+
+# Local tools (memdiff, mappicker, collect_debug). Not part of the pack.
+tools/
+
+# Output from an older collect_debug.bat run in the pack root. Contains the running seed.
+debug_output/
+debug_output.zip

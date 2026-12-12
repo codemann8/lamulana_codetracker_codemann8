@@ -48,25 +48,13 @@
 									}
 								},
 								{
-									"type": "itemgrid",
-									"h_alignment": "left",
-									"dock": "top",
-									"item_margin": "1,1",
-									"item_height": 40,
-									"item_width": 120,
-									"rows": [
-										[
-											"start_random_item"
-										]
-									]
-								},
-								{
 									"type": "group",
 									"header": "Pinned Locations",
 									"max_width": 276,
 									"content": {
 										"type": "recentpins",
 										"style": "wrap",
+										"scale": 0.85,
 										"h_alignment": "left",
 										"v_alignment": "stretch",
 										"orientation": "horizontal",

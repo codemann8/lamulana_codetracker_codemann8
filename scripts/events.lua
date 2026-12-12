@@ -13,6 +13,9 @@ function tracker_on_accessibility_updated()
     if LMR and LMR.on_accessibility_updated then
         LMR.on_accessibility_updated()
     end
+    if GrailTablet and GrailTablet.refreshAll then
+        GrailTablet.refreshAll()
+    end
     if STATUS.TRACKER_READY then
         STATUS.ACCESS_COUNTER = STATUS.ACCESS_COUNTER + 1
         if CONFIG.PREFERENCE_ENABLE_DEBUG_LOGGING then

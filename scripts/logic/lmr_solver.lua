@@ -133,7 +133,8 @@ do
     for code in pairs(D.start_locations) do add(code) end
     for code in pairs(D.transition_codes) do add(code) end
     for _, c in ipairs({"sacredorb", "ankhjewel", "gate_shuffle_on", "door_shuffle_on",
-                        "entrance_shuffle_on", "diff_hard"}) do add(c) end
+                        "entrance_shuffle_on", "diff_hard",
+                        "originsigil", "birthsigil", "lifesigil", "deathsigil"}) do add(c) end
     for _, c in pairs(SETTING_CODES) do add(c) end
     for _, g in ipairs(GLITCH_CODES) do add(g[1]) end
     table.sort(FINGERPRINT_CODES)
@@ -164,8 +165,13 @@ local function fingerprint()
 end
 
 -- ---------------------------------------------------------------- solve ---
+-- Vanilla sigil for a door that has no SealLocation icon. Icon doors do
+-- not use this: the player sets that sigil on the icon.
 local SEAL_ITEM = {O = "originsigil", B = "birthsigil", L = "lifesigil", D = "deathsigil"}
-local SEAL_STATE_TYPE = {"O", "B", "L", "D"}
+
+local function all_sigils()
+    return has("originsigil") and has("birthsigil") and has("lifesigil") and has("deathsigil")
+end
 
 function LMR.solve(env)
     -- env (optional, for testing) overrides tracker-derived inputs
@@ -237,6 +243,11 @@ function LMR.solve(env)
     local start_exit = start[2]
     if start[1] ~= ID["Location: Surface [Main]"] then mark_name("Setting: Alternate Start") end
     mark_name(start[3] and "Setting: Frontside Start" or "Setting: Backside Start")
+    -- start-specific starting item (Settings.getStartingItemsIncludingCustom):
+    -- Twin Statue (Twin front), Plane Model (Goddess), Flare Gun (Extinction, unless flareless)
+    if start[4] and not (start[4] == ID["Flare Gun"] and C.require_flares_for_extinction == false) then
+        mark(start[4])
+    end
 
     -- items
     for id, code in pairs(D.item_codes) do
@@ -262,22 +273,21 @@ function LMR.solve(env)
     if free > 0 then mark_name("Ankh Jewel") end
     if jewels >= 9 then mark_name("Ankh Jewel: 9") end
 
-    -- seals
+    -- Seal doors. Each SealLocation icon is the only source for its door.
+    -- Left-click sets the sigil, right-click marks the door broken, and an
+    -- unknown icon opens only when all four sigils are owned. The vanilla
+    -- sigil stored on the slot is not applied, and nothing learned from
+    -- script.rcd is applied. Doors with an empty code have no icon (the
+    -- True Shrine mother seals, and the Birth and Extinction perma-light
+    -- seals), so those stay on the non-random vanilla sigil, or on all
+    -- four sigils when seals are randomized.
     for _, s in ipairs(D.seal_slots) do
         local id, vtype, code = s[1], s[2], s[3]
-        local o = code ~= "" and seal_object(code)
-        local cleared, state = false, 0
-        if o then
-            cleared = (o:getProperty("cleared") or 0) > 0
-            state = o:getState() or 0
-        end
-        local ok
-        if cleared then
-            ok = true
-        elseif state >= 1 and state <= 4 then
-            ok = has(SEAL_ITEM[SEAL_STATE_TYPE[state]])
+        local ok = false
+        if code ~= "" then
+            ok = count(code) > 0
         elseif setting("randomize_seals") then
-            ok = has("originsigil") and has("birthsigil") and has("lifesigil") and has("deathsigil")
+            ok = all_sigils()
         else
             ok = has(SEAL_ITEM[vtype])
         end

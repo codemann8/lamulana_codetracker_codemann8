@@ -52,14 +52,14 @@
 		"type": "toggle",
 		"img": "images/Icon_beolamu.png",
 		"loop": "true",
-		"codes": "beolamu"
+		"codes": "beolamuexe"
 	},
 	
 	// Bomb
 	{
 		"name": "Bomb",
 		"type": "toggle",
-		"img": "images/Icon_Bomb.png",
+		"img": "images/items/bomb.png",
 		"loop": "true",
 		"codes": "bomb"
 	},
@@ -75,9 +75,9 @@
 	{
 		"name": "Bounce",
 		"type": "toggle",
-		"img": "images/Icon_bounce.png",
+		"img": "images/items/software-bounce.png",
 		"loop": "true",
-		"codes": "bounce"
+		"codes": "bounceexe"
 	},
 	// Bracelet
 	{
@@ -101,7 +101,7 @@
 		"type": "toggle",
 		"img": "images/Icon_bunemon.png",
 		"loop": "true",
-		"codes": "bunemon"
+		"codes": "bunemonexe"
 	},
 	// Bunplus
 	{
@@ -109,13 +109,13 @@
 		"type": "toggle",
 		"img": "images/Icon_bunplus.png",
 		"loop": "true",
-		"codes": "bunplus"
+		"codes": "bunplusexe"
 	},
 	// Caltrops
 	{
 		"name": "Caltrops",
 		"type": "toggle",
-		"img": "images/Icon_caltrops.png",
+		"img": "images/items/caltrops.png",
 		"loop": "true",
 		"codes": "caltrops"
 	},
@@ -123,9 +123,9 @@
 	{
 		"name": "Capstar",
 		"type": "toggle",
-		"img": "images/Icon_capstar.png",
+		"img": "images/items/software-capstar.png",
 		"loop": "true",
-		"codes": "capstar"
+		"codes": "capstarexe"
 	},
 	// Whip
 	{
@@ -153,7 +153,7 @@
 	{
 		"name": "Chakram",
 		"type": "toggle",
-		"img": "images/Icon_chakram.png",
+		"img": "images/items/chakram.png",
 		"loop": "true",
 		"codes": "chakram"
 	},
@@ -186,7 +186,7 @@
 	{
 		"name": "Death Village",
 		"type": "toggle",
-		"img": "images/Icon_deathv.png",
+		"img": "images/items/software-deathv.png",
 		"loop": "true",
 		"codes": "deathvexe"
 	},
@@ -226,7 +226,7 @@
 	{
 		"name": "Earth Spear",
 		"type": "toggle",
-		"img": "images/Icon_earthspear.png",
+		"img": "images/items/earthspear.png",
 		"loop": "true",
 		"codes": "earthspear"
 	},
@@ -236,7 +236,7 @@
 		"type": "toggle",
 		"img": "images/Icon_emusic.png",
 		"loop": "true",
-		"codes": "emusic"
+		"codes": "emusicexe"
 	},
 	// Eye of Truth
 	{
@@ -266,7 +266,7 @@
 	{
 		"name": "Flare Gun",
 		"type": "toggle",
-		"img": "images/Icon_flaregun.png",
+		"img": "images/items/flaregun.png",
 		"loop": "true",
 		"codes": "flaregun"
 	},
@@ -306,7 +306,7 @@
 	{
 		"name": "Guild",
 		"type": "toggle",
-		"img": "images/Icon_guild.png",
+		"img": "images/items/software-guild.png",
 		"loop": "true",
 		"codes": "guildexe"
 	},
@@ -419,7 +419,7 @@
 	{
 		"name": "La-mulana",
 		"type": "toggle",
-		"img": "images/Icon_lamulana.png",
+		"img": "images/items/software-lamulana.png",
 		"loop": "true",
 		"codes": "lamulanaexe"
 	},
@@ -436,7 +436,7 @@
 	{
 		"name": "Map of Shrine of the Mother",
 		"type": "toggle",
-		"img": "images/Icon_map_shrine.png",
+		"img": "images/items/map-shrine.png",
 		"loop": "true",
 		"codes": "shrinemap"
 	},
@@ -477,7 +477,7 @@
 	{
 		"name": "Mantra",
 		"type": "toggle",
-		"img": "images/Icon_mantra.png",
+		"img": "images/items/software-mantra.png",
 		"loop": "true",
 		"codes": "mantraexe"
 	},
@@ -485,7 +485,7 @@
 	{
 		"name": "Mekuri Master",
 		"type": "toggle",
-		"img": "images/Icon_mekuri.png",
+		"img": "images/items/software-mekuri.png",
 		"loop": "true",
 		"codes": "mekuriexe"
 	},
@@ -493,7 +493,7 @@
 	{
 		"name": "Miracle Witch",
 		"type": "toggle",
-		"img": "images/Icon_miracle.png",
+		"img": "images/items/software-miracle.png",
 		"loop": "true",
 		"codes": "miracleexe"
 	},
@@ -501,7 +501,7 @@
 	{
 		"name": "Mirai",
 		"type": "toggle",
-		"img": "images/Icon_mirai.png",
+		"img": "images/items/software-mirai.png",
 		"loop": "true",
 		"codes": "miraiexe"
 	},
@@ -509,7 +509,7 @@
 	{
 		"name": "Move",
 		"type": "toggle",
-		"img": "images/Icon_move.png",
+		"img": "images/items/software-move.png",
 		"loop": "true",
 		"codes": "moveexe"
 	},
@@ -558,7 +558,7 @@
 	{
 		"name": "Pistol",
 		"type": "toggle",
-		"img": "images/Icon_pistol.png",
+		"img": "images/items/pistol.png",
 		"loop": "true",
 		"codes": "pistol"
 	},
@@ -582,7 +582,7 @@
 	{
 		"name": "Rose and Camilla",
 		"type": "toggle",
-		"img": "images/Icon_randc.png",
+		"img": "images/items/software-randc.png",
 		"loop": "true",
 		"codes": "randcexe"
 	},
@@ -606,7 +606,7 @@
 	{
 		"name": "Rolling Shuriken",
 		"type": "toggle",
-		"img": "images/Icon_rollingshuriken.png",
+		"img": "images/items/rollingshuriken.png",
 		"loop": "true",
 		"codes": "rollingshuriken"
 	},
@@ -656,7 +656,7 @@
 	{
 		"name": "Shuriken",
 		"type": "toggle",
-		"img": "images/Icon_shuriken.png",
+		"img": "images/items/shuriken.png",
 		"loop": "true",
 		"codes": "shuriken"
 	},
@@ -688,7 +688,7 @@
 	{
 		"name": "Snapshot",
 		"type": "toggle",
-		"img": "images/Icon_torude.png",
+		"img": "images/items/software-torude.png",
 		"loop": "true",
 		"codes": "torudeexe"
 	},
@@ -722,13 +722,13 @@
 		"type": "toggle",
 		"img": "images/Icon_xmailer.png",
 		"loop": "true",
-		"codes": "xmailer"
+		"codes": "xmailerexe"
 	},
 	// Yagoo Map
 	{
 		"name": "Yagoo Map",
 		"type": "toggle",
-		"img": "images/Icon_yagomap.png",
+		"img": "images/items/software-yagomap.png",
 		"loop": "true",
 		"codes": "yagomapexe"
 	},
@@ -736,7 +736,7 @@
 	{
 		"name": "Yagoo Map Street",
 		"type": "toggle",
-		"img": "images/Icon_yagostr.png",
+		"img": "images/items/software-yagostr.png",
 		"loop": "true",
 		"codes": "yagostrexe"
 	},
@@ -744,7 +744,7 @@
 	{
 		"name": "Origin Sigil",
 		"type": "toggle",
-		"img": "images/items/sigil_origin.png",
+		"img": "images/items/sigil-origin.png",
 		"loop": "true",
 		"codes": "originsigil"
 	},
@@ -752,7 +752,7 @@
 	{
 		"name": "Birth Sigil",
 		"type": "toggle",
-		"img": "images/items/sigil_birth.png",
+		"img": "images/items/sigil-birth.png",
 		"loop": "true",
 		"codes": "birthsigil"
 	},
@@ -760,7 +760,7 @@
 	{
 		"name": "Life Sigil",
 		"type": "toggle",
-		"img": "images/items/sigil_life.png",
+		"img": "images/items/sigil-life.png",
 		"loop": "true",
 		"codes": "lifesigil"
 	},
@@ -768,7 +768,7 @@
 	{
 		"name": "Death Sigil",
 		"type": "toggle",
-		"img": "images/items/sigil_death.png",
+		"img": "images/items/sigil-death.png",
 		"loop": "true",
 		"codes": "deathsigil"
 	},
@@ -928,8 +928,7 @@
 	{
 		"name": "Shuriken Ammo",
 		"type": "toggle",
-		"img": "images/Icon_shuriken.png",
-		"img_mods": "overlay|images/Icon_ammo.png",
+		"img": "images/capture/items/ammo-shuriken.png",
 		"loop": "true",
 		"codes": "ammo_shuriken"
 	},
@@ -945,26 +944,26 @@
 			{
 				"left": false,
 				"right": false,
-				"img": "images/Icon_shuriken.png",
-				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+				"img": "images/items/shuriken.png",
+				"img_mods": "@disabled"
 			},
 			{
 				"left": true,
 				"right": false,
-				"img": "images/Icon_ammo.png",
-				"img_mods": "@disabled, overlay|images/Icon_shuriken.png"
+				"img": "images/items/shuriken.png",
+				"img_mods": ""
 			},
 			{
 				"left": false,
 				"right": true,
-				"img": "images/Icon_shuriken.png",
-				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-shuriken.png, @disabled"
 			},
 			{
 				"left": true,
 				"right": true,
-				"img": "images/Icon_shuriken.png",
-				"img_mods": "overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-shuriken.png"
 			}
 		]
 	},
@@ -972,8 +971,7 @@
 	{
 		"name": "Rolling Shuriken Ammo",
 		"type": "toggle",
-		"img": "images/Icon_rollingshuriken.png",
-		"img_mods": "overlay|images/Icon_ammo.png",
+		"img": "images/capture/items/ammo-rolling.png",
 		"loop": "true",
 		"codes": "ammo_rollingshuriken"
 	},
@@ -989,35 +987,34 @@
 			{
 				"left": false,
 				"right": false,
-				"img": "images/Icon_rollingshuriken.png",
-				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+				"img": "images/items/rollingshuriken.png",
+				"img_mods": "@disabled"
 			},
 			{
 				"left": true,
 				"right": false,
-				"img": "images/Icon_ammo.png",
-				"img_mods": "@disabled, overlay|images/Icon_rollingshuriken.png"
+				"img": "images/items/rollingshuriken.png",
+				"img_mods": ""
 			},
 			{
 				"left": false,
 				"right": true,
-				"img": "images/Icon_rollingshuriken.png",
-				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-rollingshuriken.png, @disabled"
 			},
 			{
 				"left": true,
 				"right": true,
-				"img": "images/Icon_rollingshuriken.png",
-				"img_mods": "overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-rollingshuriken.png"
 			}
 		]
 	},
 	// Earth Spear Ammo
 	{
 		"name": "Earth Spear Ammo",
-		"type": "toggle",			
-		"img": "images/Icon_earthspear.png",
-		"img_mods": "overlay|images/Icon_ammo.png",
+		"type": "toggle",
+		"img": "images/capture/items/ammo-spear.png",
 		"loop": "true",
 		"codes": "ammo_earthspear"
 	},
@@ -1033,26 +1030,26 @@
 			{
 				"left": false,
 				"right": false,
-				"img": "images/Icon_earthspear.png",
-				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+				"img": "images/items/earthspear.png",
+				"img_mods": "@disabled"
 			},
 			{
 				"left": true,
 				"right": false,
-				"img": "images/Icon_ammo.png",
-				"img_mods": "@disabled, overlay|images/Icon_earthspear.png"
+				"img": "images/items/earthspear.png",
+				"img_mods": ""
 			},
 			{
 				"left": false,
 				"right": true,
-				"img": "images/Icon_earthspear.png",
-				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-earthspear.png, @disabled"
 			},
 			{
 				"left": true,
 				"right": true,
-				"img": "images/Icon_earthspear.png",
-				"img_mods": "overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-earthspear.png"
 			}
 		]
 	},
@@ -1060,8 +1057,7 @@
 	{
 		"name": "Flare Gun Ammo",
 		"type": "toggle",
-		"img": "images/Icon_flaregun.png",
-		"img_mods": "overlay|images/Icon_ammo.png",
+		"img": "images/capture/items/ammo-flare.png",
 		"loop": "true",
 		"codes": "ammo_flaregun"
 	},
@@ -1077,26 +1073,26 @@
 			{
 				"left": false,
 				"right": false,
-				"img": "images/Icon_flaregun.png",
-				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+				"img": "images/items/flaregun.png",
+				"img_mods": "@disabled"
 			},
 			{
 				"left": true,
 				"right": false,
-				"img": "images/Icon_ammo.png",
-				"img_mods": "@disabled, overlay|images/Icon_flaregun.png"
+				"img": "images/items/flaregun.png",
+				"img_mods": ""
 			},
 			{
 				"left": false,
 				"right": true,
-				"img": "images/Icon_flaregun.png",
-				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-flaregun.png, @disabled"
 			},
 			{
 				"left": true,
 				"right": true,
-				"img": "images/Icon_flaregun.png",
-				"img_mods": "overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-flaregun.png"
 			}
 		]
 	},
@@ -1104,8 +1100,7 @@
 	{
 		"name": "Bomb Ammo",
 		"type": "toggle",
-		"img": "images/Icon_bomb.png",
-		"img_mods": "overlay|images/Icon_ammo.png",
+		"img": "images/capture/items/ammo-bomb.png",
 		"loop": "true",
 		"codes": "ammo_bomb"
 	},
@@ -1121,26 +1116,26 @@
 			{
 				"left": false,
 				"right": false,
-				"img": "images/Icon_bomb.png",
-				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+				"img": "images/items/bomb.png",
+				"img_mods": "@disabled"
 			},
 			{
 				"left": true,
 				"right": false,
-				"img": "images/Icon_ammo.png",
-				"img_mods": "@disabled, overlay|images/Icon_bomb.png"
+				"img": "images/items/bomb.png",
+				"img_mods": ""
 			},
 			{
 				"left": false,
 				"right": true,
-				"img": "images/Icon_bomb.png",
-				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-bomb.png, @disabled"
 			},
 			{
 				"left": true,
 				"right": true,
-				"img": "images/Icon_bomb.png",
-				"img_mods": "overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-bomb.png"
 			}
 		]
 	},
@@ -1148,8 +1143,7 @@
 	{
 		"name": "Chakram Ammo",
 		"type": "toggle",
-		"img": "images/Icon_chakram.png",
-		"img_mods": "overlay|images/Icon_ammo.png",
+		"img": "images/capture/items/ammo-chakram.png",
 		"loop": "true",
 		"codes": "ammo_chakram"
 	},
@@ -1165,26 +1159,26 @@
 			{
 				"left": false,
 				"right": false,
-				"img": "images/Icon_chakram.png",
-				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+				"img": "images/items/chakram.png",
+				"img_mods": "@disabled"
 			},
 			{
 				"left": true,
 				"right": false,
-				"img": "images/Icon_ammo.png",
-				"img_mods": "@disabled, overlay|images/Icon_chakram.png"
+				"img": "images/items/chakram.png",
+				"img_mods": ""
 			},
 			{
 				"left": false,
 				"right": true,
-				"img": "images/Icon_chakram.png",
-				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-chakram.png, @disabled"
 			},
 			{
 				"left": true,
 				"right": true,
-				"img": "images/Icon_chakram.png",
-				"img_mods": "overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-chakram.png"
 			}
 		]
 	},
@@ -1192,8 +1186,7 @@
 	{
 		"name": "Caltrops Ammo",
 		"type": "toggle",
-		"img": "images/Icon_caltrops.png",
-		"img_mods": "overlay|images/Icon_ammo.png",
+		"img": "images/capture/items/ammo-caltrop.png",
 		"loop": "true",
 		"codes": "ammo_caltrops"
 	},
@@ -1209,26 +1202,26 @@
 			{
 				"left": false,
 				"right": false,
-				"img": "images/Icon_caltrops.png",
-				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+				"img": "images/items/caltrops.png",
+				"img_mods": "@disabled"
 			},
 			{
 				"left": true,
 				"right": false,
-				"img": "images/Icon_ammo.png",
-				"img_mods": "@disabled, overlay|images/Icon_caltrops.png"
+				"img": "images/items/caltrops.png",
+				"img_mods": ""
 			},
 			{
 				"left": false,
 				"right": true,
-				"img": "images/Icon_caltrops.png",
-				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-caltrops.png, @disabled"
 			},
 			{
 				"left": true,
 				"right": true,
-				"img": "images/Icon_caltrops.png",
-				"img_mods": "overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-caltrops.png"
 			}
 		]
 	},
@@ -1236,8 +1229,7 @@
 	{
 		"name": "Pistol Ammo",
 		"type": "toggle",
-		"img": "images/Icon_pistol.png",
-		"img_mods": "overlay|images/Icon_ammo.png",
+		"img": "images/capture/items/ammo-pistol.png",
 		"loop": "true",
 		"codes": "ammo_pistol"
 	},
@@ -1253,26 +1245,26 @@
 			{
 				"left": false,
 				"right": false,
-				"img": "images/Icon_pistol.png",
-				"img_mods": "overlay|images/Icon_ammo.png, @disabled"
+				"img": "images/items/pistol.png",
+				"img_mods": "@disabled"
 			},
 			{
 				"left": true,
 				"right": false,
-				"img": "images/Icon_ammo.png",
-				"img_mods": "@disabled, overlay|images/Icon_pistol.png"
+				"img": "images/items/pistol.png",
+				"img_mods": ""
 			},
 			{
 				"left": false,
 				"right": true,
-				"img": "images/Icon_pistol.png",
-				"img_mods": "@disabled, overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-pistol.png, @disabled"
 			},
 			{
 				"left": true,
 				"right": true,
-				"img": "images/Icon_pistol.png",
-				"img_mods": "overlay|images/Icon_ammo.png"
+				"img": "images/overlays/ammo-backdrop.png",
+				"img_mods": "overlay|images/overlays/subweapon-pistol.png"
 			}
 		]
 	},
@@ -1307,6 +1299,38 @@
 				"right": true,
 				"img": "images/Icon_reader.png",
 				"img_mods": "overlay|images/Icon_handscanner.png"
+			}
+		]
+	},
+	// Yagoo Map and Yagoo Map Street
+	{
+		"name": "Yagoo Software",
+		"type": "composite_toggle",
+		"loop": "true",
+		"codes": "full_yago",
+		"item_left": "yagomapexe",
+		"item_right": "yagostrexe",
+		"images": [
+			{
+				"left": false,
+				"right": false,
+				"img": "images/items/software-yagoall.png",
+				"img_mods": "@disabled"
+			},
+			{
+				"left": true,
+				"right": false,
+				"img": "images/items/software-yagomap.png"
+			},
+			{
+				"left": false,
+				"right": true,
+				"img": "images/items/software-yagostr.png"
+			},
+			{
+				"left": true,
+				"right": true,
+				"img": "images/items/software-yagoall.png"
 			}
 		]
 	},

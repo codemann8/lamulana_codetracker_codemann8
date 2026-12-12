@@ -30,9 +30,11 @@ LMR_CONFIG = {
     abnormal_boss = nil,
     -- Only used when gate shuffle is on: is Endless Corridor L1 open from the start?
     endless_l1_open = true,
-    -- Subweapon ammo: true = owning a subweapon counts as having its ammo
-    -- (the tracker has no ammo items you normally click).
-    assume_ammo = true,
+    -- Subweapon ammo. false means an ammo subweapon is usable only when
+    -- the player has the weapon and has marked that ammo. The ammo toggle
+    -- is a farmable source, set by hand. true means owning the weapon
+    -- counts as having its ammo.
+    assume_ammo = false,
     -- Ankh jewels: "unspent" = jewels counted on the tracker minus guardians
     -- marked defeated; "collected" = any jewel counted is enough.
     jewel_mode = "unspent",

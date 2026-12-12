@@ -1,4 +1,649 @@
 [
+    // Capture item palette (replacements for tracker_capture_item)
+    {
+        "name": "Whip",
+        "type": "static",
+        "img": "images/items/whip.png",
+        "capturable": true,
+        "codes": "cap_whip"
+    },
+    {
+        "name": "Chain Whip",
+        "type": "static",
+        "img": "images/items/whip-chain.png",
+        "capturable": true,
+        "codes": "cap_chainwhip"
+    },
+    {
+        "name": "Flail Whip",
+        "type": "static",
+        "img": "images/items/whip-flail.png",
+        "capturable": true,
+        "codes": "cap_flailwhip"
+    },
+    {
+        "name": "Knife",
+        "type": "static",
+        "img": "images/items/knife.png",
+        "capturable": true,
+        "codes": "cap_knife"
+    },
+    {
+        "name": "Keysword",
+        "type": "static",
+        "img": "images/items/keysword.png",
+        "capturable": true,
+        "codes": "cap_keysword"
+    },
+    {
+        "name": "Axe",
+        "type": "static",
+        "img": "images/items/axe.png",
+        "capturable": true,
+        "codes": "cap_axe"
+    },
+    {
+        "name": "Katana",
+        "type": "static",
+        "img": "images/items/katana.png",
+        "capturable": true,
+        "codes": "cap_katana"
+    },
+    {
+        "name": "Single Sacred Orb",
+        "type": "static",
+        "img": "images/items/sacredorb.png",
+        "capturable": true,
+        "codes": "cap_singleorb"
+    },
+    {
+        "name": "Single Ankh Jewel",
+        "type": "static",
+        "img": "images/items/anhkjewel.png",
+        "capturable": true,
+        "codes": "cap_singlejewel"
+    },
+    {
+        "name": "Buckler",
+        "type": "static",
+        "img": "images/items/shield-buckler.png",
+        "capturable": true,
+        "codes": "cap_buckler"
+    },
+    {
+        "name": "Silver Shield",
+        "type": "static",
+        "img": "images/items/shield-silver.png",
+        "capturable": true,
+        "codes": "cap_silvershield"
+    },
+    {
+        "name": "Angel Shield",
+        "type": "static",
+        "img": "images/items/shield-angel.png",
+        "capturable": true,
+        "codes": "cap_angelshield"
+    },
+    {
+        "name": "Shuriken",
+        "type": "static",
+        "img": "images/items/shuriken.png",
+        "capturable": true,
+        "codes": "cap_shuriken"
+    },
+    {
+        "name": "Rolling Shuriken",
+        "type": "static",
+        "img": "images/items/rollingshuriken.png",
+        "capturable": true,
+        "codes": "cap_rollingshuriken"
+    },
+    {
+        "name": "Earth Spear",
+        "type": "static",
+        "img": "images/items/earthspear.png",
+        "capturable": true,
+        "codes": "cap_earthspear"
+    },
+    {
+        "name": "Flare Gun",
+        "type": "static",
+        "img": "images/items/flaregun.png",
+        "capturable": true,
+        "codes": "cap_flaregun"
+    },
+    {
+        "name": "Bomb",
+        "type": "static",
+        "img": "images/items/bomb.png",
+        "capturable": true,
+        "codes": "cap_bomb"
+    },
+    {
+        "name": "Chakram",
+        "type": "static",
+        "img": "images/items/chakram.png",
+        "capturable": true,
+        "codes": "cap_chakram"
+    },
+    {
+        "name": "Caltrops",
+        "type": "static",
+        "img": "images/items/caltrops.png",
+        "capturable": true,
+        "codes": "cap_caltrops"
+    },
+    {
+        "name": "Pistol",
+        "type": "static",
+        "img": "images/items/pistol.png",
+        "capturable": true,
+        "codes": "cap_pistol"
+    },
+    {
+        "name": "Hand Scanner",
+        "type": "static",
+        "img": "images/items/handscanner.png",
+        "capturable": true,
+        "codes": "cap_handscanner"
+    },
+    {
+        "name": "Glyph Reader",
+        "type": "static",
+        "img": "images/items/software-reader.png",
+        "capturable": true,
+        "codes": "cap_readerexe"
+    },
+    {
+        "name": "Djed Pillar",
+        "type": "static",
+        "img": "images/items/djedpillar.png",
+        "capturable": true,
+        "codes": "cap_djedpillar"
+    },
+    {
+        "name": "Mantra",
+        "type": "static",
+        "img": "images/items/software-mantra.png",
+        "capturable": true,
+        "codes": "cap_mantraexe"
+    },
+    {
+        "name": "Holy Grail",
+        "type": "static",
+        "img": "images/items/holygrail.png",
+        "capturable": true,
+        "codes": "cap_holygrail"
+    },
+    {
+        "name": "Mirai",
+        "type": "static",
+        "img": "images/items/software-mirai.png",
+        "capturable": true,
+        "codes": "cap_miraiexe"
+    },
+    {
+        "name": "Vessel",
+        "type": "static",
+        "img": "images/items/vessel.png",
+        "capturable": true,
+        "codes": "cap_vessel"
+    },
+    {
+        "name": "Woman Statue",
+        "type": "static",
+        "img": "images/items/statue-woman.png",
+        "capturable": true,
+        "codes": "cap_womanstatue"
+    },
+    {
+        "name": "Dragon Bone",
+        "type": "static",
+        "img": "images/items/dragonbone.png",
+        "capturable": true,
+        "codes": "cap_dragonbone"
+    },
+    {
+        "name": "Dragon Bone Placing",
+        "type": "static",
+        "img": "images/items/software-yagoall.png",
+        "capturable": true,
+        "codes": "cap_software_yagofull"
+    },
+    {
+        "name": "Map",
+        "type": "static",
+        "img": "images/items/map.png",
+        "capturable": true,
+        "codes": "cap_map"
+    },
+    {
+        "name": "Isis Pendant",
+        "type": "static",
+        "img": "images/items/isispendant.png",
+        "capturable": true,
+        "codes": "cap_isispendant"
+    },
+    {
+        "name": "Bronze Mirror",
+        "type": "static",
+        "img": "images/items/bronzemirror.png",
+        "capturable": true,
+        "codes": "cap_bronzemirror"
+    },
+    {
+        "name": "Hermes Boots",
+        "type": "static",
+        "img": "images/items/hermesboots.png",
+        "capturable": true,
+        "codes": "cap_hermesboots"
+    },
+    {
+        "name": "Grapple Claw",
+        "type": "static",
+        "img": "images/items/grappleclaw.png",
+        "capturable": true,
+        "codes": "cap_grappleclaw"
+    },
+    {
+        "name": "Feather",
+        "type": "static",
+        "img": "images/items/feather.png",
+        "capturable": true,
+        "codes": "cap_feather"
+    },
+    {
+        "name": "Mini doll",
+        "type": "static",
+        "img": "images/items/minidoll.png",
+        "capturable": true,
+        "codes": "cap_minidoll"
+    },
+    {
+        "name": "Magatama Jewel",
+        "type": "static",
+        "img": "images/items/magatamajewel.png",
+        "capturable": true,
+        "codes": "cap_magatamajewel"
+    },
+    {
+        "name": "Cog of the Soul",
+        "type": "static",
+        "img": "images/items/cogofsoul.png",
+        "capturable": true,
+        "codes": "cap_cogofthesoul"
+    },
+    {
+        "name": "Lamp of Time",
+        "type": "static",
+        "img": "images/items/lampoftime.png",
+        "capturable": true,
+        "codes": "cap_lampoftime"
+    },
+    {
+        "name": "Pochette Key",
+        "type": "static",
+        "img": "images/items/pochettekey.png",
+        "capturable": true,
+        "codes": "cap_pochettekey"
+    },
+    {
+        "name": "Crystal Skull",
+        "type": "static",
+        "img": "images/items/crystalskull.png",
+        "capturable": true,
+        "codes": "cap_crystalskull"
+    },
+    {
+        "name": "Pepper",
+        "type": "static",
+        "img": "images/items/pepper.png",
+        "capturable": true,
+        "codes": "cap_pepper"
+    },
+    {
+        "name": "Key of Eternity",
+        "type": "static",
+        "img": "images/items/keyofeternity.png",
+        "capturable": true,
+        "codes": "cap_keyofeternity"
+    },
+    {
+        "name": "Serpent Staff",
+        "type": "static",
+        "img": "images/items/serpentstaff.png",
+        "capturable": true,
+        "codes": "cap_serpentstaff"
+    },
+    {
+        "name": "Mulana Talisman",
+        "type": "static",
+        "img": "images/items/talisman-mulana.png",
+        "capturable": true,
+        "codes": "cap_mulanatalisman"
+    },
+    {
+        "name": "Diary",
+        "type": "static",
+        "img": "images/items/diary.png",
+        "capturable": true,
+        "codes": "cap_diary"
+    },
+    {
+        "name": "Talisman",
+        "type": "static",
+        "img": "images/items/talisman.png",
+        "capturable": true,
+        "codes": "cap_talisman"
+    },
+    {
+        "name": "Origin Sigil",
+        "type": "static",
+        "img": "images/items/sigil-origin.png",
+        "capturable": true,
+        "codes": "cap_originsigil"
+    },
+    {
+        "name": "Birth Sigil",
+        "type": "static",
+        "img": "images/items/sigil-birth.png",
+        "capturable": true,
+        "codes": "cap_birthsigil"
+    },
+    {
+        "name": "Life Sigil",
+        "type": "static",
+        "img": "images/items/sigil-life.png",
+        "capturable": true,
+        "codes": "cap_lifesigil"
+    },
+    {
+        "name": "Death Sigil",
+        "type": "static",
+        "img": "images/items/sigil-death.png",
+        "capturable": true,
+        "codes": "cap_deathsigil"
+    },
+    {
+        "name": "Helmet",
+        "type": "static",
+        "img": "images/items/helmet.png",
+        "capturable": true,
+        "codes": "cap_helmet"
+    },
+    {
+        "name": "Eye of Truth",
+        "type": "static",
+        "img": "images/items/eyeoftruth.png",
+        "capturable": true,
+        "codes": "cap_eyeoftruth"
+    },
+    {
+        "name": "Ring",
+        "type": "static",
+        "img": "images/items/ring.png",
+        "capturable": true,
+        "codes": "cap_ring"
+    },
+    {
+        "name": "Scalesphere",
+        "type": "static",
+        "img": "images/items/scalesphere.png",
+        "capturable": true,
+        "codes": "cap_scalesphere"
+    },
+    {
+        "name": "Treasures",
+        "type": "static",
+        "img": "images/items/treasures.png",
+        "capturable": true,
+        "codes": "cap_treasures"
+    },
+    {
+        "name": "Anchor",
+        "type": "static",
+        "img": "images/items/anchor.png",
+        "capturable": true,
+        "codes": "cap_anchor"
+    },
+    {
+        "name": "Plane Model",
+        "type": "static",
+        "img": "images/items/planemodel.png",
+        "capturable": true,
+        "codes": "cap_planemodel"
+    },
+    {
+        "name": "Philosopher's Ocarina",
+        "type": "static",
+        "img": "images/items/philosophersocarina.png",
+        "capturable": true,
+        "codes": "cap_philosophersocarina"
+    },
+    {
+        "name": "Book of the Dead",
+        "type": "static",
+        "img": "images/items/bookofthedead.png",
+        "capturable": true,
+        "codes": "cap_bookofthedead"
+    },
+    {
+        "name": "Fruit of Eden",
+        "type": "static",
+        "img": "images/items/fruitofeden.png",
+        "capturable": true,
+        "codes": "cap_fruitofeden"
+    },
+    {
+        "name": "Twin Statue",
+        "type": "static",
+        "img": "images/items/twinstatue.png",
+        "capturable": true,
+        "codes": "cap_twinstatue"
+    },
+    {
+        "name": "Dimensional Key",
+        "type": "static",
+        "img": "images/items/dimensionalkey.png",
+        "capturable": true,
+        "codes": "cap_dimensionalkey"
+    },
+    {
+        "name": "Ice Cape",
+        "type": "static",
+        "img": "images/items/icecape.png",
+        "capturable": true,
+        "codes": "cap_icecape"
+    },
+    {
+        "name": "Guild",
+        "type": "static",
+        "img": "images/items/software-guild.png",
+        "capturable": true,
+        "codes": "cap_guildexe"
+    },
+    {
+        "name": "Snapshot",
+        "type": "static",
+        "img": "images/items/software-torude.png",
+        "capturable": true,
+        "codes": "cap_torudeexe"
+    },
+    {
+        "name": "Gauntlet",
+        "type": "static",
+        "img": "images/items/gauntlet.png",
+        "capturable": true,
+        "codes": "cap_gauntlet"
+    },
+    {
+        "name": "MSX2",
+        "type": "static",
+        "img": "images/items/laptop-x2.png",
+        "capturable": true,
+        "codes": "cap_msx2"
+    },
+    {
+        "name": "Miracle Witch",
+        "type": "static",
+        "img": "images/items/software-miracle.png",
+        "capturable": true,
+        "codes": "cap_miracleexe"
+    },
+    {
+        "name": "Mekuri Master",
+        "type": "static",
+        "img": "images/items/software-mekuri.png",
+        "capturable": true,
+        "codes": "cap_mekuriexe"
+    },
+    {
+        "name": "Rose and Camilla",
+        "type": "static",
+        "img": "images/items/software-randc.png",
+        "capturable": true,
+        "codes": "cap_randcexe"
+    },
+    {
+        "name": "Move",
+        "type": "static",
+        "img": "images/items/software-move.png",
+        "capturable": true,
+        "codes": "cap_moveexe"
+    },
+    {
+        "name": "Death Village",
+        "type": "static",
+        "img": "images/items/software-deathv.png",
+        "capturable": true,
+        "codes": "cap_deathvexe"
+    },
+    {
+        "name": "La-mulana",
+        "type": "static",
+        "img": "images/items/software-lamulana.png",
+        "capturable": true,
+        "codes": "cap_lamulanaexe"
+    },
+    {
+        "name": "Fairy Clothes",
+        "type": "static",
+        "img": "images/items/fairyclothes.png",
+        "capturable": true,
+        "codes": "cap_fairyclothes"
+    },
+    {
+        "name": "Spaulder",
+        "type": "static",
+        "img": "images/items/spaulder.png",
+        "capturable": true,
+        "codes": "cap_spaulder"
+    },
+    {
+        "name": "Waterproof Case",
+        "type": "static",
+        "img": "images/items/case-waterproof.png",
+        "capturable": true,
+        "codes": "cap_waterproofcase"
+    },
+    {
+        "name": "Heatproof Case",
+        "type": "static",
+        "img": "images/items/case-heatproof.png",
+        "capturable": true,
+        "codes": "cap_heatproofcase"
+    },
+    {
+        "name": "Xelpud Mailer",
+        "type": "static",
+        "img": "images/items/software-xmailer.png",
+        "capturable": true,
+        "codes": "cap_xmailerexe"
+    },
+    {
+        "name": "Bunemon",
+        "type": "static",
+        "img": "images/items/software-bunemon.png",
+        "capturable": true,
+        "codes": "cap_bunemonexe"
+    },
+    {
+        "name": "Bunplus",
+        "type": "static",
+        "img": "images/items/software-bunplus.png",
+        "capturable": true,
+        "codes": "cap_bunplusexe"
+    },
+    {
+        "name": "Enga Musica",
+        "type": "static",
+        "img": "images/items/software-emusic.png",
+        "capturable": true,
+        "codes": "cap_emusicexe"
+    },
+    {
+        "name": "Beo Lamulana",
+        "type": "static",
+        "img": "images/items/software-beolamu.png",
+        "capturable": true,
+        "codes": "cap_beolamuexe"
+    },
+    {
+        "name": "Shell Horn",
+        "type": "static",
+        "img": "images/items/shellhorn.png",
+        "capturable": true,
+        "codes": "cap_shellhorn"
+    },
+    {
+        "name": "Glove",
+        "type": "static",
+        "img": "images/items/glove.png",
+        "capturable": true,
+        "codes": "cap_glove"
+    },
+    {
+        "name": "Crucifix",
+        "type": "static",
+        "img": "images/items/crucifix.png",
+        "capturable": true,
+        "codes": "cap_crucifix"
+    },
+    {
+        "name": "Scriptures",
+        "type": "static",
+        "img": "images/items/scriptures.png",
+        "capturable": true,
+        "codes": "cap_scriptures"
+    },
+    {
+        "name": "Bracelet",
+        "type": "static",
+        "img": "images/items/bracelet.png",
+        "capturable": true,
+        "codes": "cap_bracelet"
+    },
+    {
+        "name": "Perfume",
+        "type": "static",
+        "img": "images/items/perfume.png",
+        "capturable": true,
+        "codes": "cap_perfume"
+    },
+    {
+        "name": "Capstar",
+        "type": "static",
+        "img": "images/items/software-capstar.png",
+        "capturable": true,
+        "codes": "cap_capstarexe"
+    },
+    {
+        "name": "Bounce",
+        "type": "static",
+        "img": "images/items/software-bounce.png",
+        "capturable": true,
+        "codes": "cap_bounceexe"
+    },
     // Regions
     {
         "name": "Surface",
@@ -781,50 +1426,57 @@
     {
         "name": "Ammo (Shuriken)",
         "type": "static",
-        "img": "images/capture/entrances/ammo-shuriken.png",
+        "img": "images/capture/items/ammo-shuriken.png",
         "capturable": true,
         "codes": "cap_ammo_shuriken"
     },
     {
         "name": "Ammo (Rolling Shuriken)",
         "type": "static",
-        "img": "images/capture/entrances/ammo-rolling.png",
+        "img": "images/capture/items/ammo-rolling.png",
         "capturable": true,
-        "codes": "cap_ammo_rolling"
+        "codes": "cap_ammo_rollingshuriken"
     },
     {
         "name": "Ammo (Earth Spears)",
         "type": "static",
-        "img": "images/capture/entrances/ammo-spear.png",
+        "img": "images/capture/items/ammo-spear.png",
         "capturable": true,
-        "codes": "cap_ammo_spear"
+        "codes": "cap_ammo_earthspear"
     },
     {
         "name": "Ammo (Flares)",
         "type": "static",
-        "img": "images/capture/entrances/ammo-flare.png",
+        "img": "images/capture/items/ammo-flare.png",
         "capturable": true,
-        "codes": "cap_ammo_flare"
+        "codes": "cap_ammo_flaregun"
     },
     {
         "name": "Ammo (Bombs)",
         "type": "static",
-        "img": "images/capture/entrances/ammo-bomb.png",
+        "img": "images/capture/items/ammo-bomb.png",
         "capturable": true,
         "codes": "cap_ammo_bomb"
     },
     {
         "name": "Ammo (Chakram)",
         "type": "static",
-        "img": "images/capture/entrances/ammo-chakram.png",
+        "img": "images/capture/items/ammo-chakram.png",
         "capturable": true,
         "codes": "cap_ammo_chakram"
     },
     {
         "name": "Ammo (Caltrops)",
         "type": "static",
-        "img": "images/capture/entrances/ammo-caltrop.png",
+        "img": "images/capture/items/ammo-caltrop.png",
         "capturable": true,
-        "codes": "cap_ammo_caltrop"
+        "codes": "cap_ammo_caltrops"
+    },
+    {
+        "name": "Ammo (Pistol)",
+        "type": "static",
+        "img": "images/capture/items/ammo-pistol.png",
+        "capturable": true,
+        "codes": "cap_ammo_pistol"
     }
 ]
