@@ -89,8 +89,9 @@
 --   A location section's AvailableChestCount follows its flag. The count
 --   drops when the flag is set and rises when the flag clears. A death
 --   reloads an earlier save, and that is the rise. A location with
---   ModifiedByUser set is left alone. A chest click this script did not
---   apply is also left alone.
+--   ModifiedByUser set can still be cleared by memory, but the count is
+--   never raised there, so a chest the user marked by hand stays marked.
+--   A chest click this script did not apply is also left alone.
 --
 -- Value rules from LMRItemTracker\Program.cs. The lmr field is that program's
 -- item name. Flag numbers are the La-Mulana multiworld item and location
@@ -191,11 +192,11 @@
 -- full_* items, literacy, and full_handscanner are computed by the solver
 -- from the items this script sets. Do not set them here.
 --
--- manifest.json needs "platform": "PC". This pack does not set
+-- manifest.json needs "platform": "pc". This pack does not set
 -- process_name. The executable names are memory.json processes. If
--- auto_tracker_providers is present, the list has to include "pc". This
--- pack leaves that list unset, and the PC provider is chosen because the
--- platform is PC.
+-- auto_tracker_providers is present, the list has to include "pci". This
+-- pack leaves that list unset, and PCI is chosen because the platform is
+-- pc.
 
 local GAME_STARTED = "byte-338"
 
@@ -711,7 +712,8 @@ end
 
 -- How many clears this script has applied from memory, per section code.
 -- A count lower than that is a hand check. Right-clicking the map sets
--- Location.ModifiedByUser, and that location is not touched at all.
+-- Location.ModifiedByUser, and undo does not clear it again. On such a
+-- location memory may still clear chests, but never gives one back.
 local sectionClears = {}
 
 -- Last broken value applied for a seal door, 0 or 1. nil until the
@@ -721,15 +723,16 @@ local sealApplied = {}
 -- openedNotTaken is true when the chest has been looked into and the
 -- item is still in it. The first time that section is seen, a clear
 -- left by the old open rule is removed. A clear whose flag is still 0
--- is left alone, and a right-click lock is left alone.
+-- is left alone. A right-click lock only stops chests from being given
+-- back: a chest the user marked by hand stays marked, while a chest that
+-- memory says is collected is still cleared, even if the user marked the
+-- location by mistake and then undid it.
 local function syncClears(code, memoryClears, openedNotTaken)
     local section = findObjectForCode(code)
     if section == nil or section.AvailableChestCount == nil then
         return
     end
-    if section.Owner ~= nil and section.Owner.ModifiedByUser then
-        return
-    end
+    local userModified = section.Owner ~= nil and section.Owner.ModifiedByUser == true
 
     local chestCount = section.ChestCount or 0
     if memoryClears < 0 then
@@ -753,7 +756,7 @@ local function syncClears(code, memoryClears, openedNotTaken)
             end
             writeChestCount(section, available - applied)
             accounted = alreadyCleared + applied
-        elseif openedNotTaken and alreadyCleared > memoryClears then
+        elseif openedNotTaken and alreadyCleared > memoryClears and not userModified then
             local give = alreadyCleared - memoryClears
             writeChestCount(section, available + give)
             accounted = memoryClears
@@ -777,7 +780,7 @@ local function syncClears(code, memoryClears, openedNotTaken)
         -- A clear we could not apply was already a hand check.
         writeChestCount(section, available - applied)
         sectionClears[code] = accounted + applied
-    elseif delta < 0 then
+    elseif delta < 0 and not userModified then
         local available = section.AvailableChestCount
         local give = -delta
         local room = chestCount - available
@@ -788,6 +791,10 @@ local function syncClears(code, memoryClears, openedNotTaken)
             give = room
         end
         writeChestCount(section, available + give)
+        sectionClears[code] = memoryClears
+    elseif delta < 0 then
+        -- Marked by hand at some point. Do not give chests back, but
+        -- follow the save so a later pickup clears again.
         sectionClears[code] = memoryClears
     else
         local target = chestCount - memoryClears
@@ -924,9 +931,10 @@ local function apply(store)
         end
         if not userOwned then
             setBoss(row.code, defeated)
-            if defeated and row.loc ~= nil then
-                clearSection(row.loc)
-            end
+        end
+        -- A defeated boss clears its location even if the user marked it.
+        if defeated and row.loc ~= nil then
+            clearSection(row.loc)
         end
         if defeated then
             bossKills = bossKills + 1
@@ -1287,6 +1295,103 @@ local function fallbackVanilla(reason)
     end
 end
 
+-- Seed settings from the randomizer settings string (seed_read.lua
+-- readRandomizerSettings). Bit positions follow the randomizer's
+-- Settings.generateShortString. Applied once per settings string, so a
+-- setting changed by hand afterwards is left alone until the seed
+-- changes or the pack is loaded again. The applied string is kept on
+-- track, because the Lua state cloner gives each closure its own copy
+-- of a string upvalue.
+local SEED_GLITCH_CODES = { -- DataFromFile.SUPPORTED_GLITCHES order
+    "setting_glitch_lamp",
+    "setting_glitch_cat_pause",
+    "setting_glitch_raindrop",
+    "setting_glitch_ice_raindrop",
+    "setting_glitch_pot_clip",
+    "setting_glitch_object_zip",
+    "setting_glitch_screen_mash",
+}
+local SEED_DAMAGE_BOOSTS = { "Item", "Environment", "Enemy" } -- DataFromFile.POSSIBLE_DBOOSTS
+
+local function seedBit(value, index)
+    return math.floor(value / 2 ^ index) % 2 == 1
+end
+
+local function applySeedSettings(settings)
+    if type(settings) ~= "table" or type(settings.text) ~= "string" then
+        return
+    end
+    if track.seedSettingsText == settings.text then
+        return
+    end
+    track.seedSettingsText = settings.text
+    local changed = {}
+    -- Two-stage setting items: stage 0 provides "<code>_off", stage 1 "<code>".
+    local function setSetting(code, on)
+        local item = Tracker:FindObjectForCode(code .. "_off")
+        if item == nil then
+            return
+        end
+        local stage = on and 1 or 0
+        if item.CurrentStage ~= stage then
+            setStage(item, stage)
+            changed[#changed + 1] = code .. (on and "=on" or "=off")
+        end
+    end
+    local b1 = settings.booleans
+    local b2 = settings.booleans2
+    setSetting("setting_randomize_seals", seedBit(b2, 9))
+    setSetting("setting_alternate_mother", seedBit(b1, 28))
+    -- Subweapon-only logic is also forced when no main weapon is left
+    -- (Main.isSubweaponOnly), which only Remove Main Weapons (bit 23)
+    -- can cause. Leave the setting alone in that case.
+    if seedBit(b1, 22) then
+        setSetting("setting_subweapon_only", true)
+    elseif not seedBit(b1, 23) then
+        setSetting("setting_subweapon_only", false)
+    end
+    -- BossDifficulty ordinal: 0 EASY (no logic file, left alone), 1 MEDIUM, 2 HARD.
+    if settings.bossDifficulty == 1 or settings.bossDifficulty == 2 then
+        local item = Tracker:FindObjectForCode("setting_boss_easier")
+        local stage = settings.bossDifficulty == 2 and 1 or 0
+        if item ~= nil and item.CurrentStage ~= stage then
+            setStage(item, stage)
+            changed[#changed + 1] = "setting_boss_" .. (stage == 1 and "harder" or "easier")
+        end
+    end
+    for i, code in ipairs(SEED_GLITCH_CODES) do
+        setSetting(code, seedBit(settings.glitches, i - 1))
+    end
+    -- Settings that have no tracker item live in LMR_CONFIG. These are
+    -- the Main.getStartingNodes inputs the string carries.
+    if type(LMR_CONFIG) == "table" then
+        local boosts = {}
+        for i, name in ipairs(SEED_DAMAGE_BOOSTS) do
+            if seedBit(settings.damageBoosts, i - 1) then
+                boosts[#boosts + 1] = name
+            end
+        end
+        LMR_CONFIG.damage_boosts = boosts
+        LMR_CONFIG.automatic_grail_points = seedBit(b1, 0)
+        LMR_CONFIG.require_flares_for_extinction = seedBit(b1, 6)
+        LMR_CONFIG.require_ice_cape_for_lava = seedBit(b1, 7)
+        LMR_CONFIG.require_software_combo_for_key_fairy = seedBit(b1, 8)
+        LMR_CONFIG.automatic_hardmode = seedBit(b1, 10)
+        LMR_CONFIG.automatic_translations = seedBit(b1, 13)
+        LMR_CONFIG.ushumgallu_assist = seedBit(b1, 19)
+        LMR_CONFIG.reduced_boss_count = seedBit(b2, 8)
+    end
+    if type(LMR) == "table" and type(LMR.invalidate) == "function" then
+        LMR.invalidate()
+    end
+    track.routesStale = true
+    local summary = "no tracker setting changed"
+    if #changed > 0 then
+        summary = "set " .. table.concat(changed, ", ")
+    end
+    print("La-Mulana autotracker: read randomizer settings " .. settings.text .. ". " .. summary .. ".")
+end
+
 local function applySeedResult(result)
     local taken = {}
     local changed = 0
@@ -1349,6 +1454,12 @@ local function applySeedResult(result)
             row.flags = kept
             shopsApplied = shopsApplied + 1
         end
+    end
+    local settingsApplied, settingsErr = pcall(function()
+        applySeedSettings(result.settings)
+    end)
+    if not settingsApplied then
+        print("La-Mulana autotracker: seed settings were not applied. " .. tostring(settingsErr))
     end
     local sigBefore = track.flagSignature
     noteSignature()
@@ -1429,15 +1540,14 @@ local function readFlag(segment, flag)
 end
 
 -- Put the section on the save's count. Used when the flag map changes
--- after tracking has already started. Right-click locks are left alone.
+-- after tracking has already started. On a right-click locked location
+-- the count is only lowered, never raised.
 local function snapClears(code, memoryClears)
     local section = findObjectForCode(code)
     if section == nil or section.AvailableChestCount == nil then
         return
     end
-    if section.Owner ~= nil and section.Owner.ModifiedByUser then
-        return
-    end
+    local userModified = section.Owner ~= nil and section.Owner.ModifiedByUser == true
     local chestCount = section.ChestCount or 0
     if memoryClears < 0 then
         memoryClears = 0
@@ -1445,7 +1555,10 @@ local function snapClears(code, memoryClears)
     if memoryClears > chestCount then
         memoryClears = chestCount
     end
-    writeChestCount(section, chestCount - memoryClears)
+    local target = chestCount - memoryClears
+    if not userModified or target < section.AvailableChestCount then
+        writeChestCount(section, target)
+    end
     sectionClears[code] = memoryClears
 end
 

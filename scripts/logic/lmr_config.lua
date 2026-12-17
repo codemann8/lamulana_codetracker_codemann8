@@ -8,6 +8,13 @@
 --   glitches (Lamp Glitch, Cat Pause, Raindrop, Ice Raindrop, Pot Clip,
 --   Object Zip, Screen Mash).
 -- (Defaults = randomizer defaults.)  Reload the pack after changing them.
+--
+-- When the autotracker reads a randomized seed, it overwrites these keys
+-- from the seed's settings string (scripts/autotracker.lua
+-- applySeedSettings): damage_boosts, automatic_grail_points,
+-- require_flares_for_extinction, require_ice_cape_for_lava,
+-- require_software_combo_for_key_fairy, automatic_hardmode,
+-- automatic_translations, ushumgallu_assist, reduced_boss_count.
 LMR_CONFIG = {
     -- Damage boosts enabled: "Item", "Environment", "Enemy"
     damage_boosts = {},

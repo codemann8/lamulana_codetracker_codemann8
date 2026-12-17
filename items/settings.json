@@ -24,12 +24,14 @@
 			}
 		]
 	},
-	// Randomize Seals
+	// Randomize Seals. Starts on (a popular option). The autotracker sets it
+	// from the seed's randomizer settings string when that can be read.
 	{
 		"name": "Randomize Seals",
 		"type": "progressive",
 		"allow_disabled": false,
 		"loop": true,
+		"initial_stage_idx": 1,
 		"stages": [
 			{
 				"img": "images/overlays/box-solid.png",

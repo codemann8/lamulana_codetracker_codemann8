@@ -526,6 +526,107 @@ function readVanillaChestNeeds(directory)
     return needs
 end
 
+-- Randomizer settings string. The randomizer writes
+-- "Settings <Settings.generateShortString()>" into the Mobile Super X
+-- and X2 item descriptions in script_code.dat (BaseDatUpdater). It is
+-- version-seed-booleans-glitches-dboosts-initItems-startingItems-
+-- bossDifficulty-minRemoved-maxRemoved-booleans2, each field hex.
+-- Text is big-endian shorts: space is 32, other characters are
+-- 0x100 + their index in FileUtils.CHAR_TO_SHORT_CONVERSION. Only the
+-- characters the string can hold are mapped here. The low 2 bits of
+-- the booleans field are the shop randomization type.
+local function settingsCharCode(ch)
+    if ch == " " then
+        return 32
+    elseif ch == "-" then
+        return 0x107
+    elseif ch == "." then
+        return 0x108
+    end
+    local b = string.byte(ch)
+    if b >= 48 and b <= 57 then
+        return 0x10A + b - 48
+    elseif b >= 65 and b <= 90 then
+        return 0x116 + b - 65
+    elseif b >= 97 and b <= 122 then
+        return 0x134 + b - 97
+    end
+    return nil
+end
+
+local function settingsChar(value)
+    if value == 0x107 then
+        return "-"
+    elseif value == 0x108 then
+        return "."
+    elseif value >= 0x10A and value <= 0x113 then
+        return string.char(48 + value - 0x10A)
+    elseif value >= 0x116 and value <= 0x12F then
+        return string.char(65 + value - 0x116)
+    elseif value >= 0x134 and value <= 0x14D then
+        return string.char(97 + value - 0x134)
+    end
+    return nil
+end
+
+local function encodeSettingsText(text)
+    local out = {}
+    for i = 1, #text do
+        local value = settingsCharCode(string.sub(text, i, i))
+        out[#out + 1] = string.char(math.floor(value / 256), value % 256)
+    end
+    return table.concat(out)
+end
+
+-- Returns nil when the dat has no settings string in the expected
+-- 11-field form (vanilla files or a randomizer with another layout).
+function readRandomizerSettings(data)
+    if type(data) ~= "string" then
+        return nil
+    end
+    local marker = encodeSettingsText("Settings ")
+    local start = string.find(data, marker, 1, true)
+    if start == nil then
+        return nil
+    end
+    local index = start + #marker
+    local chars = {}
+    while index + 1 <= #data and #chars < 200 do
+        local ch = settingsChar(string.byte(data, index) * 256 + string.byte(data, index + 1))
+        if ch == nil then
+            break
+        end
+        chars[#chars + 1] = ch
+        index = index + 2
+    end
+    local text = table.concat(chars)
+    local parts = {}
+    for part in string.gmatch(text, "[^%-]+") do
+        parts[#parts + 1] = part
+    end
+    if #parts ~= 11 or not string.match(parts[1], "^%d+%.%d+%.%d+$") then
+        return nil
+    end
+    local values = {}
+    for i = 2, 11 do
+        if #parts[i] > 16 or not string.match(parts[i], "^%x+$") then
+            return nil
+        end
+        values[i] = tonumber(parts[i], 16)
+    end
+    return {
+        text = text,
+        version = parts[1],
+        seed = values[2],
+        booleans = math.floor(values[3] / 4),
+        shopType = values[3] % 4,
+        glitches = values[4],
+        damageBoosts = values[5],
+        bossDifficulty = values[8],
+        booleans2 = values[11],
+    }
+end
+
 function readLaMulanaSeed(directory)
     if type(directory) ~= "string" or directory == "" then
         directory = LAMULANA_GAME_DIRECTORY
@@ -567,6 +668,13 @@ function readLaMulanaSeed(directory)
             giftNeeds = giftResultNeeds
         end
     end
+    local settings = nil
+    local settingsOk, settingsResult = pcall(function()
+        return readRandomizerSettings(readAll(datPath))
+    end)
+    if settingsOk and type(settingsResult) == "table" then
+        settings = settingsResult
+    end
     return {
         chestFlags = chestFlags,
         chestNeeds = chestNeeds,
@@ -577,5 +685,6 @@ function readLaMulanaSeed(directory)
         giftNeeds = giftNeeds,
         language = language,
         chestsMatched = matched,
+        settings = settings,
     }
 end
