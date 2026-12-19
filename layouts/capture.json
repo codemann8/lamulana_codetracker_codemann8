@@ -256,26 +256,27 @@
 		"item_size": 60,
 		"rows": [
 			[
-				"cap_surface_r",
-				"cap_guidance",
-				"cap_mausoleum",
-				"cap_sun_d",
-				"cap_inferno_d",
-				"cap_inferno_ul",
-				"cap_extinction_dr",
-				"cap_extinction_u2",
-				"cap_endless_u"
+				"cap-door-symbol-1",
+				"cap-door-symbol-2",
+				"cap-door-symbol-3",
+				"cap-door-symbol-4",
+				"cap-door-symbol-5",
+				"cap-door-symbol-6",
+				"cap-door-symbol-7"
 			],
 			[
-				"cap_illusion_ul",
-				"cap_moonlight_dl",
-				"cap_graveyard",
-				"cap_goddess_d",
-				"cap_ruin_d",
-				"cap_ruin_ur",
-				"cap_birth_u2",
-				"cap_dimension",
-				"cap_time_d"
+				"cap-door-1",
+				"cap-door-2",
+				"cap-door-3",
+				"cap-door-4",
+				"cap-door-5",
+				"cap-door-6",
+				"cap-door-7"
+			],
+			[
+				"cap-door-fairy",
+				"cap-door-A",
+				"cap-door-B"
 			]
 		]
 	},
@@ -283,17 +284,15 @@
 		"type": "itemgrid",
 		"h_alignment": "center",
 		"item_margin": "1,1",
-		"item_size": 30,
+		"item_size": 50,
 		"rows": [
 			[
 				"cap_npc_xelpud",
 				"cap_npc_mulbruk",
 				"cap_npc_fairyqueen",
-				"cap_npc_strayfairy",
+				//"cap_npc_strayfairy",
+				//"cap_npc_giantmopiran",
 				"cap_npc_slushfund",
-				"cap_npc_giantmopiran"
-			],
-			[
 				"cap_philosopher_alsedana",
 				"cap_philosopher_samaranta",
 				"cap_philosopher_giltoriyo",
@@ -303,9 +302,9 @@
 				"cap_shop",
 				"cap_shop_star",
 				"cap_shop_nebur",
-				"cap_shop_gyonin",
+				"cap_shop_mopiran",
 				"cap_shop_littlebro",
-				"cap_shop_bigbro"
+				//"cap_shop_bigbro"
 			],
 			[
 				"cap_ammo_shuriken",
@@ -314,7 +313,8 @@
 				"cap_ammo_flaregun",
 				"cap_ammo_bomb",
 				"cap_ammo_chakram",
-				"cap_ammo_caltrops"
+				"cap_ammo_caltrops",
+				"cap_ammo_pistol"
 			]
 		]
 	}

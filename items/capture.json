@@ -1410,6 +1410,13 @@
         "codes": "cap_shop_gyonin"
     },
     {
+        "name": "Giant Mopiran's Shop",
+        "type": "static",
+        "img": "images/capture/entrances/shop-mopiran.png",
+        "capturable": true,
+        "codes": "cap_shop_mopiran"
+    },
+    {
         "name": "Little Brother's Shop",
         "type": "static",
         "img": "images/capture/entrances/shop-down.png",
@@ -1478,5 +1485,139 @@
         "img": "images/capture/items/ammo-pistol.png",
         "capturable": true,
         "codes": "cap_ammo_pistol"
+    },
+    // Doors
+    {
+        "name": "Door 1",
+        "type": "static",
+        "img": "images/capture/doors/1.png",
+        "capturable": true,
+        "codes": "cap-door-1"
+    },
+    {
+        "name": "Door 2",
+        "type": "static",
+        "img": "images/capture/doors/2.png",
+        "capturable": true,
+        "codes": "cap-door-2"
+    },
+    {
+        "name": "Door 3",
+        "type": "static",
+        "img": "images/capture/doors/3.png",
+        "capturable": true,
+        "codes": "cap-door-3"
+    },
+    {
+        "name": "Door 4",
+        "type": "static",
+        "img": "images/capture/doors/4.png",
+        "capturable": true,
+        "codes": "cap-door-4"
+    },
+    {
+        "name": "Door 5",
+        "type": "static",
+        "img": "images/capture/doors/5.png",
+        "capturable": true,
+        "codes": "cap-door-5"
+    },
+    {
+        "name": "Door 6",
+        "type": "static",
+        "img": "images/capture/doors/6.png",
+        "capturable": true,
+        "codes": "cap-door-6"
+    },
+    {
+        "name": "Door 7",
+        "type": "static",
+        "img": "images/capture/doors/7.png",
+        "capturable": true,
+        "codes": "cap-door-7"
+    },
+    {
+        "name": "Door 8",
+        "type": "static",
+        "img": "images/capture/doors/8.png",
+        "capturable": true,
+        "codes": "cap-door-8"
+    },
+    {
+        "name": "Door A",
+        "type": "static",
+        "img": "images/capture/doors/A.png",
+        "capturable": true,
+        "codes": "cap-door-A"
+    },
+    {
+        "name": "Door B",
+        "type": "static",
+        "img": "images/capture/doors/B.png",
+        "capturable": true,
+        "codes": "cap-door-B"
+    },
+    {
+        "name": "Fairy Door",
+        "type": "static",
+        "img": "images/capture/doors/F.png",
+        "capturable": true,
+        "codes": "cap-door-fairy"
+    },
+    {
+        "name": "Door Symbol 1",
+        "type": "static",
+        "img": "images/capture/doors/symbol-1.png",
+        "capturable": true,
+        "codes": "cap-door-symbol-1"
+    },
+    {
+        "name": "Door Symbol 2",
+        "type": "static",
+        "img": "images/capture/doors/symbol-2.png",
+        "capturable": true,
+        "codes": "cap-door-symbol-2"
+    },
+    {
+        "name": "Door Symbol 3",
+        "type": "static",
+        "img": "images/capture/doors/symbol-3.png",
+        "capturable": true,
+        "codes": "cap-door-symbol-3"
+    },
+    {
+        "name": "Door Symbol 4",
+        "type": "static",
+        "img": "images/capture/doors/symbol-4.png",
+        "capturable": true,
+        "codes": "cap-door-symbol-4"
+    },
+    {
+        "name": "Door Symbol 5",
+        "type": "static",
+        "img": "images/capture/doors/symbol-5.png",
+        "capturable": true,
+        "codes": "cap-door-symbol-5"
+    },
+    {
+        "name": "Door Symbol 6",
+        "type": "static",
+        "img": "images/capture/doors/symbol-6.png",
+        "capturable": true,
+        "codes": "cap-door-symbol-6"
+    },
+    {
+        "name": "Door Symbol 7",
+        "type": "static",
+        "img": "images/capture/doors/symbol-7.png",
+        "capturable": true,
+        "codes": "cap-door-symbol-7"
+    },
+    {
+        "name": "Door Symbol 8",
+        "type": "static",
+        "img": "images/capture/doors/symbol-8.png",
+        "capturable": true,
+        "codes": "cap-door-symbol-8"
     }
 ]
