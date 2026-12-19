@@ -5065,54 +5065,54 @@
 	},
 
 	//TODO: Review this usage
-	{
-		"name": "InfernoW1",
-		"map_locations": [
-			{
-				"map": "inferno_cavern",
-				"x": 2630,
-				"y": 2330
-			},
-			{
-				"map": "world",
-				"x": 1130,
-				"y": 531
-			}
-		],
-		"sections": [
-			{
-				"name": "Vanilla Inferno Lava",
-				"access_rules": [
-					"{}"
-				],
-				"hosted_item": "TransitionInfernoW1",
-				"item_count": 0
-			}
-		]
-	},
-	{
-		"name": "GoddessW1",
-		"map_locations": [
-			{
-				"map": "tower_of_the_goddess",
-				"x": 560,
-				"y": 550
-			},
-			{
-				"map": "world",
-				"x": 3529,
-				"y": 60
-			}
-		],
-		"sections": [
-			{
-				"name": "Vanilla Goddess Warp landing",
-				"access_rules": [
-					"{}"
-				],
-				"hosted_item": "TransitionGoddessW1",
-				"item_count": 0
-			}
-		]
-	}
+	// {
+	// 	"name": "InfernoW1",
+	// 	"map_locations": [
+	// 		{
+	// 			"map": "inferno_cavern",
+	// 			"x": 2630,
+	// 			"y": 2330
+	// 		},
+	// 		{
+	// 			"map": "world",
+	// 			"x": 1130,
+	// 			"y": 531
+	// 		}
+	// 	],
+	// 	"sections": [
+	// 		{
+	// 			"name": "Vanilla Inferno Lava",
+	// 			"access_rules": [
+	// 				"{}"
+	// 			],
+	// 			"hosted_item": "TransitionInfernoW1",
+	// 			"item_count": 0
+	// 		}
+	// 	]
+	// },
+	// {
+	// 	"name": "GoddessW1",
+	// 	"map_locations": [
+	// 		{
+	// 			"map": "tower_of_the_goddess",
+	// 			"x": 560,
+	// 			"y": 550
+	// 		},
+	// 		{
+	// 			"map": "world",
+	// 			"x": 3529,
+	// 			"y": 60
+	// 		}
+	// 	],
+	// 	"sections": [
+	// 		{
+	// 			"name": "Vanilla Goddess Warp landing",
+	// 			"access_rules": [
+	// 				"{}"
+	// 			],
+	// 			"hosted_item": "TransitionGoddessW1",
+	// 			"item_count": 0
+	// 		}
+	// 	]
+	// }
 ]
