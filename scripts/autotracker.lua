@@ -581,32 +581,36 @@ local SEALS = {
 
 -- Grail tablets: GrailTablet items (active 1 = uncollected, 0 = collected).
 -- flag is the tablet's grail flag byte, set when that tablet is read. The
--- numbers are the randomizer's TABLET_GRAIL_* block, 0x064-0x075, in
--- FlagConstants.java. Guidance 0x064 is confirmed by a memdiff run.
--- The rest are the same block and not yet seen live.
--- Surface 0x054e is the randomizer's flag for a non-Surface start. A Surface
--- start did not set it when the Surface tablet was read, so it may never fire.
--- Mother uses 0x06c (Shrine front) until all eight guardians are defeated, then
--- 0x075 (TABLET_GRAIL_SHRINE_BACK, the True Shrine tablet). See applyGrailTablets.
+-- numbers are FlagConstants.TABLET_GRAIL_*. Guidance 0x064 was confirmed by
+-- a memdiff. Surface 0x54e is the randomizer's flag for a non-Surface start.
+-- A Surface start did not set it when the Surface tablet was read.
+-- Reduced Boss Count writes 1 to every TABLET_GRAIL_* byte except Surface,
+-- Shrine front (0x06c), and the True Shrine (0x075) in the starting save,
+-- so the Holy Grail counts as empowered. Those bytes no longer mean the
+-- tablet was read. The tablet writes LocationCoordinateMapper.getGrailFlag
+-- instead. reducedFlag is that byte: a broken-tablet glow flag the
+-- randomizer reused. Shrine front, the True Shrine, and Surface keep flag.
+-- Mother uses 0x06c until all eight guardians are defeated, then 0x075.
+-- See applyGrailTablets.
 local GRAIL_TABLETS = {
     { code = "grailtablet_surface", flag = 0x54e },
-    { code = "grailtablet_guidance", flag = 0x064 },
-    { code = "grailtablet_mausoleum", flag = 0x065 },
-    { code = "grailtablet_sun", flag = 0x066 },
-    { code = "grailtablet_sky", flag = 0x067 },
-    { code = "grailtablet_inferno", flag = 0x068 },
-    { code = "grailtablet_extinction", flag = 0x069 },
-    { code = "grailtablet_twin", flag = 0x06a },
-    { code = "grailtablet_endless", flag = 0x06b },
+    { code = "grailtablet_guidance", flag = 0x064, reducedFlag = 0x455 },
+    { code = "grailtablet_mausoleum", flag = 0x065, reducedFlag = 0x45c },
+    { code = "grailtablet_sun", flag = 0x066, reducedFlag = 0x45e },
+    { code = "grailtablet_sky", flag = 0x067, reducedFlag = 0x464 },
+    { code = "grailtablet_inferno", flag = 0x068, reducedFlag = 0x46b },
+    { code = "grailtablet_extinction", flag = 0x069, reducedFlag = 0x476 },
+    { code = "grailtablet_twin", flag = 0x06a, reducedFlag = 0x54f },
+    { code = "grailtablet_endless", flag = 0x06b, reducedFlag = 0x491 },
     { code = "grailtablet_mother", flag = 0x06c, trueShrineFlag = 0x075 },
-    { code = "grailtablet_illusion", flag = 0x06d },
-    { code = "grailtablet_graveyard", flag = 0x06e },
-    { code = "grailtablet_moonlight", flag = 0x06f },
-    { code = "grailtablet_goddess", flag = 0x070 },
-    { code = "grailtablet_ruin", flag = 0x071 },
-    { code = "grailtablet_birth", flag = 0x072 },
-    { code = "grailtablet_twinback", flag = 0x073 },
-    { code = "grailtablet_dimension", flag = 0x074 }
+    { code = "grailtablet_illusion", flag = 0x06d, reducedFlag = 0x4a9 },
+    { code = "grailtablet_graveyard", flag = 0x06e, reducedFlag = 0x4b7 },
+    { code = "grailtablet_moonlight", flag = 0x06f, reducedFlag = 0x4b9 },
+    { code = "grailtablet_goddess", flag = 0x070, reducedFlag = 0x4bd },
+    { code = "grailtablet_ruin", flag = 0x071, reducedFlag = 0x550 },
+    { code = "grailtablet_birth", flag = 0x072, reducedFlag = 0x4c1 },
+    { code = "grailtablet_twinback", flag = 0x073, reducedFlag = 0x490 },
+    { code = "grailtablet_dimension", flag = 0x074, reducedFlag = 0x4c4 }
 }
 
 -- Positions and vanilla shop lists. A missing file leaves the flags
@@ -1289,6 +1293,7 @@ local function fallbackVanilla(reason)
     local sigBefore = track.flagSignature
     noteSignature()
     local changedState = track.seedState ~= "vanilla"
+    track.reducedBoss = false
     track.seedState = "vanilla"
     if changedState or sigBefore ~= track.flagSignature then
         print("La-Mulana autotracker: using vanilla location flags. " .. reason)
@@ -1320,6 +1325,13 @@ end
 local function applySeedSettings(settings)
     if type(settings) ~= "table" or type(settings.text) ~= "string" then
         return
+    end
+    -- Reduced Boss Count is booleans2 bit 8 (Settings.generateShortString).
+    -- Refresh it even when the rest of the string was already applied, so a
+    -- vanilla fallback in between does not leave the grail tablets on the
+    -- replacement flags.
+    if type(settings.booleans2) == "number" then
+        track.reducedBoss = seedBit(settings.booleans2, 8)
     end
     if track.seedSettingsText == settings.text then
         return
@@ -1631,7 +1643,10 @@ local tabletApplied = {}
 -- collected is the tablet state in memory. Same rules as syncSeal: a change in
 -- memory is written, a collected tablet stays marked, and a manual mark made
 -- while the flag is 0 is left alone. A reload that drops the flag unmarks it.
-local function syncTablet(code, collected)
+-- force clears a mark on the first read when memory says the tablet is still
+-- unread. Reduced Boss Count needs that: the old flags were already 1, so the
+-- previous session marked tablets the player had not read.
+local function syncTablet(code, collected, force)
     local item = Tracker:FindObjectForCode(code)
     if item == nil or item.ItemState == nil or item.ItemState.setProperty == nil then
         return
@@ -1656,6 +1671,8 @@ local function syncTablet(code, collected)
     if accounted == nil then
         if memory == 1 then
             write(0)
+        elseif force then
+            write(1)
         end
         tabletApplied[code] = memory
         return
@@ -1686,10 +1703,16 @@ end
 -- tablet follows the Shrine front flag. After that the Shrine front point no
 -- longer counts: the tablet is read from the True Shrine flag, so it goes back
 -- to uncollected until that one is set.
+-- Reduced Boss Count reads reducedFlag. The normal flag is already 1 in that
+-- save and does not change when the tablet is read.
 local function applyGrailTablets(segment)
+    local reduced = track.reducedBoss == true
     local defeated = nil
     for _, row in ipairs(GRAIL_TABLETS) do
         local flag = row.flag
+        if reduced and type(row.reducedFlag) == "number" then
+            flag = row.reducedFlag
+        end
         if row.trueShrineFlag ~= nil then
             if defeated == nil then
                 defeated = allGuardiansDefeated(segment)
@@ -1698,7 +1721,7 @@ local function applyGrailTablets(segment)
                 flag = row.trueShrineFlag
             end
         end
-        syncTablet(row.code, readFlag(segment, flag) >= 1)
+        syncTablet(row.code, readFlag(segment, flag) >= 1, reduced)
     end
 end
 
