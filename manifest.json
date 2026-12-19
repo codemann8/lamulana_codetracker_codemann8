@@ -12,6 +12,9 @@
     },
     "items_only": {
       "display_name": "Item Only Tracker"
+    },
+    "dashboard": {
+      "display_name": "Dashboard"
     }
   }
 }

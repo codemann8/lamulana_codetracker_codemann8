@@ -685,17 +685,12 @@
 		"type": "layout",
 		"key": "map_surface"
 	},
-	"map_tabs": {
-		"type": "tabbed",
-		"tabs": [
-			{
-				"title": "World Map",
-				"content": {
-					"type": "container",
-					"v_alignment": "top",
-					"h_alignment": "center",
-					"margin": "0,0,0,20",
-					"content": [
+	"map_world": {
+		"type": "container",
+		"v_alignment": "top",
+		"h_alignment": "center",
+		"margin": "0,0,0,20",
+		"content": [
 						{
 							"type": "map",
 							"maps": ["world"]
@@ -951,6 +946,15 @@
 							"key": "ref_start_location_view"
 						}
 					]
+	},
+	"map_tabs": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "World Map",
+				"content": {
+					"type": "layout",
+					"key": "map_world"
 				}
 			},
 			{
