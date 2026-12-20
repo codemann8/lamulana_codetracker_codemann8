@@ -16,8 +16,8 @@ DATA.FIELD_MAPS = {
     [12] = "map_moonlight",
     [13] = "map_goddess",
     [14] = "map_ruin",
-    [15] = "map_hell",
-    [16] = "map_birth",
+    [15] = "map_birth", [16] = "map_birth", -- Chamber of Birth, swords half and Skanda half
     [17] = "map_dimension",
-    [19] = "map_time"
+    [19] = "map_time",
+    [23] = "map_hell", [24] = "map_hell" -- Hell Temple
 }
