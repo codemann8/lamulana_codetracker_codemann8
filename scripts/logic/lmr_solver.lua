@@ -35,6 +35,7 @@ LMR.ID = ID
 -- ---------------------------------------------------------------- graph ---
 local nclauses = #D.clauses
 local ctarget, cneed, cneg = {}, {}, {}
+local creq = {}            -- clause index -> positive requirement node ids
 local watch = {}           -- node id -> list of clause indices
 local zero_clauses = {}    -- clauses with no positive requirement
 for ci = 1, nclauses do
@@ -54,6 +55,9 @@ for ci = 1, nclauses do
         end
     end
     cneed[ci] = need
+    local reqs = {}
+    for k = 2, #c do if c[k] > 0 then reqs[#reqs + 1] = c[k] end end
+    creq[ci] = reqs
     if need == 0 then zero_clauses[#zero_clauses + 1] = ci end
 end
 
@@ -152,6 +156,164 @@ local function seal_object(code)
     return o or nil
 end
 
+-- Ruin door shuffle: pair doors by the capture icon the player set on each
+-- ruin door location (locations/doors.json, section "Ruin Door").
+-- Each entry: location name, the door node opened from that side, and the
+-- vanilla door on the other side of the same wall (the door you come out of
+-- when you enter from that side in vanilla).
+local RUIN_DOORS = {
+    { "Surface To Goddess Door",      "Door: F5", "Door: B5" },
+    { "Goddess To Surface Door",      "Door: B5", "Door: F5" },
+    { "Guidance To Illusion Door",    "Door: F1", "Door: B1" },
+    { "Illusion To Guidance Door",    "Door: B1", "Door: F1" },
+    { "Mausoleum To Graveyard Door",  "Door: F2", "Door: B2" },
+    { "Graveyard To Mausoleum Door",  "Door: B2", "Door: F2" },
+    { "Sun To Moonlight Door",        "Door: F3", "Door: B3" },
+    { "Moonlight To Sun Door",        "Door: B3", "Door: F3" },
+    { "Inferno To Ruin Lava Door",    "Door: F4", "Door: B4" },
+    { "Ruin To Inferno Viy Door",     "Door: B4", "Door: F4" },
+    { "Extinction To Birth Door",     "Door: F6", "Door: B6" },
+    { "Birth To Extinction Door",     "Door: B6", "Door: F6" },
+    { "Inferno To Ruin Pyramid Door", "Door: F7", "Door: B7" },
+    { "Ruin To Inferno Spikes Door",  "Door: B7", "Door: F7" },
+    { "Dimension To Endless Door",    "Door: B8", "Door: F8" },
+    { "Dimension To Endless Warp",    "Door: F8", "Door: B8" },
+    { "Extinction To Time Door",      "Door: F9", "Door: B9" },
+    { "Time To Extinction Door",      "Door: B9", "Door: F9" },
+}
+LMR.RUIN_DOORS = RUIN_DOORS
+
+-- door node id -> { partner = vanilla door on the other side, exit = "Exit: Door X", partner_exit = ... }
+-- exit node id -> same record (exit doors are paired the same way)
+local RUIN_DOOR_OF = {}
+local RUIN_DOOR_INDEX = {}   -- door node id -> index in RUIN_DOORS
+for i, d in ipairs(RUIN_DOORS) do
+    local door, partner = ID[d[2]], ID[d[3]]
+    local exit_door = ID["Exit: Door " .. d[2]:sub(7)]
+    local partner_exit = ID["Exit: Door " .. d[3]:sub(7)]
+    if door and partner then
+        local rec = { partner = partner, exit = exit_door, partner_exit = partner_exit }
+        RUIN_DOOR_OF[door] = rec
+        RUIN_DOOR_INDEX[door] = i
+        if exit_door then
+            RUIN_DOOR_OF[exit_door] = rec
+            RUIN_DOOR_INDEX[exit_door] = i
+        end
+    end
+end
+
+-- door node <-> its "Exit: Door" node
+local RUIN_DOOR_COMPANION = {}
+local ENDLESS_EXIT_DOOR = ID["Exit: Door F8"]
+for _, d in ipairs(RUIN_DOORS) do
+    local door = ID[d[2]]
+    local exit_door = ID["Exit: Door " .. d[2]:sub(7)]
+    if door and exit_door then
+        RUIN_DOOR_COMPANION[door] = exit_door
+        RUIN_DOOR_COMPANION[exit_door] = door
+    end
+end
+
+-- Ruin door shuffle: vanilla lock requirements on door clauses (guardian
+-- boss + Bronze Mirror, or the Key Fairy lock) are replaced by the lock of
+-- the captured icon: 1-7 = that guardian + Bronze Mirror, Fairy = Key Fairy
+-- access at the door, A/B = no lock.  Uncaptured doors have no vanilla lock.
+local RUIN_BOSS_EVENT = {
+    [1] = ID["Event: Amphisbaena Defeated"],
+    [2] = ID["Event: Sakit Defeated"],
+    [3] = ID["Event: Ellmac Defeated"],
+    [4] = ID["Event: Bahamut Defeated"],
+    [5] = ID["Event: Viy Defeated"],
+    [6] = ID["Event: Palenque Defeated"],
+    [7] = ID["Event: Baphomet Defeated"],
+}
+local BRONZE_MIRROR = ID["Bronze Mirror"]
+local RUIN_VANILLA_LOCK = {}   -- node id -> true for vanilla door locks
+for _, id in pairs(RUIN_BOSS_EVENT) do RUIN_VANILLA_LOCK[id] = true end
+if ID["Fairy: Chamber of Extinction [Main]"] then
+    RUIN_VANILLA_LOCK[ID["Fairy: Chamber of Extinction [Main]"]] = true
+end
+
+-- Fairy Door (F): Key Fairy access (fairies unlocked + miracle.exe/mekuri.exe)
+-- and Isis' Pendant, as the randomizer's "Fairy: <door room>" requirement,
+-- without that node's warp/position requirements (the door's room is already
+-- required by the door clause itself).
+local RUIN_FAIRY = {}   -- door/exit-door node id -> list of requirement node ids
+do
+    local reqs = {}
+    if ID["State: Key Fairy Access"] then reqs[#reqs + 1] = ID["State: Key Fairy Access"] end
+    if ID["Isis' Pendant"] then reqs[#reqs + 1] = ID["Isis' Pendant"] end
+    for _, d in ipairs(RUIN_DOORS) do
+        local door = ID[d[2]]
+        local exit_door = ID["Exit: Door " .. d[2]:sub(7)]
+        if door then RUIN_FAIRY[door] = reqs end
+        if exit_door then RUIN_FAIRY[exit_door] = reqs end
+    end
+end
+
+-- Clauses that fire a ruin door, with their vanilla guardian/fairy lock
+-- requirements and the number of requirements kept under shuffle.  Every
+-- ruin door also needs the Bronze Mirror under shuffle: clauses that do not
+-- list it (Dimension/Endless B8, Endless F8, Extinction/Time F9/B9) get it
+-- added (needs_mirror).
+local RUIN_DOOR_CLAUSES = {}   -- list of {ci, t, others = n, needs_mirror = bool}
+local RUIN_MIRROR_ADDED = {}  -- clause index -> true if the mirror was added
+for ci = 1, nclauses do
+    local t = ctarget[ci]
+    if IS_DOOR[t] and RUIN_DOOR_INDEX[t] then
+        local others, has_mirror = 0, false
+        for _, r in ipairs(creq[ci]) do
+            if not RUIN_VANILLA_LOCK[r] then others = others + 1 end
+            if r == BRONZE_MIRROR then has_mirror = true end
+        end
+        local needs_mirror = BRONZE_MIRROR ~= nil and not has_mirror
+        if needs_mirror then others = others + 1 end
+        RUIN_DOOR_CLAUSES[#RUIN_DOOR_CLAUSES + 1] =
+            { ci = ci, t = t, others = others, needs_mirror = needs_mirror }
+        if needs_mirror then
+            RUIN_MIRROR_ADDED[ci] = true
+            local w = watch[BRONZE_MIRROR]
+            if not w then w = {}; watch[BRONZE_MIRROR] = w end
+            w[#w + 1] = ci
+        end
+    end
+end
+
+-- Capture icon name -> pairing key.  "Door N" and "Door Symbol N" share a
+-- key; "Door A", "Door B" and "Fairy Door" each pair with the same icon.
+local function ruin_door_key(name)
+    if type(name) ~= "string" then return nil end
+    local n = name:match("^Door (%d+)$") or name:match("^Door Symbol (%d+)$")
+    if n then return "num:" .. tostring(tonumber(n)) end
+    if name == "Door A" then return "A" end
+    if name == "Door B" then return "B" end
+    if name == "Fairy Door" or name == "Door F" then return "F" end
+    return nil
+end
+LMR.ruin_door_key = ruin_door_key
+
+-- Name of the item captured on a ruin door's "Ruin Door" section, or nil.
+local function ruin_door_capture(location_name)
+    local ok, name = pcall(function()
+        local sec = Tracker:FindObjectForCode("@" .. location_name .. "/Ruin Door")
+        if not sec then return nil end
+        local item = sec.CapturedItem
+        if not item then return nil end
+        return item.Name
+    end)
+    if ok then return name end
+    return nil
+end
+
+-- Pairing keys of all 18 ruin doors, in RUIN_DOORS order (false = none).
+local function ruin_door_keys()
+    local keys = {}
+    for i, d in ipairs(RUIN_DOORS) do
+        keys[i] = ruin_door_key(ruin_door_capture(d[1])) or false
+    end
+    return keys
+end
+
 local function fingerprint()
     local parts = {}
     for i, c in ipairs(FINGERPRINT_CODES) do parts[i] = count(c) end
@@ -159,6 +321,12 @@ local function fingerprint()
         local o = s[3] ~= "" and seal_object(s[3])
         if o then
             parts[#parts + 1] = (o:getProperty("cleared") or 0) .. ":" .. (o:getState() or 0)
+        end
+    end
+    -- ruin door shuffle: the capture icons decide which doors are paired
+    if has("door_shuffle_on") then
+        for _, k in ipairs(ruin_door_keys()) do
+            parts[#parts + 1] = k or "-"
         end
     end
     return table.concat(parts, ",")
@@ -191,6 +359,66 @@ function LMR.solve(env)
 
     local gate_shuffle = has("gate_shuffle_on")
     local door_shuffle = has("door_shuffle_on")
+    -- ruin door shuffle: door/exit-door node id -> node whose outgoing
+    -- (arrival) clauses apply when that door is passed.  Entering door X
+    -- paired with door Y brings you out of Y, i.e. the arrival clauses of
+    -- Y's vanilla opposite door.  Only keys captured on exactly 2 doors link.
+    local ruin_links = {}
+    if door_shuffle then
+        local keys = ruin_door_keys()
+        local by_key = {}
+        for i, k in ipairs(keys) do
+            if k then
+                local g = by_key[k]
+                if not g then g = {}; by_key[k] = g end
+                g[#g + 1] = i
+            end
+        end
+        for _, g in pairs(by_key) do
+            if #g == 2 then
+                local a, b = RUIN_DOORS[g[1]], RUIN_DOORS[g[2]]
+                local da, db = ID[a[2]], ID[b[2]]
+                local ra, rb = RUIN_DOOR_OF[da], RUIN_DOOR_OF[db]
+                if ra and rb then
+                    -- entering a -> out of b -> arrival clauses of b's vanilla opposite
+                    ruin_links[da] = rb.partner
+                    -- entering b -> out of a -> arrival clauses of a's vanilla opposite
+                    ruin_links[db] = ra.partner
+                    if ra.exit and rb.partner_exit then ruin_links[ra.exit] = rb.partner_exit end
+                    if rb.exit and ra.partner_exit then ruin_links[rb.exit] = ra.partner_exit end
+                end
+            end
+        end
+    end
+    LMR.ruin_links = ruin_links
+    -- lock of each ruin door (location and exit node) from its captured icon
+    local ruin_lock = {}      -- door node id -> {ids} that must be reached to pass
+    local ruin_pending = {}   -- door node id -> clause index waiting on its lock
+    local ruin_clause = {}    -- clause index -> door clause record (shuffle only)
+    if door_shuffle then
+        for _, dc in ipairs(RUIN_DOOR_CLAUSES) do
+            ruin_clause[dc.ci] = dc
+            remaining[dc.ci] = dc.others
+        end
+    end
+    if door_shuffle then
+        local keys = ruin_door_keys()
+        for i, d in ipairs(RUIN_DOORS) do
+            local k = keys[i]
+            local lock = {}
+            local n = type(k) == "string" and tonumber(k:match("^num:(%d+)$"))
+            if n and RUIN_BOSS_EVENT[n] then
+                lock[1] = RUIN_BOSS_EVENT[n]
+                if BRONZE_MIRROR then lock[2] = BRONZE_MIRROR end
+            elseif k == "F" then
+                for _, r in ipairs(RUIN_FAIRY[ID[d[2]]] or {}) do lock[#lock + 1] = r end
+            end
+            local door = ID[d[2]]
+            local exit_door = ID["Exit: Door " .. d[2]:sub(7)]
+            if door then ruin_lock[door] = lock end
+            if exit_door then ruin_lock[exit_door] = lock end
+        end
+    end
     local pairs_map = (not gate_shuffle) and D.vanilla_pairs or {}
 
     -- starting nodes (Main.getStartingNodes)
@@ -332,12 +560,46 @@ function LMR.solve(env)
             mark_name("Bosses Defeated: " .. bosses_defeated)
         end
     end
+    local function ruin_lock_ok(t)
+        local lock = ruin_lock[t]
+        if not lock then return true end
+        for _, r in ipairs(lock) do
+            if not reached[r] then return false end
+        end
+        return true
+    end
     local function fire(ci)
         local t = ctarget[ci]
         fired[t] = true
+        if door_shuffle and t == ENDLESS_EXIT_DOOR and ID["Door: F8"] then
+            -- the Endless Corridor [1F] pin reads "Door: F8", which has no
+            -- clause of its own; it is reachable exactly when "Exit: Door F8" is.
+            fired[ID["Door: F8"]] = true
+        end
         if door_shuffle and IS_DOOR[t] then
+            if not ruin_lock_ok(t) then
+                -- reachable, but the captured icon's lock is still closed
+                ruin_pending[t] = ci
+                return
+            end
             -- shuffled backside doors: the vanilla pairing in the requirement
-            -- files is wrong, so doors never lead anywhere in logic.
+            -- files is wrong.  Follow the pairing the player captured instead;
+            -- unpaired doors never lead anywhere in logic.
+            local dest = ruin_links[t]
+            if dest then
+                mark(dest)
+                -- also mark the matching location/exit door node, so both the
+                -- location graph and the exit graph see the arrival (e.g. the
+                -- Endless side door only ever fires as "Exit: Door F8").
+                -- The Endless Corridor [1F] door only exists in the exit graph
+                -- ("Exit: Door F8"; "Door: F8" never fires), so an arrival
+                -- from that side must also mark the location-graph door node.
+                local other = RUIN_DOOR_COMPANION[dest]
+                if other and t == ENDLESS_EXIT_DOOR and dest ~= ENDLESS_EXIT_DOOR then
+                    mark(other)
+                end
+
+            end
             return
         end
         if IS_TRANSITION[t] and not reached[t] then
@@ -359,6 +621,21 @@ function LMR.solve(env)
     for _, ci in ipairs(zero_clauses) do
         if not blocked(ci) then fire(ci) end
     end
+    -- ruin door shuffle: door clauses ignore their vanilla guardian/mirror/
+    -- fairy locks; a door fires once its room-side requirements are met.
+    if door_shuffle then
+        for _, dc in ipairs(RUIN_DOOR_CLAUSES) do
+            local ci = dc.ci
+            if not fired[dc.t] then
+                local met = 0
+                for _, r in ipairs(creq[ci]) do
+                    if reached[r] and not RUIN_VANILLA_LOCK[r] then met = met + 1 end
+                end
+                if dc.needs_mirror and reached[BRONZE_MIRROR] then met = met + 1 end
+                if met >= dc.others and not blocked(ci) then fire(ci) end
+            end
+        end
+    end
     while qh <= #queue do
         local id = queue[qh]; qh = qh + 1
         on_reach(id)
@@ -366,9 +643,71 @@ function LMR.solve(env)
         if w then
             for k = 1, #w do
                 local ci = w[k]
-                local r = remaining[ci] - 1
-                remaining[ci] = r
-                if r == 0 and not blocked(ci) then fire(ci) end
+                local dc = ruin_clause[ci]
+                if dc and dc.needs_mirror and id == BRONZE_MIRROR then
+                    local r = remaining[ci] - 1
+                    remaining[ci] = r
+                    if r == 0 and not blocked(ci) then fire(ci) end
+                elseif not (dc and RUIN_VANILLA_LOCK[id]) and (door_shuffle or id ~= BRONZE_MIRROR or not RUIN_MIRROR_ADDED[ci]) then
+                    local r = remaining[ci] - 1
+                    remaining[ci] = r
+                    if r == 0 and not blocked(ci) then fire(ci) end
+                end
+            end
+        end
+    end
+    -- doors that were reachable but locked: open them if their lock's
+    -- requirements were reached later in the solve.
+    if door_shuffle then
+        local opened = true
+        while opened do
+            opened = false
+            for t, ci in pairs(ruin_pending) do
+                if ruin_lock_ok(t) then
+                    ruin_pending[t] = nil
+                    opened = true
+                    local dest = ruin_links[t]
+                    if dest then
+                        mark(dest)
+                        local other = RUIN_DOOR_COMPANION[dest]
+                        if other and t == ENDLESS_EXIT_DOOR and dest ~= ENDLESS_EXIT_DOOR then
+                            mark(other)
+                        end
+                    end
+                end
+            end
+            while qh <= #queue do
+                local id = queue[qh]; qh = qh + 1
+                on_reach(id)
+                local w = watch[id]
+                if w then
+                    for k = 1, #w do
+                        local ci = w[k]
+                        local dc = ruin_clause[ci]
+                        if dc and dc.needs_mirror and id == BRONZE_MIRROR then
+                            local r = remaining[ci] - 1
+                            remaining[ci] = r
+                            if r == 0 and not blocked(ci) then fire(ci) end
+                        elseif not (dc and RUIN_VANILLA_LOCK[id]) and (door_shuffle or id ~= BRONZE_MIRROR or not RUIN_MIRROR_ADDED[ci]) then
+                            local r = remaining[ci] - 1
+                            remaining[ci] = r
+                            if r == 0 and not blocked(ci) then fire(ci) end
+                        end
+                    end
+                end
+            end
+            if door_shuffle then
+                for _, dc in ipairs(RUIN_DOOR_CLAUSES) do
+                    local ci = dc.ci
+                    if not fired[dc.t] then
+                        local met = 0
+                        for _, r in ipairs(creq[ci]) do
+                            if reached[r] and not RUIN_VANILLA_LOCK[r] then met = met + 1 end
+                        end
+                        if dc.needs_mirror and reached[BRONZE_MIRROR] then met = met + 1 end
+                        if met >= dc.others and not blocked(ci) then fire(ci) end
+                    end
+                end
             end
         end
     end

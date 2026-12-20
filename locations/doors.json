@@ -663,5 +663,44 @@
 				"item_count": 1
 			}
 		]
+	},
+	{
+		"name": "Dimension To Endless Warp",
+		"parent": "Endless Main",
+		"chest_unopened_img": "images/objects/ruindoor.png",
+		"chest_opened_img": "images/objects/ruindoor.png",
+		"map_locations": [
+			{
+				"map": "endless_corridor",
+				"x": 2345,
+				"y": 235,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1297,
+				"y": 1630,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Ruin Door",
+				"access_rules": ["$lmr|d_endless_to_dimension_door"],
+				"visibility_rules": [
+					"door_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_ruindoor_grid",
+				"hosted_item": "reg_endless_main",
+				"item_count": 1
+			}
+		]
 	}
 ]

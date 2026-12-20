@@ -3983,6 +3983,7 @@ LMR_DATA.sections = {
   ["d_ruin_to_inferno_spikes_door"]={"door", 170},
   ["d_birth_to_extinction_door"]={"door", 219},
   ["d_dimension_to_endless_door"]={"door", 282},
+  ["d_endless_to_dimension_door"]={"door", 303},
   ["e_modro_s_shop"]={"node", 898},
   ["e_nebur_s_shop"]={"node", 896},
   ["e_sidro_s_shop"]={"node", 897},
