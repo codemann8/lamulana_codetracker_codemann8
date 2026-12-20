@@ -52,6 +52,12 @@
       "address": "0x2E1820",
       "offsets": [0],
       "size": 510
+    },
+    {
+      "name": "tablets-1661",
+      "address": "0x2D771C",
+      "offsets": [0],
+      "size": 128
     }
   ]
 }

@@ -154,7 +154,14 @@
 --   The three language tablets are not chest rows. Ruin writes 0x529
 --   and Birth writes 0x531 when that tablet is scanned. The Shrine
 --   tablet on the front field writes nothing; the back field writes
---   0x4e2. Flag 0x2e5 counts each tablet once, and 0x2ea is set on
+--   0x4e2. Those are the tablets' glow flags, and a glow flag can be 1
+--   without that tablet having been counted. What stops a tablet from
+--   being counted twice is a separate list: the game keeps the text
+--   block numbers of the language tablets already counted in a heap
+--   block, and the pointer to it is at module+0x2D771C on 1.6.6.1.
+--   The list holds 239 for Shrine, 333 for Ruin (Sky Fish), and 353
+--   for Birth. On 1.6.6.1 the tablets follow that list. Other versions
+--   use the glow flags. Flag 0x2e5 counts each tablet once, and 0x2ea is set on
 --   the third. Automatic translations writes the count to 3 and
 --   0x2ea to 1, which marks all three. The Ruin medicine statue
 --   writes 0x34f when it hands over the medicine.
@@ -961,6 +968,7 @@ local watch = {
     "words-1661",
     "bytes-1552",
     "words-1552",
+    "tablets-1661",
 }
 
 -- A sized memory.json value is an object with Get. A missing read is the
@@ -1010,6 +1018,37 @@ local function readNamed(raw, name)
         return value
     end
     return 0
+end
+
+-- Copies the language-tablet list into track.tabletList, a list of 32
+-- block numbers. Only a version whose layout names the list reads it.
+-- A read that fails (the pointer is null before a save is loaded, or the
+-- range is not readable) leaves the last list in place. track.tabletList
+-- stays nil until the first good read, and applyTablets then uses the
+-- glow flags.
+local function noteTabletList(raw)
+    local layout = track.layout
+    if layout == nil or layout.tabletsName == nil then
+        track.tabletList = nil
+        return
+    end
+    local range = raw:ReadVariable(layout.tabletsName)
+    if type(range) == "number" or range == nil then
+        return
+    end
+    local ids = {}
+    for slot = 0, 31 do
+        local at = slot * 4
+        local b0 = rangeByte(range, at)
+        local b1 = rangeByte(range, at + 1)
+        local b2 = rangeByte(range, at + 2)
+        local b3 = rangeByte(range, at + 3)
+        if b0 == nil or b1 == nil or b2 == nil or b3 == nil then
+            return
+        end
+        ids[slot + 1] = b0 + b1 * 256 + b2 * 65536 + b3 * 16777216
+    end
+    track.tabletList = ids
 end
 
 local function blobsReady(raw)
@@ -1082,6 +1121,7 @@ ScriptHost:AddVariableWatch("lamulana", watch, function(store, changed)
         if not track.locationWatchArmed and registerLocationWatch ~= nil then
             registerLocationWatch()
         end
+        noteTabletList(store)
         if track.layout == nil then
             -- Seed files do not need a memory layout. A Mac or Linux build
             -- has a directory and no Windows FileVersion.
@@ -1187,6 +1227,9 @@ local LAYOUTS = {
         bytesName = "bytes-1661",
         wordsName = "words-1661",
         field = 0x9B6D7E,
+        -- memory.json range: the pointer at module+0x2D771C, then the
+        -- 32 block numbers (uint32) of the language tablets counted.
+        tabletsName = "tablets-1661",
     },
     ["1.6.6.2"] = {
         bytes = 0x2E1E48,
@@ -1727,9 +1770,18 @@ end
 
 -- Language tablets. See the note at the top of this file. A count of
 -- 3, or the learned flag, means every tablet is done. That is either
--- the third scan or the automatic-translations skip. A count that the
--- Ruin and Birth flags do not account for is the Shrine tablet, which
--- does not write a flag when it is scanned on the front field.
+-- the third scan or the automatic-translations skip.
+--
+-- On 1.6.6.1 each tablet is marked when its block number is in the
+-- list the game keeps of counted language tablets: 333 Sky Fish (Ruin),
+-- 353 Birth, 239 Shrine. The item watch copies that list into
+-- track.tabletList, and it also runs this pass, so a tablet is marked
+-- when the list changes even if no flag byte changes.
+--
+-- Without that list (another version, or no good read yet) the glow
+-- flags are used. A count that the Ruin and Birth flags do not account
+-- for is then taken as the Shrine tablet, which does not write a flag
+-- when it is scanned on the front field.
 local function applyTablets(segment, useSnap)
     local function scanned(flag)
         if readFlag(segment, flag) >= 1 then
@@ -1737,23 +1789,42 @@ local function applyTablets(segment, useSnap)
         end
         return 0
     end
-    local ruin = scanned(0x529)
-    local birth = scanned(0x531)
-    local shrineFlag = scanned(0x4e2)
     local count = readFlag(segment, 0x2e5)
     local learned = scanned(0x2ea)
     local all = false
     if learned == 1 or count >= 3 then
         all = true
     end
-    local unexplained = count - ruin - birth - shrineFlag
-    if unexplained < 0 then
-        unexplained = 0
+    local ruin, birth, shrine
+    local layout = track.layout
+    local list = track.tabletList
+    if layout ~= nil and layout.tabletsName ~= nil and type(list) == "table" then
+        ruin, birth, shrine = false, false, false
+        for _, id in ipairs(list) do
+            if id == 333 then
+                ruin = true
+            elseif id == 353 then
+                birth = true
+            elseif id == 239 then
+                shrine = true
+            end
+        end
+    else
+        local ruinGlow = scanned(0x529)
+        local birthGlow = scanned(0x531)
+        local shrineFlag = scanned(0x4e2)
+        local unexplained = count - ruinGlow - birthGlow - shrineFlag
+        if unexplained < 0 then
+            unexplained = 0
+        end
+        ruin = ruinGlow == 1
+        birth = birthGlow == 1
+        shrine = shrineFlag == 1 or unexplained > 0
     end
     local rows = {
-        { code = "@Sky Fish Knowledge/Tablet", on = all or ruin == 1 },
-        { code = "@Birth Knowledge/Tablet", on = all or birth == 1 },
-        { code = "@Shrine Knowledge/Tablet", on = all or shrineFlag == 1 or unexplained > 0 },
+        { code = "@Sky Fish Knowledge/Tablet", on = all or ruin },
+        { code = "@Birth Knowledge/Tablet", on = all or birth },
+        { code = "@Shrine Knowledge/Tablet", on = all or shrine },
     }
     for _, row in ipairs(rows) do
         local clears = 0
