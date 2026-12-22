@@ -18,6 +18,10 @@ function loadModes()
     }
 end
 
+function loadLayoutToggle()
+    INSTANCE.LAYOUT_TOGGLE = LayoutToggle()
+end
+
 function loadStartLocations()
     StartLocation("Reset Starting Location", "random")
     StartLocation("Start At Surface", "surface")
@@ -92,7 +96,7 @@ function loadGrailTablets()
 end
 
 function initialize()
-    if Tracker.ActiveVariantUID == "standard" or Tracker.ActiveVariantUID == "dashboard" then
+    if Tracker.ActiveVariantUID == "standard" then
         initMissingSections()
         CACHE.CaptureBadges = {}
     end
@@ -129,7 +133,7 @@ function initMissingSections()
 end
 
 function updateLayout(setting)
-    if Tracker.ActiveVariantUID == "standard" or Tracker.ActiveVariantUID == "dashboard" then
+    if Tracker.ActiveVariantUID == "standard" then
         if CONFIG.PREFERENCE_ENABLE_DEBUG_LOGGING then
             print("Updating layout")
         end

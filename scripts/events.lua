@@ -29,4 +29,10 @@ function tracker_on_pack_ready()
     if CONFIG.PREFERENCE_ENABLE_DEBUG_LOGGING then
         print("Package ready at: " .. os.clock() - STATUS.START_CLOCK)
     end
+    -- The toggle is created before layouts/tracker.json loads, so that first
+    -- write cannot find the layout references. Apply the saved choice once
+    -- the pack is ready. A click after that applies itself.
+    if INSTANCE.LAYOUT_TOGGLE ~= nil then
+        INSTANCE.LAYOUT_TOGGLE:applyLayout()
+    end
 end

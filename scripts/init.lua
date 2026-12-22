@@ -12,6 +12,7 @@ CONFIG = {}
 -- Custom Classes
 ScriptHost:LoadScript("scripts/sdk/base/class.lua")
 ScriptHost:LoadScript("scripts/sdk/base/custom_item.lua")
+ScriptHost:LoadScript("scripts/sdk/actionitem.lua")
 ScriptHost:LoadScript("scripts/sdk/surrogateitem.lua")
 ScriptHost:LoadScript("scripts/modes/gateshuffle.lua")
 ScriptHost:LoadScript("scripts/modes/doorshuffle.lua")
@@ -19,6 +20,7 @@ ScriptHost:LoadScript("scripts/modes/entranceshuffle.lua")
 ScriptHost:LoadScript("scripts/custom/seallocation.lua")
 ScriptHost:LoadScript("scripts/custom/grailtablet.lua")
 ScriptHost:LoadScript("scripts/custom/startlocation.lua")
+ScriptHost:LoadScript("scripts/custom/layouttoggle.lua")
 
 -- Essentials
 ScriptHost:LoadScript("scripts/static.lua")
@@ -30,6 +32,7 @@ loadModes()
 loadSealLocations()
 loadGrailTablets()
 loadStartLocations()
+loadLayoutToggle()
 
 -- Layouts
 Tracker:AddLayouts("layouts/layout_custom.json")

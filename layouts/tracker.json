@@ -1,5 +1,6 @@
 {
-	"tracker_horizontal": {
+
+	"tracker_default_horizontal": {
 		"type": "container",
 		"background": "#877373",
 		"content": {
@@ -76,7 +77,7 @@
 			]
 		}
 	},
-	"tracker_vertical": {
+	"tracker_default_vertical": {
 		"type": "container",
 		"background": "#877373",
 		"content": {
@@ -151,5 +152,338 @@
 				}
 			]
 		}
+	},
+	"dashboard_mode_grid": {
+		"type": "itemgrid",
+		"h_alignment": "center",
+		"v_alignment": "top",
+		"item_margin": "1,1",
+		"item_size": 40,
+		"rows": [
+			[
+				"gate_shuffle_small"
+			],
+			[
+				"door_shuffle_small"
+			],
+			[
+				"entrance_shuffle_small"
+			]
+		]
+	},
+	"field_tabs": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "(Current)",
+				"content": {
+					"type": "layout",
+					"key": "map_current"
+				}
+			},
+			{
+				"title": "Surface",
+				"content": {
+					"type": "layout",
+					"key": "map_surface"
+				}
+			},
+			{
+				"title": "Gate of Guidance",
+				"content": {
+					"type": "layout",
+					"key": "map_guidance"
+				}
+			},
+			{
+				"title": "Mausoleum of the Giants",
+				"content": {
+					"type": "layout",
+					"key": "map_mausoleum"
+				}
+			},
+			{
+				"title": "Temple of Sun",
+				"content": {
+					"type": "layout",
+					"key": "map_sun"
+				}
+			},
+			{
+				"title": "Spring in the Sky",
+				"content": {
+					"type": "layout",
+					"key": "map_sky"
+				}
+			},
+			{
+				"title": "Inferno Cavern",
+				"content": {
+					"type": "layout",
+					"key": "map_inferno"
+				}
+			},
+			{
+				"title": "Chamber of Extinction",
+				"content": {
+					"type": "layout",
+					"key": "map_extinction"
+				}
+			},
+			{
+				"title": "Twin Labyrinths",
+				"content": {
+					"type": "layout",
+					"key": "map_twin"
+				}
+			},
+			{
+				"title": "Endless Corridor",
+				"content": {
+					"type": "layout",
+					"key": "map_endless"
+				}
+			},
+			{
+				"title": "Gate of Time",
+				"content": {
+					"type": "layout",
+					"key": "map_time"
+				}
+			},
+			{
+				"title": "Gate of Illusion",
+				"content": {
+					"type": "layout",
+					"key": "map_illusion"
+				}
+			},
+			{
+				"title": "Graveyard of the Giants",
+				"content": {
+					"type": "layout",
+					"key": "map_graveyard"
+				}
+			},
+			{
+				"title": "Temple of Moonlight",
+				"content": {
+					"type": "layout",
+					"key": "map_moonlight"
+				}
+			},
+			{
+				"title": "Tower of the Goddess",
+				"content": {
+					"type": "layout",
+					"key": "map_goddess"
+				}
+			},
+			{
+				"title": "Tower of Ruin",
+				"content": {
+					"type": "layout",
+					"key": "map_ruin"
+				}
+			},
+			{
+				"title": "Chamber of Birth",
+				"content": {
+					"type": "layout",
+					"key": "map_birth"
+				}
+			},
+			{
+				"title": "Dimensional Corridor",
+				"content": {
+					"type": "layout",
+					"key": "map_dimension"
+				}
+			},
+			{
+				"title": "Shrine of the Mother",
+				"content": {
+					"type": "layout",
+					"key": "map_mother"
+				}
+			},
+			{
+				"title": "Hell Temple",
+				"content": {
+					"type": "layout",
+					"key": "map_hell"
+				}
+			}
+		]
+	},
+	"tracker_dashboard_horizontal": {
+		"type": "container",
+		"background": "#877373",
+		"content": {
+			"type": "dock",
+			"dropshadow": true,
+			"content": [
+				{
+					"type": "dock",
+					"dock": "left",
+					"content": [
+						{
+							"type": "dock",
+							"dock": "top",
+							"content": [
+								{
+									"type": "group",
+									"header": "Items",
+									"dock": "left",
+									"margin": "0,0,3,0",
+									"content": {
+										"type": "layout",
+										"key": "shared_item_grid"
+									}
+								},
+								{
+									"type": "group",
+									"header": "Modes",
+									"dock": "left",
+									"margin": "0,0,3,0",
+									"header_content": {
+										"type": "button_popup",
+										"style": "settings",
+										"popup_background": "#55212121",
+										"layout": "shared_settings" // settings.json
+									},
+									"content": {
+										"type": "layout",
+										"key": "dashboard_mode_grid"
+									}
+								},
+								{
+									"type": "group",
+									"header": "Pinned Locations",
+									"content": {
+										"type": "recentpins",
+										"style": "wrap",
+										"scale": 0.85,
+										"h_alignment": "left",
+										"v_alignment": "stretch",
+										"orientation": "horizontal",
+										"compact": true
+									}
+								}
+							]
+						},
+						{
+							"type": "container",
+							"background": "#66212121",
+							"content": {
+								"type": "layout",
+								"key": "map_world"
+							}
+						}
+					]
+				},
+				{
+					"type": "container",
+					"background": "#66212121",
+					"margin": "3,0,0,0",
+					"content": {
+						"type": "layout",
+						"key": "field_tabs"
+					}
+				}
+			]
+		}
+	},
+	"tracker_dashboard_vertical": {
+		"type": "container",
+		"background": "#877373",
+		"content": {
+			"type": "dock",
+			"dropshadow": true,
+			"content": [
+				{
+					"type": "dock",
+					"dock": "left",
+					"content": [
+						{
+							"type": "dock",
+							"v_alignment": "stretch",
+							"margin": "0,0,3,0",
+							"content": [
+								{
+									"type": "group",
+									"header": "Items",
+									"dock": "top",
+									"content": {
+										"type": "layout",
+										"key": "shared_item_grid"
+									}
+								},
+								{
+									"type": "group",
+									"header": "Modes",
+									"header_content": {
+										"type": "button_popup",
+										"style": "settings",
+										"popup_background": "#55212121",
+										"layout": "shared_settings" // settings.json
+									},
+									"dock": "top",
+									"content": {
+										"type": "layout",
+										"key": "shared_mode_grid"
+									}
+								},
+								{
+									"type": "group",
+									"header": "Pinned Locations",
+									"max_width": 276,
+									"content": {
+										"type": "recentpins",
+										"style": "wrap",
+										"scale": 0.85,
+										"h_alignment": "left",
+										"v_alignment": "stretch",
+										"orientation": "horizontal",
+										"compact": true
+									}
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "dock",
+					"content": [
+						{
+							"type": "container",
+							"background": "#66212121",
+							"dock": "bottom",
+							"content": {
+								"type": "layout",
+								"key": "map_world"
+							}
+						},
+						{
+							"type": "container",
+							"background": "#66212121",
+							"margin": "0,0,0,3",
+							"content": {
+								"type": "layout",
+								"key": "field_tabs"
+							}
+						}
+					]
+				}
+			]
+		}
+	},
+	"tracker_horizontal": {
+		"type": "layout",
+		"key": "tracker_default_horizontal"
+	},
+	"tracker_vertical": {
+		"type": "layout",
+		"key": "tracker_default_vertical"
 	}
 }

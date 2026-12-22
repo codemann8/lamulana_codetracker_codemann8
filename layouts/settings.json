@@ -283,6 +283,27 @@
             }
         ]
     },
+    "settings_layout": {
+        "type": "array",
+        "orientation": "vertical",
+        "v_alignment": "top",
+        "margin": "10,2,10,2",
+        "content": [
+            {
+                "type": "text",
+                "h_alignment": "left",
+                "margin": "0,0,0,2",
+                "text": "Layout:"
+            },
+            {
+                "type": "item",
+                "item": "layout_toggle",
+                "h_alignment": "left",
+                "width": 90,
+                "height": 30
+            }
+        ]
+    },
     "shared_settings": {
         "type": "container",
         "background": "#60303030",
@@ -334,6 +355,10 @@
                                 "start_random_item"
                             ]
                         ]
+                    },
+                    {
+                        "type": "layout",
+                        "key": "settings_layout"
                     }
                 ]
             }
@@ -359,6 +384,10 @@
                     {
                         "type": "layout",
                         "key": "settings_glitches"
+                    },
+                    {
+                        "type": "layout",
+                        "key": "settings_layout"
                     }
                 ]
             }
