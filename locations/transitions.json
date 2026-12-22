@@ -918,7 +918,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_extinction_to_inferno_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -1078,7 +1078,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_twin_to_mother_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -1118,7 +1118,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_twin_to_dimension_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -1201,7 +1201,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_endless_to_endless_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -1242,7 +1242,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_endless_to_mother_east_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -1282,7 +1282,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_endless_to_mother_top_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -1322,7 +1322,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_time_to_goddess_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -1530,7 +1530,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_illusion_to_goddess_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -2010,7 +2010,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_goddess_to_illusion_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -2453,7 +2453,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_dimension_to_twin_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -2493,7 +2493,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_mother_to_endless_bottom_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -2575,7 +2575,7 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_mother_to_endless_middle_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
@@ -2615,13 +2615,93 @@
 				"name": "Transition",
 				"access_rules": ["$lmr|g_mother_to_twin_gate"],
 				"visibility_rules": [
-					"gate_shuffle_on"
+					"gate_shuffle_all"
 				],
 				"capture_item": true,
 				"capture_badge_offset": "0, 0",
 				"clear_on_capture": true,
 				"capture_item_layout": "capture_transition_down_grid",
 				"hosted_item": "tran_shrine_d3",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Inferno W1",
+		"short_name": "Inferno W1",
+		"parent": "Inferno West",
+		"chest_unopened_img": "images/objects/transition-down.png",
+		"chest_opened_img": "images/objects/transition-down.png",
+		"map_locations": [
+			{
+				"map": "inferno_cavern",
+				"x": 2716,
+				"y": 2460,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 2270,
+				"y": 1365,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": ["$lmr|g_inferno_w1"],
+				"visibility_rules": [
+					"gate_shuffle_all"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_down_grid",
+				"hosted_item": "tran_inferno_w1",
+				"item_count": 1
+			}
+		]
+	},
+	{
+		"name": "Goddess W1",
+		"short_name": "Goddess W1",
+		"parent": "Goddess Main",
+		"chest_unopened_img": "images/objects/transition-up.png",
+		"chest_opened_img": "images/objects/transition-up.png",
+		"map_locations": [
+			{
+				"map": "tower_of_the_goddess",
+				"x": 501,
+				"y": 616,
+				"size": 120,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1506,
+				"y": 984,
+				"size": 30,
+				"badge_size": 80,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Transition",
+				"access_rules": ["$lmr|g_goddess_w1"],
+				"visibility_rules": [
+					"gate_shuffle_all"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_transition_up_grid",
+				"hosted_item": "tran_goddess_w1",
 				"item_count": 1
 			}
 		]

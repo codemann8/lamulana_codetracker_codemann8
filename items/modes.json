@@ -32,6 +32,11 @@
                 "img": "images/modes/gate_on.png",
                 "codes": "gate_shuffle_on",
                 "inherit_codes": false
+            },
+            {
+                "img": "images/modes/gate_all.png",
+                "codes": "gate_shuffle_all,gate_shuffle_on",
+                "inherit_codes": false
             }
         ]
     },

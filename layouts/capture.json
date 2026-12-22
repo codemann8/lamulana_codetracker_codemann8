@@ -144,7 +144,7 @@
 		"item_size": 60,
 		"rows": [
 			[
-				"cap_surface_d",
+				"cap_surface",
 				"cap_sun_r",
 				"cap_sun_r2",
 				"cap_inferno_ur",
@@ -192,7 +192,7 @@
 		"item_size": 60,
 		"rows": [
 			[
-				"cap_surface",
+				"cap_surface_d",
 				"cap_guidance_dl",
 				"cap_guidance_dr",
 				"cap_mausoleum_r",

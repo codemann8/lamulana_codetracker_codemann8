@@ -87,6 +87,177 @@ local ENDLESS_L1 = ID["Transition: Endless L1"]
 local GODDESS_L2 = ID["Transition: Goddess L2"]
 local SPECIAL_STATUE = ID["Event: Special Statue Removal"]
 
+-- Gate transition shuffle: every gate transition pin in locations/transitions.json.
+-- Each entry: location name, transition node name, field capture item code for
+-- the field the pin is in, and the destination badge: the region capture badge
+-- (from the transition capture grids) shown on a pin whose partner is this
+-- transition, i.e. the badge for arriving here.  Taken from the badges the user
+-- placed on the vanilla partners of each transition.
+local GATE_TRANSITIONS = {
+    { "Surface To Guidance Gate", "Transition: Surface R1", "cap_surface", "cap_surface" },
+    { "Surface To Inferno Gate", "Transition: Surface D1", "cap_surface", "cap_surface_d" },
+    { "Surface To Extinction Gate", "Transition: Surface D2", "cap_surface", "cap_surface_d" },
+    { "Guidance To Surface Gate", "Transition: Guidance L1", "cap_guidance", "cap_guidance_ul" },
+    { "Guidance To Sky Gate", "Transition: Guidance U1", "cap_guidance", "cap_guidance_ur" },
+    { "Guidance To Mausoleum Gate", "Transition: Guidance D1", "cap_guidance", "cap_guidance_dl" },
+    { "Guidance To Sun Gate", "Transition: Guidance D2", "cap_guidance", "cap_guidance_dr" },
+    { "Mausoleum To Endless Gate", "Transition: Mausoleum L1", "cap_mausoleum", "cap_mausoleum_l" },
+    { "Mausoleum To Guidance Gate", "Transition: Mausoleum U1", "cap_mausoleum", "cap_mausoleum_ul" },
+    { "Mausoleum To Twin Gate", "Transition: Mausoleum D1", "cap_mausoleum", "cap_mausoleum_r" },
+    { "Sun to Inferno Gate", "Transition: Sun L1", "cap_sun", "cap_sun_l" },
+    { "Sun to Guidance Gate", "Transition: Sun U1", "cap_sun", "cap_sun_ul" },
+    { "Sun To Extinction Top Gate", "Transition: Sun R1", "cap_sun", "cap_sun_r" },
+    { "Sun To Extinction Bottom Gate", "Transition: Sun R2", "cap_sun", "cap_sun_r2" },
+    { "Sky to Guidance Gate", "Transition: Spring D1", "cap_sky", "cap_sky" },
+    { "Inferno to Twin Gate", "Transition: Inferno U1", "cap_inferno", "cap_inferno_ur" },
+    { "Inferno To Surface Gate", "Transition: Inferno U2", "cap_inferno", "cap_inferno_ul" },
+    { "Inferno to Sun Gate", "Transition: Inferno R1", "cap_inferno", "cap_inferno_ur" },
+    { "Inferno W1", "Transition: Inferno W1", "cap_inferno", "cap_inferno_d" },
+    { "Extinction To Sun Top Gate", "Transition: Extinction L1", "cap_extinction", "cap_extinction_l" },
+    { "Extinction To Sun Bottom Gate", "Transition: Extinction L2", "cap_extinction", "cap_extinction_l2" },
+    { "Extinction To Mother Gate", "Transition: Extinction U1", "cap_extinction", "cap_extinction_dr" },
+    { "Extinction To Surface Gate", "Transition: Extinction U2", "cap_extinction", "cap_extinction_u" },
+    { "Extinction To Inferno Gate", "Transition: Extinction U3", "cap_extinction", "cap_extinction_ur" },
+    { "Twin To Inferno Gate", "Transition: Twin D1", "cap_twin", "cap_twin_dl" },
+    { "Twin To Moonlight Gate", "Transition: Twin D2", "cap_twin", "cap_twin_dr" },
+    { "Twin To Mausoleum Gate", "Transition: Twin U1", "cap_twin", "cap_twin_ur" },
+    { "Twin To Mother Gate", "Transition: Twin U2", "cap_twin", "cap_twin_u" },
+    { "Twin To Dimension Gate", "Transition: Twin U3", "cap_twin", "cap_twin_u" },
+    { "Endless To Mausoleum Gate", "Transition: Endless R1", "cap_endless", "cap_endless_u" },
+    { "Endless To Endless Gate", "Transition: Endless L1", "cap_endless", "cap_endless_u" },
+    { "Endless To Mother East Gate", "Transition: Endless U1", "cap_endless", "cap_endless_u" },
+    { "Endless To Mother Top Gate", "Transition: Endless D1", "cap_endless", "cap_endless_d" },
+    { "Time To Goddess Gate", "Transition: Retromausoleum D1", "cap_time", "cap_time_dr" },
+    { "Time Mausoleum To Time Guidance Gate", "Transition: Retromausoleum U1", "cap_time", "cap_time_d" },
+    { "Time Guidance To Time Mausoleum Gate", "Transition: Retroguidance D1", "cap_time", "cap_time_u" },
+    { "Time Guidance To Time Surface Gate", "Transition: Retroguidance L1", "cap_time", "cap_time_u" },
+    { "Time Surface To Time Guidance Gate", "Transition: Retrosurface R1", "cap_time", "cap_time_u" },
+    { "Illusion To Goddess Gate", "Transition: Illusion R1", "cap_illusion", "cap_illusion_ur" },
+    { "Illusion To Ruin Gate", "Transition: Illusion R2", "cap_illusion", "cap_illusion" },
+    { "Illusion To Graveyard Gate", "Transition: Illusion D1", "cap_illusion", "cap_illusion_dl" },
+    { "Illusion To Moonlight Gate", "Transition: Illusion D2", "cap_illusion", "cap_illusion_dr" },
+    { "Graveyard To Ruin Gate", "Transition: Graveyard L1", "cap_graveyard", "cap_graveyard_dl" },
+    { "Graveyard To Illusion Gate", "Transition: Graveyard U1", "cap_graveyard", "cap_graveyard_ul" },
+    { "Graveyard To Goddess Gate", "Transition: Graveyard U2", "cap_graveyard", "cap_graveyard_r" },
+    { "Graveyard To Moonlight Gate", "Transition: Graveyard R1", "cap_graveyard", "cap_graveyard_r" },
+    { "Graveyard To Birth Gate", "Transition: Graveyard D1", "cap_graveyard", "cap_graveyard_dr" },
+    { "Moonlight To Graveyard Gate", "Transition: Moonlight L1", "cap_moonlight", "cap_moonlight_dl" },
+    { "Moonlight To Illusion Gate", "Transition: Moonlight U1", "cap_moonlight", "cap_moonlight_ul" },
+    { "Moonlight To Twin Gate", "Transition: Moonlight U2", "cap_moonlight", "cap_moonlight_u" },
+    { "Goddess To Illusion Gate", "Transition: Goddess L1", "cap_goddess", "cap_goddess_ur" },
+    { "Goddess To Ruin Gate", "Transition: Goddess L2", "cap_goddess", "cap_goddess_d" },
+    { "Goddess To Birth Gate", "Transition: Goddess U1", "cap_goddess", "cap_goddess_ul" },
+    { "Goddess To Graveyard Gate", "Transition: Goddess D1", "cap_goddess", "cap_goddess_ur" },
+    { "Goddess W1", "Transition: Goddess W1", "cap_goddess", "cap_goddess_ul" },
+    { "Ruin To Illusion Gate", "Transition: Ruin L1", "cap_ruin", "cap_ruin_l" },
+    { "Ruin To Goddess Gate", "Transition: Ruin R1", "cap_ruin", "cap_ruin_ur" },
+    { "Ruin To Graveyard Gate", "Transition: Ruin R2", "cap_ruin", "cap_ruin_dr" },
+    { "Birth To Graveyard Gate", "Transition: Birth U1", "cap_birth", "cap_birth_u2" },
+    { "Birth To Skanda Gate", "Transition: Birth R1", "cap_birth", "cap_birth_r" },
+    { "Birth To Totem Gate", "Transition: Birth L1", "cap_birth", "cap_birth_dl" },
+    { "Birth To Goddess Gate", "Transition: Birth D1", "cap_birth", "cap_birth_l" },
+    { "Dimension To Twin Gate", "Transition: Dimensional D1", "cap_dimension", "cap_dimension" },
+    { "Mother To Endless Bottom Gate", "Transition: Shrine U1", "cap_mother", "cap_mother_u" },
+    { "Mother To Extinction Gate", "Transition: Shrine D1", "cap_mother", "cap_mother_dr" },
+    { "Mother To Endless Middle Gate", "Transition: Shrine D2", "cap_mother", "cap_mother_r" },
+    { "Mother To Twin Gate", "Transition: Shrine D3", "cap_mother", "cap_mother_l" },
+}
+LMR.GATE_TRANSITIONS = GATE_TRANSITIONS
+local GATE_BY_LOCATION = {}   -- location name -> { node = id, field = code, index = i }
+local GATE_INDEX_OF_NODE = {}
+for i, g in ipairs(GATE_TRANSITIONS) do
+    local node = ID[g[2]]
+    if node then
+        GATE_BY_LOCATION[g[1]] = { node = node, field = g[3], dest = g[4], index = i }
+        GATE_INDEX_OF_NODE[node] = i
+    end
+end
+
+-- Shared mutable pairing state. Kept on LMR (not in closure upvalues) so it
+-- survives EmoTracker's LuaStateCloner.
+LMR.gate_shuffle = LMR.gate_shuffle or {}
+local GS = LMR.gate_shuffle
+GS.pairs = GS.pairs or {}       -- transition node id -> partner node id (both directions)
+GS.pending = GS.pending or nil  -- location name of the first cleared, not yet paired transition
+GS.busy = GS.busy or false      -- re-entrancy guard while we change sections ourselves
+GS.cleared = GS.cleared or {}   -- location name -> true while its section is cleared
+GS.endless_l1_target = GS.endless_l1_target or nil  -- stage 2: node Endless L1 leads to (one-way)
+GS.mode = GS.mode or 0         -- last seen stage (0 off, 1 on, 2 on w/ 1-ways)
+GS.badged = GS.badged or {}    -- location name -> true while its section has a capture badge
+GS.seen = GS.seen or {}        -- location name -> true once its cleared/badge state is known
+GS.endless_wait = GS.endless_wait or false  -- stage 2: Endless L1 was cleared by a click and waits for the next click
+GS.endless_coupled = nil  -- no longer used: Endless L1 never couples with or badges another pin
+GS.endless_manual = GS.endless_manual or false  -- Endless L1's one-way link came from a manual badge on Endless L1
+GS.synced = GS.synced or false  -- GS.cleared/GS.badged hold a baseline of every gate pin
+
+-- The 15 transitions that only join the shuffle with "Randomize one-way transitions".
+local ONEWAY_NODES = {}     -- node id -> true
+local ONEWAY_LOCATIONS = {} -- location name -> true
+for _, n in ipairs({
+    "Transition: Illusion R1", "Transition: Goddess L1", "Transition: Twin U3", "Transition: Dimensional D1",
+    "Transition: Shrine U1", "Transition: Endless D1", "Transition: Extinction U3", "Transition: Inferno W1",
+    "Transition: Retromausoleum D1", "Transition: Goddess W1", "Transition: Twin U2", "Transition: Shrine D3",
+    "Transition: Endless U1", "Transition: Shrine D2", "Transition: Endless L1",
+}) do
+    if ID[n] then ONEWAY_NODES[ID[n]] = true end
+end
+for _, g in ipairs(GATE_TRANSITIONS) do
+    if ID[g[2]] and ONEWAY_NODES[ID[g[2]]] then ONEWAY_LOCATIONS[g[1]] = true end
+end
+
+-- Right-side transitions Endless L1 can lead to (TransitionGateRandomizer.randomizeDuplicateTransition).
+local ENDLESS_L1_TARGETS = {} -- location name -> true
+for _, n in ipairs({
+    "Surface To Guidance Gate",    -- Surface R1
+    "Graveyard To Moonlight Gate", -- Graveyard R1
+    "Inferno to Sun Gate",         -- Inferno R1
+    "Ruin To Goddess Gate",        -- Ruin R1
+    "Ruin To Graveyard Gate",      -- Ruin R2
+    "Sun To Extinction Top Gate",  -- Sun R1
+    "Sun To Extinction Bottom Gate", -- Sun R2
+    "Endless To Mausoleum Gate",   -- Endless R1
+    "Illusion To Goddess Gate",    -- Illusion R1
+    "Illusion To Ruin Gate",       -- Illusion R2
+    "Birth To Skanda Gate",        -- Birth R1
+}) do
+    ENDLESS_L1_TARGETS[n] = true
+end
+local ENDLESS_L1_LOCATION = "Endless To Endless Gate"
+
+-- Manual badge on Endless L1: plain field badge -> the only right-side transition in that field.
+-- every capture badge code used by gate pins (field badges), plus manual-badge candidates
+-- every destination badge used by gate pins, plus the plain field badges
+local GATE_BADGE_CODES = {}
+do
+    local seen = {}
+    for _, g in ipairs(GATE_TRANSITIONS) do
+        for _, c in ipairs({ g[3], g[4] }) do
+            if c and not seen[c] then seen[c] = true; GATE_BADGE_CODES[#GATE_BADGE_CODES + 1] = c end
+        end
+    end
+end
+
+-- Manual badge on Endless L1 -> right-side transition it leads to.
+-- Region badges of the right-side transitions, plus plain field badges whose
+-- field has only one right-side transition.
+local ENDLESS_MANUAL_BADGE = {
+    cap_surface = "Surface To Guidance Gate",      -- Surface R1
+    cap_graveyard_r = "Graveyard To Moonlight Gate", -- Graveyard R1
+    cap_graveyard = "Graveyard To Moonlight Gate",
+    cap_inferno_ur = "Inferno to Sun Gate",        -- Inferno R1
+    cap_inferno = "Inferno to Sun Gate",
+    cap_ruin_ur = "Ruin To Goddess Gate",          -- Ruin R1
+    cap_ruin_dr = "Ruin To Graveyard Gate",        -- Ruin R2
+    cap_sun_r = "Sun To Extinction Top Gate",      -- Sun R1
+    cap_sun_r2 = "Sun To Extinction Bottom Gate",  -- Sun R2
+    cap_endless_u = "Endless To Mausoleum Gate",   -- Endless R1
+    cap_endless = "Endless To Mausoleum Gate",
+    cap_illusion_ur = "Illusion To Goddess Gate",  -- Illusion R1
+    cap_illusion = "Illusion To Ruin Gate",        -- Illusion R2
+    cap_birth_r = "Birth To Skanda Gate",          -- Birth R1
+    cap_birth = "Birth To Skanda Gate",
+}
+
 local DEFEATED_BOSS = {}
 for _, g in ipairs(D.guardian_codes) do DEFEATED_BOSS[g[3]] = true end
 
@@ -97,6 +268,18 @@ end
 local function has(code)
     return count(code) > 0
 end
+
+-- Gate shuffle stages (items/modes.json "Gate Shuffle", scripts/modes/gateshuffle.lua):
+--   0 off            : vanilla transitions
+--   1 gate_shuffle_on : the 52 standard transitions are shuffled and paired by hand;
+--                       the 15 one-way transitions keep their vanilla destinations
+--   2 gate_shuffle_all: all 67 are shuffled (66 two-way + Endless L1 one-way)
+local function gate_mode()
+    if has("gate_shuffle_all") then return 2 end
+    if has("gate_shuffle_on") then return 1 end
+    return 0
+end
+
 
 -- In-tracker settings (items/settings.json, shown in the settings popup).
 -- These replace the same-named keys that used to live in lmr_config.lua.
@@ -136,7 +319,7 @@ do
     for _, g in ipairs(D.guardian_codes) do add(g[1]) end
     for code in pairs(D.start_locations) do add(code) end
     for code in pairs(D.transition_codes) do add(code) end
-    for _, c in ipairs({"sacredorb", "ankhjewel", "gate_shuffle_on", "door_shuffle_on",
+    for _, c in ipairs({"sacredorb", "ankhjewel", "gate_shuffle_on", "gate_shuffle_all", "door_shuffle_on",
                         "entrance_shuffle_on", "diff_hard",
                         "originsigil", "birthsigil", "lifesigil", "deathsigil"}) do add(c) end
     for _, c in pairs(SETTING_CODES) do add(c) end
@@ -314,6 +497,15 @@ local function ruin_door_keys()
     return keys
 end
 
+-- Ruin door shuffle: a door captured as Door A or Door B has no lock and does
+-- not need the Bronze Mirror (to view its pin or to pass through it).  Every
+-- other ruin door (uncaptured, Door 1-8, Fairy Door) still needs the mirror.
+local function ruin_ab_free(t, keys)
+    local i = RUIN_DOOR_INDEX[t]
+    local k = i and keys[i]
+    return k == "A" or k == "B"
+end
+
 local function fingerprint()
     local parts = {}
     for i, c in ipairs(FINGERPRINT_CODES) do parts[i] = count(c) end
@@ -327,6 +519,26 @@ local function fingerprint()
     if has("door_shuffle_on") then
         for _, k in ipairs(ruin_door_keys()) do
             parts[#parts + 1] = k or "-"
+        end
+    end
+    -- gate transition shuffle: stage, and the pairs the player made by clearing transitions
+    local gmode = gate_mode()
+    if gmode ~= GS.mode then
+        -- stage changed: forget a half-made pair
+        GS.mode = gmode
+        GS.pending = nil
+    end
+    parts[#parts + 1] = "gm" .. gmode
+    if gmode > 0 then
+        parts[#parts + 1] = "ge" .. tostring(GS.endless_l1_target)
+        local keys = {}
+        for a, b in pairs(GS.pairs) do
+            if a < b then keys[#keys + 1] = a .. ">" .. b else keys[#keys + 1] = b .. ">" .. a end
+        end
+        table.sort(keys)
+        local seen = {}
+        for _, k in ipairs(keys) do
+            if not seen[k] then seen[k] = true; parts[#parts + 1] = "g" .. k end
         end
     end
     return table.concat(parts, ",")
@@ -357,7 +569,8 @@ function LMR.solve(env)
         if id then mark(id) end
     end
 
-    local gate_shuffle = has("gate_shuffle_on")
+    local gate_mode_now = gate_mode()
+    local gate_shuffle = gate_mode_now > 0
     local door_shuffle = has("door_shuffle_on")
     -- ruin door shuffle: door/exit-door node id -> node whose outgoing
     -- (arrival) clauses apply when that door is passed.  Entering door X
@@ -391,6 +604,12 @@ function LMR.solve(env)
         end
     end
     LMR.ruin_links = ruin_links
+    -- ruin door shuffle: Door A / Door B captures waive the Bronze Mirror
+    local ruin_keys_now = door_shuffle and ruin_door_keys() or nil
+    local function ruin_needs_mirror(dc)
+        if ruin_keys_now and ruin_ab_free(dc.t, ruin_keys_now) then return false end
+        return true
+    end
     -- lock of each ruin door (location and exit node) from its captured icon
     local ruin_lock = {}      -- door node id -> {ids} that must be reached to pass
     local ruin_pending = {}   -- door node id -> clause index waiting on its lock
@@ -399,6 +618,9 @@ function LMR.solve(env)
         for _, dc in ipairs(RUIN_DOOR_CLAUSES) do
             ruin_clause[dc.ci] = dc
             remaining[dc.ci] = dc.others
+            if BRONZE_MIRROR and not ruin_needs_mirror(dc) then
+                remaining[dc.ci] = remaining[dc.ci] - 1
+            end
         end
     end
     if door_shuffle then
@@ -419,7 +641,29 @@ function LMR.solve(env)
             if exit_door then ruin_lock[exit_door] = lock end
         end
     end
-    local pairs_map = (not gate_shuffle) and D.vanilla_pairs or {}
+    -- gate shuffle: only the pairs the player made by clearing two transitions
+    -- in a row are linked; unpaired transitions lead nowhere.
+    local pairs_map
+    if gate_mode_now == 1 then
+        -- stage 1: the 15 one-way transitions keep vanilla destinations, the 52
+        -- standard ones lead only where the player paired them.
+        pairs_map = {}
+        for a, b in pairs(D.vanilla_pairs) do
+            if ONEWAY_NODES[a] then pairs_map[a] = b end
+        end
+        for a, b in pairs(GS.pairs) do
+            if not ONEWAY_NODES[a] and not ONEWAY_NODES[b] then pairs_map[a] = b end
+        end
+    elseif gate_mode_now == 2 then
+        -- stage 2: only the player's pairs; Endless L1 is a one-way link of its own
+        pairs_map = {}
+        for a, b in pairs(GS.pairs) do
+            if a ~= ENDLESS_L1 and b ~= ENDLESS_L1 then pairs_map[a] = b end
+        end
+        if GS.endless_l1_target then pairs_map[ENDLESS_L1] = GS.endless_l1_target end
+    else
+        pairs_map = D.vanilla_pairs
+    end
 
     -- starting nodes (Main.getStartingNodes)
     local weapon = C.starting_weapon or "Whip"
@@ -522,12 +766,10 @@ function LMR.solve(env)
         if ok then mark(id) end
     end
 
-    -- gate shuffle: gates the player has marked as used
-    if gate_shuffle then
-        for code, tid in pairs(D.transition_codes) do
-            if has(code) then mark(tid) end
-        end
-    end
+    -- gate shuffle: hosted tran_* items are NOT applied.  Right-clicking a
+    -- transition pin to clear it (for pairing) turns its hosted tran_* item on,
+    -- and marking that transition reached would open the room on that side
+    -- without any pair.  Links come only from GS.pairs.
 
     -- negated requirements on items are decided up front ("!Anchor");
     -- negated events ("!Event: Ushumgallu Defeated") are treated as satisfiable.
@@ -602,7 +844,9 @@ function LMR.solve(env)
             end
             return
         end
-        if IS_TRANSITION[t] and not reached[t] then
+        -- Follow the pair whenever a transition fires, even if the transition
+        -- node was already reached by arriving there from its partner.
+        if IS_TRANSITION[t] and (gate_shuffle or not reached[t]) then
             local rev = pairs_map[t]
             mark(t)
             if rev then
@@ -631,8 +875,18 @@ function LMR.solve(env)
                 for _, r in ipairs(creq[ci]) do
                     if reached[r] and not RUIN_VANILLA_LOCK[r] then met = met + 1 end
                 end
-                if dc.needs_mirror and reached[BRONZE_MIRROR] then met = met + 1 end
-                if met >= dc.others and not blocked(ci) then fire(ci) end
+                local need = dc.others
+                if not ruin_needs_mirror(dc) then
+                    if BRONZE_MIRROR then need = need - 1 end
+                    if reached[BRONZE_MIRROR] then
+                        for _, r in ipairs(creq[ci]) do
+                            if r == BRONZE_MIRROR then met = met - 1 end
+                        end
+                    end
+                elseif dc.needs_mirror and reached[BRONZE_MIRROR] then
+                    met = met + 1
+                end
+                if met >= need and not blocked(ci) then fire(ci) end
             end
         end
     end
@@ -645,11 +899,13 @@ function LMR.solve(env)
                 local ci = w[k]
                 local dc = ruin_clause[ci]
                 if dc and dc.needs_mirror and id == BRONZE_MIRROR then
-                    local r = remaining[ci] - 1
+                    local r = remaining[ci]
+                    if ruin_needs_mirror(dc) then r = r - 1 end
                     remaining[ci] = r
                     if r == 0 and not blocked(ci) then fire(ci) end
                 elseif not (dc and RUIN_VANILLA_LOCK[id]) and (door_shuffle or id ~= BRONZE_MIRROR or not RUIN_MIRROR_ADDED[ci]) then
                     local r = remaining[ci] - 1
+                    if dc and id == BRONZE_MIRROR and not ruin_needs_mirror(dc) then r = r + 1 end
                     remaining[ci] = r
                     if r == 0 and not blocked(ci) then fire(ci) end
                 end
@@ -685,11 +941,13 @@ function LMR.solve(env)
                         local ci = w[k]
                         local dc = ruin_clause[ci]
                         if dc and dc.needs_mirror and id == BRONZE_MIRROR then
-                            local r = remaining[ci] - 1
+                            local r = remaining[ci]
+                            if ruin_needs_mirror(dc) then r = r - 1 end
                             remaining[ci] = r
                             if r == 0 and not blocked(ci) then fire(ci) end
                         elseif not (dc and RUIN_VANILLA_LOCK[id]) and (door_shuffle or id ~= BRONZE_MIRROR or not RUIN_MIRROR_ADDED[ci]) then
                             local r = remaining[ci] - 1
+                            if dc and id == BRONZE_MIRROR and not ruin_needs_mirror(dc) then r = r + 1 end
                             remaining[ci] = r
                             if r == 0 and not blocked(ci) then fire(ci) end
                         end
@@ -704,8 +962,18 @@ function LMR.solve(env)
                         for _, r in ipairs(creq[ci]) do
                             if reached[r] and not RUIN_VANILLA_LOCK[r] then met = met + 1 end
                         end
-                        if dc.needs_mirror and reached[BRONZE_MIRROR] then met = met + 1 end
-                        if met >= dc.others and not blocked(ci) then fire(ci) end
+                        local need = dc.others
+                        if not ruin_needs_mirror(dc) then
+                            if BRONZE_MIRROR then need = need - 1 end
+                            if reached[BRONZE_MIRROR] then
+                                for _, r in ipairs(creq[ci]) do
+                                    if r == BRONZE_MIRROR then met = met - 1 end
+                                end
+                            end
+                        elseif dc.needs_mirror and reached[BRONZE_MIRROR] then
+                            met = met + 1
+                        end
+                        if met >= need and not blocked(ci) then fire(ci) end
                     end
                 end
             end
@@ -755,6 +1023,10 @@ end)
 -- re-check the state fingerprint (cheap) and re-solve only if it changed.
 function LMR.on_accessibility_updated()
     LMR.check_fingerprint = true
+    -- baseline of the gate pins before the player touches any of them
+    if not GS.synced and GS.busy ~= true and gate_mode() > 0 and LMR.gate_sync_baseline then
+        pcall(LMR.gate_sync_baseline, nil)
+    end
 end
 
 local function section_ok(sid)
@@ -808,4 +1080,392 @@ function lmr_why(name)
     local id = ID[name]
     if not id then return "unknown node " .. tostring(name) end
     return name .. ": " .. (LMR.reached[id] and "reachable" or "NOT reachable")
+end
+
+-- ------------------------------------------------ gate transition shuffle ---
+-- With gate shuffle on (stage 1 or 2), right-clicking a gate transition pin clears it.
+-- The first cleared transition waits (pending); the next cleared transition is
+-- paired with it.  A pair links both transitions in logic, and each pin gets
+-- the field capture badge of the field the other pin is in.
+-- Un-clearing a paired transition breaks the pair, removes both badges and
+-- re-opens the partner.  Right-clicking an already cleared paired transition
+-- removes its badge; that also breaks the pair.
+--
+-- Stage 1: the 15 one-way transitions are hidden and keep vanilla destinations;
+-- clicks on them are ignored.
+-- Stage 2: Endless L1 ("Endless To Endless") is a one-way exit and can never be
+-- part of a two-way pair.  Clearing Endless L1 and then another transition (or
+-- the other way round) links Endless L1 -> that transition: Endless L1 gets that
+-- transition's destination badge and stays cleared, while the other transition
+-- is put back to uncleared (unless it already has a two-way pair of its own,
+-- which is kept).  The pending state is reset, so the next two cleared
+-- transitions pair with each other.  A capture badge set on Endless L1 by hand
+-- sets the same one-way link and never takes part in pairing.
+local function gate_section(location_name)
+    local ok, sec = pcall(function()
+        return Tracker:FindObjectForCode("@" .. location_name .. "/Transition")
+    end)
+    if ok then return sec end
+    return nil
+end
+
+local function gate_is_cleared(sec)
+    local ok, v = pcall(function() return sec.AvailableChestCount end)
+    return ok and v ~= nil and v == 0
+end
+
+local function gate_set_badge(location_name, code)
+    local sec = gate_section(location_name)
+    if not sec then return end
+    pcall(function()
+        if code then
+            sec.CapturedItem = Tracker:FindObjectForCode(code)
+        else
+            sec.CapturedItem = nil
+        end
+    end)
+end
+
+local function gate_badge_of(section)
+    local cap = nil
+    pcall(function() cap = section.CapturedItem end)
+    return cap
+end
+
+-- capture badge code of an item (LuaItem codes), or nil
+local function gate_item_code(item)
+    if item == nil then return nil end
+    local codes = nil
+    pcall(function() codes = item.BadgeCodes or item.ItemCodes or item.Codes end)
+    if type(codes) == "string" and codes ~= "" then
+        return (codes:match("^[^,]+"))
+    end
+    local c = nil
+    pcall(function() c = item.code end)
+    if type(c) == "string" then return c end
+    local name = nil
+    pcall(function() name = item.Name end)
+    for _, code in ipairs(GATE_BADGE_CODES) do
+        local o = Tracker:FindObjectForCode(code)
+        if o ~= nil and o == item then return code end
+    end
+    return name
+end
+
+local function gate_reopen(location_name)
+    local sec = gate_section(location_name)
+    if not sec then return end
+    pcall(function()
+        local n = sec.ChestCount
+        if n == nil or n < 1 then n = 1 end
+        if sec.AvailableChestCount == 0 then sec.AvailableChestCount = n end
+    end)
+    -- right-click clearing also turns on the hosted tran_* item; turn it off again
+    pcall(function()
+        local h = sec and sec.HostedItem
+        if h ~= nil and h.Active then h.Active = false end
+    end)
+end
+
+-- put a pin back to cleared (after a click that un-cleared it) and turn its hosted item on
+local function gate_reclear(location_name)
+    local sec = gate_section(location_name)
+    if not sec then return end
+    pcall(function() sec.AvailableChestCount = 0 end)
+    pcall(function()
+        local h = sec.HostedItem
+        if h ~= nil and not h.Active then h.Active = true end
+    end)
+end
+
+-- destination badge of a transition pin (badge shown on its partner)
+local function gate_dest_badge(name)
+    local info = GATE_BY_LOCATION[name]
+    return info and info.dest or nil
+end
+
+local function gate_location_of_node(node)
+    local i = GATE_INDEX_OF_NODE[node]
+    return i and GATE_TRANSITIONS[i][1] or nil
+end
+
+-- badge a pin should show from its own two-way pair (nil if unpaired)
+local function gate_pair_badge(name)
+    local info = GATE_BY_LOCATION[name]
+    local partner = info and GS.pairs[info.node]
+    if not partner then return nil end
+    local i = GATE_INDEX_OF_NODE[partner]
+    return i and GATE_TRANSITIONS[i][4] or nil
+end
+
+-- remove the pair that contains node (both directions) and return the partner node
+local function gate_unpair_node(node)
+    local partner = GS.pairs[node]
+    if not partner then return nil end
+    GS.pairs[node] = nil
+    if GS.pairs[partner] == node then GS.pairs[partner] = nil end
+    return partner
+end
+
+local function gate_break_pair(name, reopen_partner)
+    local info = GATE_BY_LOCATION[name]
+    local partner = gate_unpair_node(info.node)
+    if not partner then return end
+    local pname = gate_location_of_node(partner)
+    gate_set_badge(name, nil)
+    GS.badged[name] = nil
+    if pname then
+        gate_set_badge(pname, nil)
+        GS.badged[pname] = nil
+        GS.cleared[pname] = nil
+        if reopen_partner then gate_reopen(pname) end
+    end
+    LMR.dirty = true
+end
+
+local function gate_clear_endless(clear_badge)
+    if GS.endless_l1_target ~= nil then
+        GS.endless_l1_target = nil
+        LMR.dirty = true
+    end
+    if clear_badge then gate_set_badge(ENDLESS_L1_LOCATION, nil) end
+end
+
+-- link Endless L1 -> target (one-way).  Endless L1 shows the target's
+-- destination badge and stays cleared.  The target goes back to uncleared with
+-- no badge, unless it already has a two-way pair of its own; then it keeps that
+-- pair, its cleared state and its pair badge.  Pending is reset.
+local function gate_link_endless(target, target_was_cleared)
+    local tinfo = GATE_BY_LOCATION[target]
+    GS.pending = nil
+    GS.endless_wait = false
+    GS.endless_coupled = nil
+    GS.endless_l1_target = tinfo.node
+    GS.endless_manual = false
+    gate_reclear(ENDLESS_L1_LOCATION)
+    gate_set_badge(ENDLESS_L1_LOCATION, tinfo.dest)
+    GS.cleared[ENDLESS_L1_LOCATION] = true
+    GS.badged[ENDLESS_L1_LOCATION] = true
+    if GS.pairs[tinfo.node] then
+        if target_was_cleared then gate_reclear(target) end
+        gate_set_badge(target, gate_pair_badge(target))
+        GS.cleared[target] = true
+        GS.badged[target] = true
+    else
+        gate_set_badge(target, nil)
+        gate_reopen(target)
+        GS.cleared[target] = nil
+        GS.badged[target] = nil
+    end
+    LMR.dirty = true
+end
+
+-- manual badge on Endless L1: link to the transition that badge stands for, if any
+local function gate_manual_endless(section)
+    local code = gate_item_code(gate_badge_of(section))
+    local target = code and ENDLESS_MANUAL_BADGE[code]
+    local new_target = target and GATE_BY_LOCATION[target].node or nil
+    if GS.endless_l1_target ~= new_target or GS.endless_manual ~= (new_target ~= nil) then
+        GS.endless_l1_target = new_target
+        GS.endless_manual = new_target ~= nil
+        LMR.dirty = true
+    end
+end
+
+-- Record the current cleared/badge state of every gate pin we have not seen yet,
+-- so the first update of a pin that was already cleared (e.g. restored from a
+-- saved tracker state right after the pack loaded) knows it was cleared.
+-- `skip` is the pin whose update is being handled: its state already changed.
+local function gate_sync_baseline(skip)
+    for _, g in ipairs(GATE_TRANSITIONS) do
+        local n = g[1]
+        if n ~= skip and not GS.seen[n] then
+            local sec = gate_section(n)
+            if sec then
+                GS.seen[n] = true
+                GS.cleared[n] = gate_is_cleared(sec) or nil
+                GS.badged[n] = gate_badge_of(sec) ~= nil or nil
+            end
+        end
+    end
+    GS.synced = true
+end
+LMR.gate_sync_baseline = gate_sync_baseline  -- used by LMR.on_accessibility_updated (defined above)
+
+-- the user un-cleared `name` (cleared -> uncleared): put it back to a fresh state
+local function gate_unclear(name, info, is_endless, badge)
+    if GS.pending == name then GS.pending = nil end
+    if is_endless then
+        GS.endless_wait = false
+        gate_clear_endless(badge ~= nil)
+        GS.endless_manual = false
+    else
+        if badge ~= nil then gate_set_badge(name, nil) end
+        if GS.pairs[info.node] then
+            -- breaks the pair, clears the partner's badge and re-opens the partner;
+            -- the partner does not become pending
+            gate_break_pair(name, true)
+        end
+        -- a one-way link from Endless L1 to this pin is left alone
+    end
+    GS.badged[name] = nil
+    LMR.dirty = true
+end
+
+function LMR.on_gate_section_updated(section)
+    if GS.busy then return end
+    local mode = gate_mode()
+    if mode == 0 then return end
+    local ok, name, secname = pcall(function()
+        local o = section.Owner
+        return o and o.Name, section.Name
+    end)
+    if not ok or not name or secname ~= "Transition" then return end
+    local info = GATE_BY_LOCATION[name]
+    if not info then return end
+    if mode == 1 and ONEWAY_LOCATIONS[name] then return end
+
+    GS.busy = true
+    local ok2, err = pcall(function()
+        if not GS.synced then gate_sync_baseline(name) end
+        local cleared = gate_is_cleared(section)
+        local known = GS.seen[name] == true
+        local was_cleared = GS.cleared[name] == true
+        local badge = gate_badge_of(section)
+        local had_badge = GS.badged[name] == true
+        GS.seen[name] = true
+        GS.cleared[name] = cleared or nil
+        GS.badged[name] = badge ~= nil or nil
+        local is_endless = mode == 2 and name == ENDLESS_L1_LOCATION
+
+        if not cleared then
+            -- uncleared now
+            -- (first sight of a pin, no baseline: a badge left on an uncleared pin
+            -- also means it was un-cleared, except Endless L1, whose badge may
+            -- have been put on by hand while it was uncleared)
+            if was_cleared or (not known and (GS.pairs[info.node] ~= nil
+                or (badge ~= nil and not is_endless))) then
+                -- cleared -> uncleared: the user put this pin back to a fresh state
+                gate_unclear(name, info, is_endless, badge)
+                return
+            end
+            -- still uncleared (e.g. a capture badge put on an uncleared pin)
+            if GS.pending == name then GS.pending = nil end
+            if is_endless then
+                GS.endless_wait = false
+                if badge ~= nil then
+                    -- capture badge put on Endless L1 while it was uncleared
+                    -- (without clearing it): take it as a manual badge
+                    gate_manual_endless(section)
+                elseif had_badge then
+                    -- manual badge removed from an uncleared Endless L1
+                    gate_clear_endless(false)
+                    GS.endless_manual = false
+                end
+            end
+            return
+        end
+
+        if is_endless then
+            -- Endless L1 never waits in GS.pending and never pairs; a click on it
+            -- that leaves it cleared without a badge makes it wait (GS.endless_wait)
+            -- for the next transition click.
+            if GS.pending == name then GS.pending = nil end
+            if badge ~= nil then
+                if not had_badge or GS.endless_manual then
+                    -- capture badge set (or changed) by hand on Endless L1
+                    gate_manual_endless(section)
+                end
+                -- otherwise our own link badge, unchanged: nothing to do
+                GS.endless_wait = false
+            elseif had_badge then
+                -- badge removed from Endless L1: drop the one-way link only
+                gate_clear_endless(false)
+                GS.endless_manual = false
+                GS.endless_wait = false
+            elseif not was_cleared then
+                local pending = GS.pending
+                if pending and pending ~= name and GATE_BY_LOCATION[pending] then
+                    -- another transition was waiting: link Endless L1 -> it (one-way)
+                    gate_link_endless(pending, true)
+                else
+                    -- Endless L1 is cleared and waits for the next click
+                    GS.endless_wait = true
+                end
+            end
+            return
+        end
+
+        if badge ~= nil then
+            -- a capture badge is set: skip pair detection.
+            -- (right-click pair badges are set by us under the busy guard)
+            if not had_badge and GS.pending == name then GS.pending = nil end
+            return
+        end
+
+        if mode == 2 and (GS.endless_wait or GS.pending == ENDLESS_L1_LOCATION)
+            and (not was_cleared or had_badge) then
+            -- Endless L1 is waiting: this click links Endless L1 -> this pin (one-way)
+            gate_link_endless(name, was_cleared or had_badge)
+            return
+        end
+
+        if not was_cleared then
+            -- newly cleared
+            if GS.pairs[info.node] then return end
+            local pending = GS.pending
+            if pending == nil then
+                GS.pending = name
+            elseif pending == name then
+                return
+            else
+                local pinfo = GATE_BY_LOCATION[pending]
+                GS.pending = nil
+                if pinfo and pending ~= ENDLESS_L1_LOCATION and not GS.pairs[pinfo.node] then
+                    GS.pairs[pinfo.node] = info.node
+                    GS.pairs[info.node] = pinfo.node
+                    -- each pin shows the destination region badge of the other pin
+                    gate_set_badge(pending, info.dest)
+                    gate_set_badge(name, pinfo.dest)
+                    GS.badged[pending] = true
+                    GS.badged[name] = true
+                    LMR.dirty = true
+                else
+                    GS.pending = name
+                end
+            end
+        elseif had_badge then
+            -- still cleared: badge removed by another right-click?
+            if GS.pairs[info.node] then
+                gate_break_pair(name, true)
+                GS.badged[name] = nil
+                GS.pending = name
+            end
+        end
+    end)
+    GS.busy = false
+    if not ok2 and C.debug then print("LMR gate shuffle: " .. tostring(err)) end
+end
+
+-- Forget pairing state (e.g. for testing).
+function LMR.reset_gate_pairs()
+    GS.pairs = {}
+    GS.pending = nil
+    GS.cleared = {}
+    GS.endless_l1_target = nil
+    GS.endless_wait = false
+    GS.endless_coupled = nil
+    GS.endless_manual = false
+    GS.badged = {}
+    GS.seen = {}
+    GS.synced = false
+    LMR.dirty = true
+end
+
+do
+    local prev = tracker_on_location_updated
+    function tracker_on_location_updated(section)
+        if prev then prev(section) end
+        LMR.on_gate_section_updated(section)
+    end
 end

@@ -4049,6 +4049,9 @@ LMR_DATA.sections = {
   -- Yellow medicine statue. This is the puzzle, not "you already hold the item".
   -- Vessel, the birth/death mantras, the statue, both Ruin rooms, Djed Pillar, mantra.exe.
   ["s_ruin_medicine_of_the_mind"]={"all", 587, 586, 588, 190, 188, 589, 590},
+  -- Gate transitions missing from the original pin list (hand-added).
+  ["g_inferno_w1"]={"node", 161},
+  ["g_goddess_w1"]={"node", 147},
 }
 LMR_DATA.regions = {
   ["r_surface_main"]={{1},{"s_village_altar_chest","s_modro_s_shop_items","s_nebur_s_shop_items","s_nebur_s_shop_4_guardian_items","s_xelpud_first_item","s_xelpud_show_talisman","s_xelpud_diary_turn_in","s_sidro_s_shop_items","s_behind_xelpud_statue_item_in_wall","s_surface_skeleton_scan_skeleton","s_sound_canyon_chest","s_bahrun_s_waterfall_seal_chest","s_mekuri_master_nigoro_maniac","s_bahrun_s_waterfall_source_coin_chest","s_waterfall_of_the_goddess_chest_in_wall","s_above_hot_spring_coin_chest","g_surface_to_guidance_gate","d_surface_to_goddess_door","e_modro_s_shop","e_nebur_s_shop","e_sidro_s_shop","e_xelpud_s_tent","e_hiner_s_tent","e_moger_s_tent","e_mekuri_master_s_tent"}},

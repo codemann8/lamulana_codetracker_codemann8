@@ -653,7 +653,7 @@
         "codes": "cap_surface"
     },
     {
-        "name": "Surface",
+        "name": "Surface Tunnel",
         "type": "static",
         "img": "images/capture/regions/surface-d.png",
         "capturable": true,
