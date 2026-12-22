@@ -573,8 +573,8 @@ local function fingerprint()
 end
 
 -- ---------------------------------------------------------------- solve ---
--- Vanilla sigil for a door that has no SealLocation icon. Icon doors do
--- not use this: the player sets that sigil on the icon.
+-- Vanilla sigil for a door that has no SealLocation icon. Icon doors
+-- report their own vanilla sigil from SealLocation when Randomize Seals is off.
 local SEAL_ITEM = {O = "originsigil", B = "birthsigil", L = "lifesigil", D = "deathsigil"}
 
 local function all_sigils()
@@ -798,14 +798,16 @@ function LMR.solve(env)
     if free > 0 then mark_name("Ankh Jewel") end
     if jewels >= 9 then mark_name("Ankh Jewel: 9") end
 
-    -- Seal doors. Each SealLocation icon is the only source for its door.
-    -- Left-click sets the sigil, right-click marks the door broken, and an
-    -- unknown icon opens only when all four sigils are owned. The vanilla
-    -- sigil stored on the slot is not applied, and nothing learned from
-    -- script.rcd is applied. Doors with an empty code have no icon (the
-    -- True Shrine mother seals, and the Birth and Extinction perma-light
-    -- seals), so those stay on the non-random vanilla sigil, or on all
-    -- four sigils when seals are randomized.
+    -- Seal doors. A door with a SealLocation code opens when that code's
+    -- count is nonzero. With Randomize Seals on, left-click sets the sigil,
+    -- right-click marks the door broken, and an unknown icon opens only when
+    -- all four sigils are owned. With Randomize Seals off, the icon is hidden
+    -- and the same code reports the vanilla sigil given to SealLocation, or
+    -- open if the door is marked broken. Nothing learned from script.rcd is
+    -- applied. Doors with an empty code have no icon (the True Shrine mother
+    -- seals, and the Birth and Extinction perma-light seals), so those stay
+    -- on the non-random vanilla sigil, or on all four sigils when seals are
+    -- randomized.
     for _, s in ipairs(D.seal_slots) do
         local id, vtype, code = s[1], s[2], s[3]
         local ok = false

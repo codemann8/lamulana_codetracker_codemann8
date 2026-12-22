@@ -21,3 +21,12 @@ function SealMode:updateIcon()
         self.ItemInstance.Icon = ImageReference:FromPackRelativePath("images/modes/seal_on" .. self.suffix .. ".png")
     end
 end
+
+-- The base item is the one whose state the seals read. Refresh on every
+-- change, including a save load, so the map icons follow the mode.
+function SealMode:propertyChanged(key, value)
+    SurrogateItem.propertyChanged(self, key, value)
+    if key == "state" and self.suffix == "" then
+        SealLocation.refreshAll()
+    end
+end
