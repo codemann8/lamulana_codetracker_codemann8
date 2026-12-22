@@ -534,6 +534,143 @@ local function ruin_ab_free(t, keys)
     return k == "A" or k == "B"
 end
 
+-- NPC shuffle is entrance_shuffle_on. These six NPCs are not assumed to be
+-- behind their vanilla doors. Each one is found only when that capture badge
+-- is set on an entrance the player can reach. Removing the badge (a mis-mark
+-- being corrected) drops the NPC on the next solve.
+-- Little Brother is not in this list. His entrance is NPCL: Yiegah Kungfu,
+-- which needs only Twin Labyrinths [Loop], so the pin shows as soon as that
+-- room is reachable.
+local NPC_CAPTURE_NODE = {
+    cap_npc_xelpud = "NPC: Elder Xelpud",
+    cap_npc_fairyqueen = "NPC: The Fairy Queen",
+    cap_philosopher_alsedana = "NPC: Philosopher Alsedana",
+    cap_philosopher_samaranta = "NPC: Philosopher Samaranta",
+    cap_philosopher_giltoriyo = "NPC: Philosopher Giltoriyo",
+    cap_philosopher_fobos = "NPC: Philosopher Fobos",
+}
+local NPC_CAPTURE_BY_NAME = {
+    ["Xelpud"] = "cap_npc_xelpud",
+    ["Fairy Queen"] = "cap_npc_fairyqueen",
+    ["Philosopher Alsedana (Ruin Pyramid Ladder)"] = "cap_philosopher_alsedana",
+    ["Philosopher Samaranta (Goddess Ladder)"] = "cap_philosopher_samaranta",
+    ["Philosopher Giltoriyo (Endless Ladder)"] = "cap_philosopher_giltoriyo",
+    ["Philosopher Fobos (Dimensional Tablets)"] = "cap_philosopher_fobos",
+}
+local NPC_BY_CAPTURE = {}   -- capture code -> NPC node id
+local TRACKED_NPC = {}      -- NPC node id -> true
+for code, name in pairs(NPC_CAPTURE_NODE) do
+    local id = ID[name]
+    if id then
+        NPC_BY_CAPTURE[code] = id
+        TRACKED_NPC[id] = true
+    end
+end
+
+-- Every entrance pin, in locations/entrances.json order. The location name is
+-- the map pin; the section id is the solver node for that door.
+local NPC_ENTRANCES = {
+    { "Modro's Shop", "e_modro_s_shop" },
+    { "Nebur's Shop", "e_nebur_s_shop" },
+    { "Sidro's Shop", "e_sidro_s_shop" },
+    { "Xelpud's Tent", "e_xelpud_s_tent" },
+    { "Hiner's Tent", "e_hiner_s_tent" },
+    { "Moger's Tent", "e_moger_s_tent" },
+    { "Mekuri Master's Tent", "e_mekuri_master_s_tent" },
+    { "Priest Zarnac", "e_priest_zarnac" },
+    { "Penadvent of Ghost Shop", "e_penadvent_of_ghost_shop" },
+    { "Priest Xanado", "e_priest_xanado" },
+    { "Greedy Charlie's Shop", "e_greedy_charlie_s_shop" },
+    { "Shalom III's Shop", "e_shalom_iii_s_shop" },
+    { "Mulbruk", "e_mulbruk" },
+    { "Kingvalley I's Shop", "e_kingvalley_i_s_shop" },
+    { "Usas VI's Shop", "e_usas_vi_s_shop" },
+    { "Priest Madomono", "e_priest_madomono" },
+    { "Gyonin's Shop", "e_gyonin_s_shop" },
+    { "Philosopher Giltoriyo", "e_philosopher_giltoriyo" },
+    { "Priest Hidlyda", "e_priest_hidlyda" },
+    { "Nemesistwo's Shop", "e_nemesistwo_s_shop" },
+    { "Priest Gailious", "e_priest_gailious" },
+    { "Priest Romancis", "e_priest_romancis" },
+    { "Combaker's Shop", "e_combaker_s_shop" },
+    { "Priest Triton", "e_priest_triton" },
+    { "Priest Aramo", "e_priest_aramo" },
+    { "Little Brother's Shop", "e_little_brother_s_shop" },
+    { "Big Brother's Shop", "e_big_brother_s_shop" },
+    { "Metagear's Shop", "e_metagear_s_shop" },
+    { "Sturdy Snake's Shop", "e_sturdy_snake_s_shop" },
+    { "Priest Jaguarfiv", "e_priest_jaguarfiv" },
+    { "Knimare's Shop", "e_knimare_s_shop" },
+    { "Fairy Queen", "e_fairy_queen" },
+    { "8-bit Elder", "e_8_bit_elder" },
+    { "Mover Athleland's Shop", "e_mover_athleland_s_shop" },
+    { "Dev Duplex", "e_dev_duplex" },
+    { "Mr. Slushfund", "e_mr_slushfund" },
+    { "Priest Alest", "e_priest_alest" },
+    { "Giant Mopiran's Shop", "e_giant_mopiran_s_shop" },
+    { "Giant Thexde", "e_giant_thexde" },
+    { "Philosopher Alsedana", "e_philosopher_alsedana" },
+    { "Dev Samieru", "e_dev_samieru" },
+    { "Kingvalley II's Shop", "e_kingvalley_ii_s_shop" },
+    { "Philosopher Samaranta", "e_philosopher_samaranta" },
+    { "Dev Naramura", "e_dev_naramura" },
+    { "Energetic Belmont's Shop", "e_energetic_belmont_s_shop" },
+    { "Priest Laydoc", "e_priest_laydoc" },
+    { "Efspi's Shop", "e_efspi_s_shop" },
+    { "Priest Ashgine", "e_priest_ashgine" },
+    { "Mud Man Qubert's Shop", "e_mud_man_qubert_s_shop" },
+    { "Philosopher Fobos", "e_philosopher_fobos" },
+    { "Draucet's Shop", "e_draucet_s_shop" },
+}
+local ENTRANCE_OF_NODE = {}  -- NPCL node id -> location name
+local ENTRANCE_LIST = {}     -- location names, stable order for the cache key
+for _, e in ipairs(NPC_ENTRANCES) do
+    local s = D.sections[e[2]]
+    local node = s and s[1] == "node" and s[2]
+    if node then
+        ENTRANCE_OF_NODE[node] = e[1]
+        ENTRANCE_LIST[#ENTRANCE_LIST + 1] = e[1]
+    end
+end
+
+-- First code on a capture item, or nil. Shop badges and other icons return
+-- their code too; callers keep only the six NPCs above.
+local function capture_item_code(item)
+    if item == nil then return nil end
+    local codes = nil
+    pcall(function() codes = item.Codes or item.ItemCodes or item.BadgeCodes end)
+    if type(codes) == "string" and codes ~= "" then
+        return (codes:match("^[^,]+"))
+    end
+    if type(codes) == "table" then
+        local first = codes[1]
+        if type(first) == "string" and first ~= "" then return first end
+    end
+    local c = nil
+    pcall(function() c = item.code end)
+    if type(c) == "string" and c ~= "" then return c end
+    for code in pairs(NPC_BY_CAPTURE) do
+        local o = nil
+        pcall(function() o = Tracker:FindObjectForCode(code) end)
+        if o ~= nil and o == item then return code end
+    end
+    local name = nil
+    pcall(function() name = item.Name end)
+    return NPC_CAPTURE_BY_NAME[name]
+end
+
+local function entrance_capture_code(location_name)
+    local ok, code = pcall(function()
+        local sec = Tracker:FindObjectForCode("@" .. location_name .. "/Entrance")
+        if not sec then return nil end
+        local item = nil
+        pcall(function() item = sec.CapturedItem end)
+        return capture_item_code(item)
+    end)
+    if ok then return code end
+    return nil
+end
+
 local function fingerprint()
     local parts = {}
     for i, c in ipairs(FINGERPRINT_CODES) do parts[i] = count(c) end
@@ -547,6 +684,14 @@ local function fingerprint()
     if has("door_shuffle_on") then
         for _, k in ipairs(ruin_door_keys()) do
             parts[#parts + 1] = k or "-"
+        end
+    end
+    -- NPC shuffle: which tracked NPC is captured on each entrance. A removed
+    -- badge changes this key, so the solve drops that NPC.
+    if has("entrance_shuffle_on") then
+        for _, name in ipairs(ENTRANCE_LIST) do
+            local code = entrance_capture_code(name)
+            parts[#parts + 1] = (code and NPC_BY_CAPTURE[code]) and code or "-"
         end
     end
     -- gate transition shuffle: stage, and the pairs the player made by clearing transitions
@@ -600,6 +745,7 @@ function LMR.solve(env)
     local gate_mode_now = gate_mode()
     local gate_shuffle = gate_mode_now > 0
     local door_shuffle = has("door_shuffle_on")
+    local npc_shuffle = has("entrance_shuffle_on")
     -- ruin door shuffle: door/exit-door node id -> node whose outgoing
     -- (arrival) clauses apply when that door is passed.  Entering door X
     -- paired with door Y brings you out of Y, i.e. the arrival clauses of
@@ -848,10 +994,24 @@ function LMR.solve(env)
                 if ENDLESS_L1 and g == pairs_map[ENDLESS_L1] then mark(EXIT_OF_TRANSITION[ENDLESS_L1]) end
             end
         end
-        -- NPC doors: vanilla NPC behind each door.  With entrance (NPC)
-        -- shuffle the real NPC is unknown to the tracker; we still assume the
-        -- vanilla one (optimistic) rather than locking out everything.
-        if IS_NPCL[id] then mark(NPC_OF[id]) end
+        -- NPC doors. With NPC shuffle off, the vanilla NPC is behind the door.
+        -- With it on, Xelpud, the Fairy Queen, and the four philosophers are
+        -- found only from a capture badge on a door this solve can reach.
+        -- Every other door still assumes its vanilla NPC, including Little
+        -- Brother (Yiegah), so that entrance is not waiting on a capture.
+        if IS_NPCL[id] then
+            local vanilla = NPC_OF[id]
+            if not (npc_shuffle and vanilla and TRACKED_NPC[vanilla]) then
+                mark(vanilla)
+            end
+            if npc_shuffle then
+                local where = ENTRANCE_OF_NODE[id]
+                if where then
+                    local npc = NPC_BY_CAPTURE[entrance_capture_code(where) or ""]
+                    if npc then mark(npc) end
+                end
+            end
+        end
         if DEFEATED_BOSS[id] then
             bosses_defeated = bosses_defeated + 1
             mark_name("Bosses Defeated: " .. bosses_defeated)
