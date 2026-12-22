@@ -2,7 +2,7 @@
 	"name": "La-Mulana Remake Randomizer",
 	"game_name": "La Mulana",
 	"platform": "pc",
-	"package_version": "0.2.0",
+	"package_version": "0.3.0",
 	"package_uid": "la_mulana_codetracker",
 	"author": "codemann8",
 	"enable_unsafe_scripting": true,
