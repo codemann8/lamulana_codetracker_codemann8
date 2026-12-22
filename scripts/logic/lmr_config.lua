@@ -2,19 +2,24 @@
 -- Edit these to match the randomizer settings of the seed you are tracking.
 --
 -- NOTE: these options are now in-tracker settings (settings popup, items/settings.json)
--- and are NOT read from here any more - the tracker setting always wins:
---   boss_difficulty (Boss Logic: Easier = MEDIUM / Harder = HARD), randomize_seals,
---   alternate_mother_ankh, automatic_mantras, subweapon_only,
+-- and are NOT read from here when that checkbox is loaded - the checkbox wins:
+--   boss_difficulty (Boss Logic: Easier = MEDIUM / Harder = HARD),
+--   randomize_seals (mode icon, seal_shuffle_on, starts off),
+--   alternate_mother_ankh, subweapon_only,
 --   glitches (Lamp Glitch, Cat Pause, Raindrop, Ice Raindrop, Pot Clip,
---   Object Zip, Screen Mash).
--- (Defaults = randomizer defaults.)  Reload the pack after changing them.
+--   Object Zip, Screen Mash),
+--   require_ice_cape_for_lava (Ice Cape for lava),
+--   require_flares_for_extinction (Flare Gun for Extinction),
+--   require_software_combo_for_key_fairy (Miracle + Mekuri for Key Fairy),
+--   damage_boosts (item / environment / enemy),
+--   reduced_boss_count (on = 7 bosses, off = 8).
+-- (Defaults below = randomizer defaults.)  Reload the pack after changing them.
 --
--- When the autotracker reads a randomized seed, it overwrites these keys
--- from the seed's settings string (scripts/autotracker.lua
--- applySeedSettings): damage_boosts, automatic_grail_points,
--- require_flares_for_extinction, require_ice_cape_for_lava,
--- require_software_combo_for_key_fairy, automatic_hardmode,
--- automatic_translations, ushumgallu_assist, reduced_boss_count.
+-- When the autotracker reads a randomized seed, it sets those checkboxes from
+-- the seed's settings string (scripts/autotracker.lua applySeedSettings). It
+-- also mirrors the same values here, and still writes the keys that have no
+-- checkbox: automatic_grail_points, automatic_hardmode, automatic_translations,
+-- ushumgallu_assist. boss_count follows reduced_boss_count (7 or 8).
 LMR_CONFIG = {
     -- Damage boosts enabled: "Item", "Environment", "Enemy"
     damage_boosts = {},

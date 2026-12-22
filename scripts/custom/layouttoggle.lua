@@ -1,11 +1,12 @@
--- Toggle shown in the Modes settings popup.
--- Clicking swaps tracker_horizontal and tracker_vertical between the default
--- arrangement and Dashboard. The window keeps looking up those two keys.
--- Each one is a layout reference, and this changes the layout it points at.
+-- Checkbox in the Tracker section of the Modes settings popup.
+-- On swaps tracker_horizontal and tracker_vertical to the Dashboard
+-- arrangement. Off points them back at the default arrangement.
+-- The window keeps looking up those two keys. Each one is a layout
+-- reference, and this changes the layout it points at.
 LayoutToggle = ActionItem:extend()
 
 function LayoutToggle:init()
-    ActionItem.init(self, "Layout", "layout_toggle", "images/settings/layout_default.png")
+    ActionItem.init(self, "Dashboard View", "layout_toggle", "images/overlays/box-solid.png")
     self:setProperty("dashboard", false)
 end
 
@@ -18,11 +19,11 @@ function LayoutToggle:isDashboard()
 end
 
 function LayoutToggle:updateIcon()
-    local image = "images/settings/layout_default.png"
     if self:isDashboard() then
-        image = "images/settings/layout_dashboard.png"
+        self.ItemInstance.Icon = ImageReference:FromPackRelativePath("images/overlays/box-solid.png", "overlay|images/overlays/overlay-x.png")
+    else
+        self.ItemInstance.Icon = ImageReference:FromPackRelativePath("images/overlays/box-solid.png")
     end
-    self.ItemInstance.Icon = ImageReference:FromPackRelativePath(image)
 end
 
 function LayoutToggle:providesCode(code)

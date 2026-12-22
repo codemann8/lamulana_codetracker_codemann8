@@ -14,7 +14,8 @@ function loadModes()
     CACHE.MODES = {
         ['gate_mode'] = GateMode(false):linkSurrogate(GateMode(true)),
         ['door_mode'] = DoorMode(false):linkSurrogate(DoorMode(true)),
-        ['entrance_mode'] = EntranceMode(false):linkSurrogate(EntranceMode(true))
+        ['entrance_mode'] = EntranceMode(false):linkSurrogate(EntranceMode(true)),
+        ['seal_mode'] = SealMode(false):linkSurrogate(SealMode(true))
     }
 end
 

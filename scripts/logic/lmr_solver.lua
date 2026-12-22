@@ -283,17 +283,45 @@ end
 
 -- In-tracker settings (items/settings.json, shown in the settings popup).
 -- These replace the same-named keys that used to live in lmr_config.lua.
--- Defaults (all stage 0) are the randomizer defaults.
+-- Defaults match the randomizer. The three requirement boxes start checked.
+-- The damage-boost boxes and reduced boss count start unchecked.
 local SETTING_CODES = {
     boss_harder = "setting_boss_harder",            -- Boss Logic: Harder (BossDifficulty.HARD); off = MEDIUM ("Easier")
-    randomize_seals = "setting_randomize_seals",
+    -- Mode icon on the main layout (scripts/modes/sealshuffle.lua). Starts off.
+    randomize_seals = "seal_shuffle_on",
     alternate_mother_ankh = "setting_alternate_mother",
-    automatic_mantras = "setting_automatic_mantras",
     subweapon_only = "setting_subweapon_only",
+    -- Checked = the randomizer requirement is on. The popup defaults are on.
+    ice_cape_lava = "setting_ice_cape_lava",
+    flare_extinction = "setting_flare_extinction",
+    fairy_combo = "setting_fairy_combo",
+    -- Checked = that damage boost is in logic. The popup defaults are off.
+    boost_item = "setting_boost_item",
+    boost_environment = "setting_boost_environment",
+    boost_enemy = "setting_boost_enemy",
+    -- Checked = 7 guardians transform the Shrine. The popup default is off (8).
+    reduced_boss = "setting_reduced_boss",
 }
 LMR.SETTING_CODES = SETTING_CODES
 local function setting(name)
     return has(SETTING_CODES[name])
+end
+
+-- nil when that checkbox is not loaded, so the caller can use LMR_CONFIG.
+local function setting_box(name)
+    local code = SETTING_CODES[name]
+    if code == nil or Tracker == nil or type(Tracker.FindObjectForCode) ~= "function" then
+        return nil
+    end
+    local ok, item = pcall(Tracker.FindObjectForCode, Tracker, code .. "_off")
+    if not ok or item == nil then return nil end
+    return has(code)
+end
+
+local function setting_or(name, fallback)
+    local value = setting_box(name)
+    if value == nil then return fallback end
+    return value
 end
 
 -- Enabled glitches (randomizer Settings.getEnabledGlitches / SUPPORTED_GLITCHES).
@@ -680,20 +708,45 @@ function LMR.solve(env)
             if g[2] == "Raindrop" then raindrop = true end
         end
     end
-    for _, b in ipairs(C.damage_boosts or {}) do mark_name("Boost: " .. b) end
+    local boosts
+    if setting_box("boost_item") == nil and setting_box("boost_environment") == nil and setting_box("boost_enemy") == nil then
+        boosts = C.damage_boosts or {}
+    else
+        boosts = {}
+        if setting_box("boost_item") then boosts[#boosts + 1] = "Item" end
+        if setting_box("boost_environment") then boosts[#boosts + 1] = "Environment" end
+        if setting_box("boost_enemy") then boosts[#boosts + 1] = "Enemy" end
+    end
+    for _, b in ipairs(boosts) do mark_name("Boost: " .. b) end
     if not C.automatic_hardmode then mark_name("Mode: Normal") end
-    if C.require_software_combo_for_key_fairy == false then mark_name("Setting: No Combo Key Fairy") end
-    if C.require_ice_cape_for_lava == false then mark_name("Setting: Lava HP") end
+    -- Checked means the combo is required. Unchecked is "Setting: No Combo Key Fairy".
+    if not setting_or("fairy_combo", C.require_software_combo_for_key_fairy ~= false) then
+        mark_name("Setting: No Combo Key Fairy")
+    end
+    -- Checked means Ice Cape is required. Unchecked is "Setting: Lava HP".
+    if not setting_or("ice_cape_lava", C.require_ice_cape_for_lava ~= false) then
+        mark_name("Setting: Lava HP")
+    end
     if C.automatic_grail_points then mark_name("Setting: Autoread Grail") end
-    if setting("automatic_mantras") then mark_name("Setting: Skip Mantras") end
     if C.automatic_translations then mark_name("Setting: La-Mulanese") end
     if C.ushumgallu_assist ~= false then mark_name("Setting: Ushumgallu Assist") end
-    if C.require_flares_for_extinction == false then mark_name("Setting: Flareless Extinction") end
+    -- Checked means the Flare Gun is required. Unchecked is flareless Extinction.
+    local require_flares = setting_or("flare_extinction", C.require_flares_for_extinction ~= false)
+    if not require_flares then mark_name("Setting: Flareless Extinction") end
     if C.featherless then mark_name("Setting: Featherless") end
     if C.fools2020 then mark_name("Setting: Fools2020") end
     if C.fools2021 then mark_name("Setting: Fools2021") else mark_name("Setting: Not Fools2021") end
-    if C.reduced_boss_count then mark_name("Setting: Reduced Boss Count") end
-    mark_name("Setting: " .. tostring(C.boss_count or 8) .. " Bosses")
+    -- The checkbox wins. On is 7 bosses; off is 8. With no checkbox, a reduced
+    -- seed still uses 7 unless lmr_config names some other count.
+    local reduced = setting_or("reduced_boss", C.reduced_boss_count == true)
+    if reduced then mark_name("Setting: Reduced Boss Count") end
+    local bosses = C.boss_count or 8
+    if setting_box("reduced_boss") ~= nil then
+        bosses = reduced and 7 or 8
+    elseif reduced and bosses == 8 then
+        bosses = 7
+    end
+    mark_name("Setting: " .. tostring(bosses) .. " Bosses")
     mark_name("Setting: Normal Pushing")
     if not raindrop then mark_name("Setting: No Raindrop") end
     mark_name(gate_shuffle and "Setting: Random Transitions" or "Setting: Nonrandom Transitions")
@@ -717,7 +770,7 @@ function LMR.solve(env)
     mark_name(start[3] and "Setting: Frontside Start" or "Setting: Backside Start")
     -- start-specific starting item (Settings.getStartingItemsIncludingCustom):
     -- Twin Statue (Twin front), Plane Model (Goddess), Flare Gun (Extinction, unless flareless)
-    if start[4] and not (start[4] == ID["Flare Gun"] and C.require_flares_for_extinction == false) then
+    if start[4] and not (start[4] == ID["Flare Gun"] and not require_flares) then
         mark(start[4])
     end
 

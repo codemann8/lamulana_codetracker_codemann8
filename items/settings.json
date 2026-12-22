@@ -24,28 +24,6 @@
 			}
 		]
 	},
-	// Randomize Seals. Starts on (a popular option). The autotracker sets it
-	// from the seed's randomizer settings string when that can be read.
-	{
-		"name": "Randomize Seals",
-		"type": "progressive",
-		"allow_disabled": false,
-		"loop": true,
-		"initial_stage_idx": 1,
-		"stages": [
-			{
-				"img": "images/overlays/box-solid.png",
-				"inherit_codes": false,
-				"codes": "setting_randomize_seals_off"
-			},
-			{
-				"img": "images/overlays/box-solid.png",
-				"img_mods": "overlay|images/overlays/overlay-x.png",
-				"inherit_codes": false,
-				"codes": "setting_randomize_seals"
-			}
-		]
-	},
 	// Alternate Mother Ankh (9th Ankh Jewel instead of empowered Key Sword)
 	{
 		"name": "Alternate Mother Ankh",
@@ -63,26 +41,6 @@
 				"img_mods": "overlay|images/overlays/overlay-x.png",
 				"inherit_codes": false,
 				"codes": "setting_alternate_mother"
-			}
-		]
-	},
-	// Automatic Mantras (randomizer "Skip Mantras")
-	{
-		"name": "Automatic Mantras",
-		"type": "progressive",
-		"allow_disabled": false,
-		"loop": true,
-		"stages": [
-			{
-				"img": "images/overlays/box-solid.png",
-				"inherit_codes": false,
-				"codes": "setting_automatic_mantras_off"
-			},
-			{
-				"img": "images/overlays/box-solid.png",
-				"img_mods": "overlay|images/overlays/overlay-x.png",
-				"inherit_codes": false,
-				"codes": "setting_automatic_mantras"
 			}
 		]
 	},
@@ -244,6 +202,153 @@
 				"img_mods": "overlay|images/overlays/overlay-x.png",
 				"inherit_codes": false,
 				"codes": "setting_glitch_screen_mash"
+			}
+		]
+	},
+
+	// Require Ice Cape to swim in lava. On (default) matches the randomizer.
+	// Off marks "Setting: Lava HP": enough health can cross lava instead.
+	{
+		"name": "Ice Cape for Lava",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"initial_stage_idx": 1,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_ice_cape_lava_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_ice_cape_lava"
+			}
+		]
+	},
+	// Require Flare Gun (with ammo) to light Chamber of Extinction. On is the default.
+	// Off marks "Setting: Flareless Extinction", and an Extinction start does not begin with the Flare Gun.
+	{
+		"name": "Flare Gun for Extinction",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"initial_stage_idx": 1,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_flare_extinction_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_flare_extinction"
+			}
+		]
+	},
+	// Key Fairy chests and doors expect miracle.exe and mekuri.exe. On is the default.
+	// Off marks "Setting: No Combo Key Fairy": fairies unlocked is enough.
+	{
+		"name": "Miracle + Mekuri for Key Fairy",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"initial_stage_idx": 1,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_fairy_combo_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_fairy_combo"
+			}
+		]
+	},
+	// Damage-boost logic. Each box puts that boost's routes in logic.
+	// All three start off, which is the randomizer default.
+	{
+		"name": "Item Damage Boost",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_boost_item_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_boost_item"
+			}
+		]
+	},
+	{
+		"name": "Environment Damage Boost",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_boost_environment_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_boost_environment"
+			}
+		]
+	},
+	{
+		"name": "Enemy Damage Boost",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_boost_enemy_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_boost_enemy"
+			}
+		]
+	},
+	// On: 7 guardians transform the Shrine, and the Holy Grail empowers from the True Shrine tablet.
+	// Off (default): 8 guardians.
+	{
+		"name": "Reduced Boss Count",
+		"type": "progressive",
+		"allow_disabled": false,
+		"loop": true,
+		"stages": [
+			{
+				"img": "images/overlays/box-solid.png",
+				"inherit_codes": false,
+				"codes": "setting_reduced_boss_off"
+			},
+			{
+				"img": "images/overlays/box-solid.png",
+				"img_mods": "overlay|images/overlays/overlay-x.png",
+				"inherit_codes": false,
+				"codes": "setting_reduced_boss"
 			}
 		]
 	}

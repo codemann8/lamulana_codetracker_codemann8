@@ -3,6 +3,96 @@
     // a "settings"-style button_popup in tracker.json opens shared_settings / shared_v_settings.
     // Checkbox = 2-stage progressive item (box / box + X); multichoice = progressive item.
     // The items live in items/settings.json and are read by scripts/logic/lmr_solver.lua.
+    // Modes uses the full banner items (gate_shuffle, not gate_shuffle_small).
+    "settings_modes": {
+        "type": "array",
+        "orientation": "vertical",
+        "v_alignment": "top",
+        "margin": "10,2,10,2",
+        "content": [
+            {
+                "type": "text",
+                "h_alignment": "left",
+                "margin": "0,0,0,2",
+                "text": "Modes:"
+            },
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "array",
+                        "orientation": "horizontal",
+                        "margin": "0,0,0,0",
+                        "content": [
+                            {
+                                "type": "group",
+                                "header": "Gate Transitions",
+                                "header_background": "#3e4b57",
+                                "content": [
+                                    {
+                                        "type": "item",
+                                        "margin": "-5,-5,-5,-1",
+                                        "height": 48,
+                                        "item": "gate_shuffle"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "group",
+                                "header": "Ruin Doors",
+                                "header_background": "#3e4b57",
+                                "margin": "4,0,0,0",
+                                "content": [
+                                    {
+                                        "type": "item",
+                                        "margin": "-5,-5,-5,-1",
+                                        "height": 48,
+                                        "item": "door_shuffle"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "array",
+                        "orientation": "horizontal",
+                        "margin": "0,0,0,0",
+                        "content": [
+                            {
+                                "type": "group",
+                                "header": "Entrances/NPCs",
+                                "header_background": "#3e4b57",
+                                "content": [
+                                    {
+                                        "type": "item",
+                                        "margin": "-5,-5,-5,-1",
+                                        "height": 48,
+                                        "item": "entrance_shuffle"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "group",
+                                "header": "Seals",
+                                "header_background": "#3e4b57",
+                                "margin": "4,0,0,0",
+                                "content": [
+                                    {
+                                        "type": "item",
+                                        "margin": "-5,-5,-5,-1",
+                                        "height": 48,
+                                        "item": "seal_shuffle"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
     "settings_logic": {
         "type": "array",
         "orientation": "vertical",
@@ -45,7 +135,7 @@
                 "content": [
                     {
                         "type": "item",
-                        "item": "setting_randomize_seals_off",
+                        "item": "setting_ice_cape_lava_off",
                         "width": 20
                     },
                     {
@@ -53,9 +143,86 @@
                         "h_alignment": "left",
                         "v_alignment": "center",
                         "margin": "4,0,0,2",
-                        "text": "Randomize Seals"
+                        "text": "Ice Cape for lava"
                     }
                 ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_flare_extinction_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Flare Gun for Extinction"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_fairy_combo_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Miracle + Mekuri for Key Fairy"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_subweapon_only_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Subweapon-Only Boss Logic"
+                    }
+                ]
+            }
+        ]
+    },
+    "settings_gameplay": {
+        "type": "array",
+        "orientation": "vertical",
+        "v_alignment": "top",
+        "margin": "10,2,10,2",
+        "content": [
+            {
+                "type": "text",
+                "h_alignment": "left",
+                "margin": "0,0,0,2",
+                "text": "Gameplay:"
             },
             {
                 "type": "array",
@@ -87,7 +254,7 @@
                 "content": [
                     {
                         "type": "item",
-                        "item": "setting_automatic_mantras_off",
+                        "item": "setting_reduced_boss_off",
                         "width": 20
                     },
                     {
@@ -95,7 +262,50 @@
                         "h_alignment": "left",
                         "v_alignment": "center",
                         "margin": "4,0,0,2",
-                        "text": "Automatic Mantras"
+                        "text": "Reduced boss count (7 bosses)"
+                    }
+                ]
+            },
+            {
+                "type": "item",
+                "item": "start_random_item",
+                "h_alignment": "left",
+                "margin": "0,4,0,0",
+                "width": 90,
+                "height": 30
+            }
+        ]
+    },
+    "settings_damage_boost": {
+        "type": "array",
+        "orientation": "vertical",
+        "v_alignment": "top",
+        "margin": "10,2,10,2",
+        "content": [
+            {
+                "type": "text",
+                "h_alignment": "left",
+                "margin": "0,0,0,2",
+                "text": "Damage Boost:"
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_boost_item_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Item (Bomb or Caltrops)"
                     }
                 ]
             },
@@ -108,7 +318,7 @@
                 "content": [
                     {
                         "type": "item",
-                        "item": "setting_subweapon_only_off",
+                        "item": "setting_boost_environment_off",
                         "width": 20
                     },
                     {
@@ -116,7 +326,28 @@
                         "h_alignment": "left",
                         "v_alignment": "center",
                         "margin": "4,0,0,2",
-                        "text": "Subweapon-Only Boss Logic"
+                        "text": "Environment"
+                    }
+                ]
+            },
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "setting_boost_enemy_off",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Enemy"
                     }
                 ]
             }
@@ -293,14 +524,28 @@
                 "type": "text",
                 "h_alignment": "left",
                 "margin": "0,0,0,2",
-                "text": "Layout:"
+                "text": "Tracker:"
             },
             {
-                "type": "item",
-                "item": "layout_toggle",
-                "h_alignment": "left",
-                "width": 90,
-                "height": 30
+                "type": "array",
+                "orientation": "horizontal",
+                "v_alignment": "center",
+                "margin": "0,0,0,1",
+                "scale": 0.75,
+                "content": [
+                    {
+                        "type": "item",
+                        "item": "layout_toggle",
+                        "width": 20
+                    },
+                    {
+                        "type": "text",
+                        "h_alignment": "left",
+                        "v_alignment": "center",
+                        "margin": "4,0,0,2",
+                        "text": "Dashboard View"
+                    }
+                ]
             }
         ]
     },
@@ -309,7 +554,7 @@
         "background": "#60303030",
         "v_alignment": "top",
         "h_alignment": "center",
-        "margin": 0,
+        "margin": "0,10,0,10",
         "scale": 1.75,
         "content": [
             {
@@ -317,9 +562,15 @@
                 "orientation": "vertical",
                 "content": [
                     {
+                        "type": "layout",
+                        "key": "settings_modes",
+                        "h_alignment": "left",
+                        "margin": "10,0,0,0"
+                    },
+                    {
                         "type": "array",
                         "orientation": "horizontal",
-                        "margin": 10,
+                        "margin": "10,0,10,0",
                         "content": [
                             {
                                 "type": "array",
@@ -328,6 +579,10 @@
                                     {
                                         "type": "layout",
                                         "key": "settings_logic"
+                                    },
+                                    {
+                                        "type": "layout",
+                                        "key": "settings_gameplay"
                                     }
                                 ]
                             },
@@ -338,27 +593,20 @@
                                     {
                                         "type": "layout",
                                         "key": "settings_glitches"
+                                    },
+                                    {
+                                        "type": "layout",
+                                        "key": "settings_damage_boost"
                                     }
                                 ]
                             }
                         ]
                     },
                     {
-                        "type": "itemgrid",
-                        "h_alignment": "left",
-                        "dock": "top",
-                        "item_margin": "1,1",
-                        "item_height": 30,
-                        "item_width": 90,
-                        "rows": [
-                            [
-                                "start_random_item"
-                            ]
-                        ]
-                    },
-                    {
                         "type": "layout",
-                        "key": "settings_layout"
+                        "key": "settings_layout",
+                        "h_alignment": "left",
+                        "margin": "10,0,0,0"
                     }
                 ]
             }
@@ -369,7 +617,7 @@
         "background": "#60303030",
         "v_alignment": "top",
         "h_alignment": "center",
-        "margin": 0,
+        "margin": "0,10,0,10",
         "scale": 1.75,
         "content": [
             {
@@ -379,7 +627,16 @@
                 "content": [
                     {
                         "type": "layout",
+                        "key": "settings_modes",
+                        "h_alignment": "left"
+                    },
+                    {
+                        "type": "layout",
                         "key": "settings_logic"
+                    },
+                    {
+                        "type": "layout",
+                        "key": "settings_gameplay"
                     },
                     {
                         "type": "layout",
@@ -387,7 +644,12 @@
                     },
                     {
                         "type": "layout",
-                        "key": "settings_layout"
+                        "key": "settings_damage_boost"
+                    },
+                    {
+                        "type": "layout",
+                        "key": "settings_layout",
+                        "h_alignment": "left"
                     }
                 ]
             }

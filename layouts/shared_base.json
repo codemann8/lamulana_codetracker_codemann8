@@ -138,7 +138,8 @@
 			[
 				"gate_shuffle_small",
 				"door_shuffle_small",
-				"entrance_shuffle_small"
+				"entrance_shuffle_small",
+				"seal_shuffle_small"
 			]
 		]
 	},

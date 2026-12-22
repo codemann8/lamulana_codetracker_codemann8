@@ -1395,7 +1395,26 @@ local function applySeedSettings(settings)
     end
     local b1 = settings.booleans
     local b2 = settings.booleans2
-    setSetting("setting_randomize_seals", seedBit(b2, 9))
+    -- Mode icons. A hand change sticks until the settings string changes,
+    -- same as the popup checkboxes. Gate stage 2 is one-way transitions.
+    local function setMode(code, stage)
+        local item = Tracker:FindObjectForCode(code)
+        if item == nil or item.ItemState == nil or item.ItemState.setStateExternal == nil then
+            return
+        end
+        if item.ItemState:getState() ~= stage then
+            item.ItemState:setStateExternal(stage)
+            changed[#changed + 1] = code .. "=" .. tostring(stage)
+        end
+    end
+    local gateStage = 0
+    if seedBit(b1, 24) then
+        gateStage = seedBit(b1, 26) and 2 or 1
+    end
+    setMode("gate_shuffle", gateStage)
+    setMode("door_shuffle", seedBit(b1, 20) and 1 or 0)
+    setMode("entrance_shuffle", seedBit(b2, 10) and 1 or 0)
+    setMode("seal_shuffle", seedBit(b2, 9) and 1 or 0)
     setSetting("setting_alternate_mother", seedBit(b1, 28))
     -- Subweapon-only logic is also forced when no main weapon is left
     -- (Main.isSubweaponOnly), which only Remove Main Weapons (bit 23)
@@ -1417,12 +1436,25 @@ local function applySeedSettings(settings)
     for i, code in ipairs(SEED_GLITCH_CODES) do
         setSetting(code, seedBit(settings.glitches, i - 1))
     end
-    -- Settings that have no tracker item live in LMR_CONFIG. These are
-    -- the Main.getStartingNodes inputs the string carries.
+    -- Same bit order as DataFromFile.POSSIBLE_DBOOSTS: Item, Environment, Enemy.
+    local boostOn = {}
+    for i, name in ipairs(SEED_DAMAGE_BOOSTS) do
+        boostOn[name] = seedBit(settings.damageBoosts, i - 1)
+    end
+    setSetting("setting_ice_cape_lava", seedBit(b1, 7))
+    setSetting("setting_flare_extinction", seedBit(b1, 6))
+    setSetting("setting_fairy_combo", seedBit(b1, 8))
+    setSetting("setting_boost_item", boostOn.Item == true)
+    setSetting("setting_boost_environment", boostOn.Environment == true)
+    setSetting("setting_boost_enemy", boostOn.Enemy == true)
+    local reducedBoss = seedBit(b2, 8)
+    setSetting("setting_reduced_boss", reducedBoss)
+    -- Mirror the checkboxes, and keep the settings that have no checkbox.
+    -- The solver reads the checkbox when it is loaded.
     if type(LMR_CONFIG) == "table" then
         local boosts = {}
-        for i, name in ipairs(SEED_DAMAGE_BOOSTS) do
-            if seedBit(settings.damageBoosts, i - 1) then
+        for _, name in ipairs(SEED_DAMAGE_BOOSTS) do
+            if boostOn[name] then
                 boosts[#boosts + 1] = name
             end
         end
@@ -1434,7 +1466,8 @@ local function applySeedSettings(settings)
         LMR_CONFIG.automatic_hardmode = seedBit(b1, 10)
         LMR_CONFIG.automatic_translations = seedBit(b1, 13)
         LMR_CONFIG.ushumgallu_assist = seedBit(b1, 19)
-        LMR_CONFIG.reduced_boss_count = seedBit(b2, 8)
+        LMR_CONFIG.reduced_boss_count = reducedBoss
+        LMR_CONFIG.boss_count = reducedBoss and 7 or 8
     end
     if type(LMR) == "table" and type(LMR.invalidate) == "function" then
         LMR.invalidate()
@@ -1748,8 +1781,21 @@ end
 -- to uncollected until that one is set.
 -- Reduced Boss Count reads reducedFlag. The normal flag is already 1 in that
 -- save and does not change when the tablet is read.
+-- A ready seed follows the settings checkbox, so a hand change is used on
+-- the next pass. Vanilla and a seed that has not loaded yet do not.
+local function reducedBossActive()
+    if track.seedState ~= "ready" then
+        return false
+    end
+    local item = Tracker:FindObjectForCode("setting_reduced_boss_off")
+    if item ~= nil then
+        return item.CurrentStage == 1
+    end
+    return track.reducedBoss == true
+end
+
 local function applyGrailTablets(segment)
-    local reduced = track.reducedBoss == true
+    local reduced = reducedBossActive()
     local defeated = nil
     for _, row in ipairs(GRAIL_TABLETS) do
         local flag = row.flag
