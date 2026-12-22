@@ -2,7 +2,7 @@ DATA = {}
 
 DATA.FIELD_MAPS = {
     [0] = "map_guidance",
-    [1] = "map_surface",
+    [1] = "map_surface", [22] = "map_surface", -- Surface (day and night)
     [2] = "map_mausoleum",
     [3] = "map_sun",
     [4] = "map_sky",
@@ -18,6 +18,6 @@ DATA.FIELD_MAPS = {
     [14] = "map_ruin",
     [15] = "map_birth", [16] = "map_birth", -- Chamber of Birth, swords half and Skanda half
     [17] = "map_dimension",
-    [19] = "map_time",
+    [19] = "map_time", [20] = "map_time", [21] = "map_time", -- Gate of Time (Mausoleum, Guidance, Surface)
     [23] = "map_hell", [24] = "map_hell" -- Hell Temple
 }
