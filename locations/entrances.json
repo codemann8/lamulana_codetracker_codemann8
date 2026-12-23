@@ -612,6 +612,42 @@
 		]
 	},
 	{
+		"name": "Gyonin's Secret Shop",
+		"parent": "Sky Waterfall",
+		"chest_unopened_img": "images/objects/entrance.png",
+		"chest_opened_img": "images/objects/entrance.png",
+		"map_locations": [
+			{
+				"map": "spring_in_the_sky",
+				"x": 2113,
+				"y": 1540,
+				"badge_size": 240,
+				"badge_alignment": "center"
+			},
+			{
+				"map": "world",
+				"x": 1223,
+				"y": 1032,
+				"badge_size": 60,
+				"badge_alignment": "center"
+			}
+		],
+		"sections": [
+			{
+				"name": "Entrance",
+				"access_rules": ["$lmr|e_gyonin_s_secret_shop"],
+				"visibility_rules": [
+					"entrance_shuffle_on"
+				],
+				"capture_item": true,
+				"capture_badge_offset": "0, 0",
+				"clear_on_capture": true,
+				"capture_item_layout": "capture_entrance_grid",
+				"item_count": 1
+			}
+		]
+	},
+	{
 		"name": "Philosopher Giltoriyo",
 		"parent": "Sky Main",
 		"chest_unopened_img": "images/objects/entrance.png",

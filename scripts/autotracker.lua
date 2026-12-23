@@ -133,6 +133,8 @@
 --   separate byte. SEALS rows are those doors. need is the lowest value
 --   that means the door is broken. The default is 1. A row with flags
 --   instead of flag clears only when every listed byte is nonzero.
+--   A row with mask clears when that one bit of the flag byte is set.
+--   The four Mother Boss doors share flag 0x2de that way.
 --   That sets the seal's cleared property. The ankh drawn on the icon
 --   stays a hand check, because the broken byte does not say which ankh
 --   the door wants. A reload that drops the byte clears it again. A hand
@@ -555,12 +557,19 @@ local SHOPS = {
 -- Mulbruk (0x18e) and the fish shop (0x197) are already 1 before the
 -- seal is hit. The seal write assigns 2.
 -- Extinction's chest door assigns 1 to 0x1c8. The perma-light byte
--- 0x1c2 is shared with the Birth door: Birth assigns 1, and the
--- Extinction perma-light assigns 2. The one icon waits until both
--- bytes are nonzero.
+-- 0x1c2 is shared. The Birth door (screen 15-03-00, Seal L7) assigns
+-- 1 when the byte is 0. The Extinction perma-light (Seal L3) assigns
+-- 2 only when the byte is already 1, so 1, 2, and 3 all mean the
+-- Birth door is broken. The Extinction chest icon still waits until
+-- both bytes are nonzero. The Birth icon is seal_birth.
 -- The quad icons are the four seals in Sakit's room. The Crystal Skull
--- door is the spike icon. The True Shrine mother ankh seals are four
--- bits of flag 0x2de and have no icon here.
+-- door is the spike icon. Mother Boss 1-4 are the True Shrine ankh
+-- seals on screen 18-03-00. Randomize Seals changes arg 0, the sigil
+-- the door shows. It does not move the flag write. Vanilla script.rcd
+-- and SealRandomizer.getSealNode agree on which door writes which bit
+-- of flag 0x2de: Origin O8 sets 0x1, Birth B7 sets 0x2, Life L8 sets
+-- 0x4, and Death D6 sets 0x8. Each write also adds 1 to count 0x2b6.
+-- mask is that one bit. The door is broken when the bit is set.
 local SEALS = {
     { code = "seal_surface_waterfall", flag = 0x14a },
     { code = "seal_surface_hotspring", flag = 0x14d },
@@ -584,6 +593,11 @@ local SEALS = {
     { code = "seal_mother_quad3", flag = 0x38f },
     { code = "seal_mother_quad4", flag = 0x390 },
     { code = "seal_mother_spike", flag = 0x211 },
+    { code = "seal_mother_boss1", flag = 0x2de, mask = 0x1 }, -- Origin, Seal O8
+    { code = "seal_mother_boss2", flag = 0x2de, mask = 0x2 }, -- Birth, Seal B7
+    { code = "seal_mother_boss3", flag = 0x2de, mask = 0x4 }, -- Life, Seal L8
+    { code = "seal_mother_boss4", flag = 0x2de, mask = 0x8 }, -- Death, Seal D6
+    { code = "seal_birth", flag = 0x1c2 }, -- Birth door sets 1; 2 and 3 come later
 }
 
 -- Grail tablets: GrailTablet items (active 1 = uncollected, 0 = collected).
@@ -1696,8 +1710,10 @@ local function syncSeal(code, broken)
     end
 end
 
--- A flags row is broken only when every byte is nonzero. A flag row
--- is broken when the byte has reached need. Omitted need means 1.
+-- A flags row is broken only when every byte is nonzero. A mask row
+-- is broken when that one bit of the flag byte is set. mask is a
+-- power of two. A flag row is broken when the byte has reached need.
+-- Omitted need means 1.
 local function sealIsBroken(segment, row)
     if row.flags ~= nil then
         for _, flag in ipairs(row.flags) do
@@ -1707,11 +1723,15 @@ local function sealIsBroken(segment, row)
         end
         return true
     end
+    local value = readFlag(segment, row.flag)
+    if type(row.mask) == "number" and row.mask > 0 then
+        return math.floor(value / row.mask) % 2 == 1
+    end
     local need = row.need or 1
     if type(need) ~= "number" or need < 1 then
         need = 1
     end
-    return readFlag(segment, row.flag) >= need
+    return value >= need
 end
 
 local tabletApplied = {}

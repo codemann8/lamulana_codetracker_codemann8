@@ -70,6 +70,12 @@ function loadSealLocations()
     SealLocation("Mother Quad Seal 3", "mother_quad3", "L")
     SealLocation("Mother Quad Seal 4", "mother_quad4", "D")
     SealLocation("Mother Spike Chest Seal", "mother_spike", "L")
+    -- Same corner order as the Sakit quad: O B / L D.
+    SealLocation("Mother Boss 1", "mother_boss1", "O")
+    SealLocation("Mother Boss 2", "mother_boss2", "B")
+    SealLocation("Mother Boss 3", "mother_boss3", "L")
+    SealLocation("Mother Boss 4", "mother_boss4", "D")
+    SealLocation("Extinction Lightswitch", "birth", "L")
 end
 
 function loadGrailTablets()

@@ -525,13 +525,26 @@ local function ruin_door_keys()
     return keys
 end
 
--- Ruin door shuffle: a door captured as Door A or Door B has no lock and does
--- not need the Bronze Mirror (to view its pin or to pass through it).  Every
--- other ruin door (uncaptured, Door 1-8, Fairy Door) still needs the mirror.
+-- Ruin door shuffle: a door captured as Door A, Door B, or Fairy Door does
+-- not need the Bronze Mirror (Door A/B have no lock; Fairy Door still needs
+-- Key Fairy access + Isis' Pendant).  Uncaptured doors and Door 1-8 still
+-- need the mirror.
+-- Dimensional Corridor ruin door ("Dimension To Endless Door", Door: B8 and
+-- Exit: Door B8): the randomizer never puts a lock on the Dimensional side
+-- (randomizeBosses skips a door located in Dimensional Corridor), so that door
+-- is always open from inside Dimensional Corridor: no Bronze Mirror and no
+-- captured lock to view it or to leave through it.  Its partner door keeps its
+-- own captured lock (and mirror rule) for going back the other way.
+local DIMENSION_DOOR = ID["Door: B8"]
+local DIMENSION_EXIT_DOOR = ID["Exit: Door B8"]
+local function ruin_dimension_free(t)
+    return t ~= nil and (t == DIMENSION_DOOR or t == DIMENSION_EXIT_DOOR)
+end
+
 local function ruin_ab_free(t, keys)
     local i = RUIN_DOOR_INDEX[t]
     local k = i and keys[i]
-    return k == "A" or k == "B"
+    return k == "A" or k == "B" or k == "F"
 end
 
 -- NPC shuffle is entrance_shuffle_on. These six NPCs are not assumed to be
@@ -587,6 +600,7 @@ local NPC_ENTRANCES = {
     { "Usas VI's Shop", "e_usas_vi_s_shop" },
     { "Priest Madomono", "e_priest_madomono" },
     { "Gyonin's Shop", "e_gyonin_s_shop" },
+    { "Gyonin's Secret Shop", "e_gyonin_s_secret_shop" },
     { "Philosopher Giltoriyo", "e_philosopher_giltoriyo" },
     { "Priest Hidlyda", "e_priest_hidlyda" },
     { "Nemesistwo's Shop", "e_nemesistwo_s_shop" },
@@ -781,6 +795,7 @@ function LMR.solve(env)
     -- ruin door shuffle: Door A / Door B captures waive the Bronze Mirror
     local ruin_keys_now = door_shuffle and ruin_door_keys() or nil
     local function ruin_needs_mirror(dc)
+        if ruin_dimension_free(dc.t) then return false end
         if ruin_keys_now and ruin_ab_free(dc.t, ruin_keys_now) then return false end
         return true
     end
@@ -809,6 +824,7 @@ function LMR.solve(env)
             elseif k == "F" then
                 for _, r in ipairs(RUIN_FAIRY[ID[d[2]]] or {}) do lock[#lock + 1] = r end
             end
+            if ruin_dimension_free(ID[d[2]]) then lock = {} end
             local door = ID[d[2]]
             local exit_door = ID["Exit: Door " .. d[2]:sub(7)]
             if door then ruin_lock[door] = lock end
@@ -839,14 +855,8 @@ function LMR.solve(env)
         pairs_map = D.vanilla_pairs
     end
 
-    -- starting nodes (Main.getStartingNodes)
-    local weapon = C.starting_weapon or "Whip"
-    mark_name(weapon)
+    -- starting nodes (Main.getStartingNodes; weapons come strictly from tracker items)
     mark_name("State: Pre-Escape")
-    if weapon ~= "Whip" and D.ammo_weapon[ID[weapon .. " Ammo"] or 0] then
-        mark_name(weapon .. " Ammo")
-        if weapon == "Pistol" then mark_name("Attack: Pistol") end
-    end
     local raindrop = false
     for _, g in ipairs(GLITCH_CODES) do
         if has(g[1]) then
@@ -950,10 +960,11 @@ function LMR.solve(env)
     -- all four sigils are owned. With Randomize Seals off, the icon is hidden
     -- and the same code reports the vanilla sigil given to SealLocation, or
     -- open if the door is marked broken. Nothing learned from script.rcd is
-    -- applied. Doors with an empty code have no icon (the True Shrine mother
-    -- seals, and the Birth and Extinction perma-light seals), so those stay
-    -- on the non-random vanilla sigil, or on all four sigils when seals are
-    -- randomized.
+    -- applied. The Extinction perma-light (Seal L3) still has an empty
+    -- code, so it stays on the non-random vanilla sigil, or on all four
+    -- sigils when seals are randomized. Extinction Lightswitch is the
+    -- Birth copy, Seal L7. The Mother Boss icons are Seal O8, B7, L8,
+    -- and D6.
     for _, s in ipairs(D.seal_slots) do
         local id, vtype, code = s[1], s[2], s[3]
         local ok = false
@@ -1034,7 +1045,12 @@ function LMR.solve(env)
             fired[ID["Door: F8"]] = true
         end
         if door_shuffle and IS_DOOR[t] then
-            if not ruin_lock_ok(t) then
+            -- Leaving Dimensional Corridor through its ruin door is always open: the
+            -- partner door's "Exit: Door" leads to "Exit: Door F8" (escape from
+            -- Dimensional Corridor [Grail]), so that exit link ignores the partner
+            -- door's captured lock.  Entering Dimensional Corridor the other way
+            -- (location graph, partner "Door:" -> "Door: F8") keeps the partner's lock.
+            if not ruin_lock_ok(t) and not (ruin_links[t] == ENDLESS_EXIT_DOOR and t ~= ENDLESS_EXIT_DOOR) then
                 -- reachable, but the captured icon's lock is still closed
                 ruin_pending[t] = ci
                 return
@@ -1134,7 +1150,7 @@ function LMR.solve(env)
         while opened do
             opened = false
             for t, ci in pairs(ruin_pending) do
-                if ruin_lock_ok(t) then
+                if ruin_lock_ok(t) or (ruin_links[t] == ENDLESS_EXIT_DOOR and t ~= ENDLESS_EXIT_DOOR) then
                     ruin_pending[t] = nil
                     opened = true
                     local dest = ruin_links[t]
@@ -1258,9 +1274,14 @@ local function section_ok(sid)
         return true
     elseif kind == "out" then
         -- gate: can we get to it from this side?
+        -- Time To Goddess is a one-way drop. The node still fires so the drop
+        -- still links, but the pin is never a place you can check.
+        if sid == "g_time_to_goddess_gate" then return false end
         return LMR.fired[s[2]] == true
     elseif kind == "door" then
         -- door: can we reach it from this side and open it (guardian + mirror)?
+        -- Dimension To Endless is a one-way drop. Same as the Time gate above.
+        if sid == "d_dimension_to_endless_door" then return false end
         return LMR.fired[s[2]] == true
     end
     return false

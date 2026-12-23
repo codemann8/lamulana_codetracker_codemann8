@@ -1365,7 +1365,9 @@ LMR_DATA.clauses = {
   {403,313,380,114,339,381,382,383,384},
   {403,313,18,114,15},
   {403,313,18,114,339},
-  {403,313,318,114,15},
+  -- Shrine Transformed does not remove the skull wall. The Death Seal chest
+  -- stays behind Remove Shrine Skulls (Dragon Bone, yagomap.exe, yagostr.exe,
+  -- and the Shrine map) or Raindrop. The old clause was {403,313,318,114,15}.
   {404,1,3,405},
   {404,1,3,18},
   {406,307,380,405,407,114,381,382,383,384},
@@ -1590,7 +1592,8 @@ LMR_DATA.clauses = {
   {33,28,34},
   {434,257,266,263},
   {581,109,338,183,313,216,184,380,381,382,383,384},
-  {581,109,338,183,313,216,184,318},
+  -- Same skull wall as the Death Seal chest. Shrine Transformed is not a bypass.
+  -- The old clause was {581,109,338,183,313,216,184,318}.
   {581,109,338,183,313,216,184,18},
   {581,582},
   {583,185},
@@ -3374,9 +3377,8 @@ LMR_DATA.clauses = {
   {882,280},
   {322,205,642},
   {883,206},
-  {1008,380}, -- hand-added: Seal room open, as in the Learn La-Mulanese and Death Seal rules
-  {1008,318},
-  {1008,18},
+  {1008,380}, -- hand-added: skulls removed (Dragon Bone, yagomap.exe, yagostr.exe, Shrine map)
+  {1008,18}, -- Raindrop. Shrine Transformed does not open this room.
 }
 -- vanilla transition destinations (TransitionGateRandomizer)
 LMR_DATA.vanilla_pairs = {
@@ -3620,27 +3622,27 @@ LMR_DATA.seal_slots = {
   {537, "O", "seal_sky_bahamut"},
   {930, "O", "seal_endless"},
   {501, "O", "seal_mother_quad1"},
-  {600, "O", ""},
+  {600, "O", "seal_mother_boss1"},
   {506, "B", "seal_sky_chest"},
   {395, "B", "seal_inferno"},
   {443, "B", "seal_extinction"},
   {502, "B", "seal_mother_quad2"},
   {46, "B", "seal_illusion"},
   {130, "B", "seal_moonlight"},
-  {601, "B", ""},
+  {601, "B", "seal_mother_boss2"},
   {333, "L", "seal_guidance"},
   {959, "L", "seal_surface_hotspring"},
   {683, "L", ""},
   {402, "L", "seal_mother_spike"},
   {503, "L", "seal_mother_quad3"},
   {424, "L", "seal_graveyard"},
-  {682, "L", ""},
-  {602, "L", ""},
+  {682, "L", "seal_birth"},
+  {602, "L", "seal_mother_boss3"},
   {911, "D", "seal_sun_shop"},
   {504, "D", "seal_mother_quad4"},
   {609, "D", "seal_ruin"},
   {496, "D", "seal_dimension"},
-  {603, "D", ""},
+  {603, "D", "seal_mother_boss4"},
 }
 LMR_DATA.start_locations = {
   ["start_unknown"]={1, 7, true},
@@ -4001,6 +4003,9 @@ LMR_DATA.sections = {
   ["e_usas_vi_s_shop"]={"node", 909},
   ["e_priest_madomono"]={"node", 907},
   ["e_gyonin_s_shop"]={"node", 914},
+  -- Alt fishman door. Shop 12 Alt. Fishman Shop Seal (O4), Helmet, upper sky,
+  -- and Fairy: Spring in the Sky (Key Fairy Access, Isis' Pendant, upper sky).
+  ["e_gyonin_s_secret_shop"]={"node", 916},
   ["e_philosopher_giltoriyo"]={"node", 913},
   ["e_priest_hidlyda"]={"node", 912},
   ["e_nemesistwo_s_shop"]={"node", 919},
@@ -4039,7 +4044,8 @@ LMR_DATA.sections = {
   -- Tablets: that room plus State: Literacy (Hand Scanner and reader.exe).
   -- These three rooms are the ones Event: Learn La-Mulanese already requires.
   -- The Shrine tablet also needs the Seal room open (id 1008), like Learn La-Mulanese
-  -- and the Death Seal chest: skulls removed (Dragon Bone and maps), Shrine Transformed, or Raindrop.
+  -- and the Death Seal chest: skulls removed (Dragon Bone, yagomap.exe, yagostr.exe,
+  -- and the Shrine map) or Raindrop. Shrine Transformed leaves the skull wall up.
   ["s_sky_fish_knowledge_tablet"]={"all", 183, 688},
   ["s_birth_knowledge_tablet"]={"all", 216, 688},
   ["s_shrine_knowledge_tablet"]={"all", 313, 688, 1008},
@@ -4065,7 +4071,7 @@ LMR_DATA.regions = {
   ["r_sun_sphinx"]={{94},{"s_great_colonnade_right_side_room_viy_item","e_priest_madomono"}},
   ["r_sun_east"]={{86},{"s_altar_of_mirrors_chest","g_sun_to_extinction_top_gate","g_sun_to_extinction_bottom_gate"}},
   ["r_sky_main"]={{101},{"s_mural_of_oannes_seal_chest","s_goddess_s_water_jug_weapon","s_goddess_s_water_jug_map_chest","s_sacred_lake_floodgate_chest","s_anunnaki_s_stone_basin_coin_chest","s_oannes_s_waterfall_gyonin_chest","g_sky_to_guidance_gate","e_philosopher_giltoriyo","e_priest_hidlyda"}},
-  ["r_sky_waterfall"]={{9,133},{"s_gyonin_s_shop_items","s_gyonin_s_shop_secret_items","s_waterfall_approach_chest","s_room_of_origin_nuckelavee_chest","s_bahamut_s_room_bahamut","e_gyonin_s_shop"}},
+  ["r_sky_waterfall"]={{9,133},{"s_gyonin_s_shop_items","s_gyonin_s_shop_secret_items","s_waterfall_approach_chest","s_room_of_origin_nuckelavee_chest","s_bahamut_s_room_bahamut","e_gyonin_s_shop","e_gyonin_s_secret_shop"}},
   ["r_inferno_main"]={{155},{"s_twin_s_footstool_coin_chest","s_twin_s_footstool_trap_item","s_twin_s_footstool_snake_enrage_chest","s_serdab_of_light_weapon","s_nemesistwo_s_shop_items","s_treasury_of_ice_item_in_wall","s_treasury_of_ice_block_chest","g_inferno_to_twin_gate","g_inferno_to_sun_gate","e_nemesistwo_s_shop","e_priest_gailious"}},
   ["r_inferno_west"]={{},{"s_pylon_of_power_weapon","e_priest_romancis"}},
   ["r_inferno_boss"]={{156},{"s_viy_s_room_viy","d_inferno_to_ruin_lava_door"}},
