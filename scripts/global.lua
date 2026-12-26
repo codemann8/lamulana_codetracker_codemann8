@@ -109,6 +109,7 @@ function initialize()
         initMissingSections()
         CACHE.CaptureBadges = {}
     end
+    SaveStorage()
     updateLayout()
 end
 
@@ -176,4 +177,77 @@ function findObjectForCode(code)
         return loc
     end
     return Tracker:FindObjectForCode(code)
+end
+
+-- A JValue, or a Lua primitive. Numbers stay numbers. "True"/"False" stay
+-- booleans. Anything else, including an empty string, stays a string.
+local function jTokenScalar(token)
+    if token == nil then
+        return nil
+    end
+    local kind = type(token)
+    if kind == "number" or kind == "string" or kind == "boolean" then
+        return token
+    end
+    local text = token:ToString()
+    if text == "True" then
+        return true
+    end
+    if text == "False" then
+        return false
+    end
+    if text:match("^%-?%d+%.?%d*$") then
+        return tonumber(text)
+    end
+    return text
+end
+
+-- Nested Lua tables are written as {"Keys":[...],"Values":[...]}. Load hands
+-- that object back instead of a Lua table. A primitive is returned unchanged.
+function JObjectToLuaTable(obj)
+    if obj == nil then
+        return nil
+    end
+    local kind = type(obj)
+    if kind == "number" or kind == "string" or kind == "boolean" or kind == "table" then
+        return obj
+    end
+    local ok, typeName = pcall(function()
+        return obj:GetType():ToString()
+    end)
+    if not ok then
+        return nil
+    end
+    if typeName == "Newtonsoft.Json.Linq.JValue" then
+        return jTokenScalar(obj)
+    end
+    if typeName ~= "Newtonsoft.Json.Linq.JObject" then
+        return nil
+    end
+    local ret = {}
+    local keys = obj:GetValue("Keys")
+    local vals = obj:GetValue("Values")
+    if keys == nil or vals == nil then
+        return ret
+    end
+    local curKey = keys.First
+    local curVal = vals.First
+    if curKey == nil or curVal == nil then
+        return ret
+    end
+    while true do
+        local key = jTokenScalar(curKey)
+        local valType = curVal:GetType():ToString()
+        if valType == "Newtonsoft.Json.Linq.JValue" then
+            ret[key] = jTokenScalar(curVal)
+        else
+            ret[key] = JObjectToLuaTable(curVal)
+        end
+        if curVal == vals.Last then
+            break
+        end
+        curKey = curKey.Next
+        curVal = curVal.Next
+    end
+    return ret
 end

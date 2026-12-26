@@ -1,9 +1,38 @@
 function tracker_on_begin_loading_save_file()
     STATUS.TRACKER_READY = false
+    -- Location sections restore during the load and each one notifies the
+    -- gate handler. Hold that handler off so it does not pair pins in the
+    -- order the file happens to restore them.
+    if LMR and LMR.gate_shuffle then
+        local gs = LMR.gate_shuffle
+        gs.busy = true
+        -- Drop the links from the session being replaced. apply_save_state
+        -- writes the loaded ones back after the file is in.
+        gs.pairs = {}
+        gs.pending = nil
+        gs.endless_l1_target = nil
+        gs.endless_wait = false
+        gs.endless_manual = false
+        gs.seen = {}
+        gs.cleared = {}
+        gs.badged = {}
+        gs.synced = false
+    end
 end
 
 function tracker_on_finish_loading_save_file()
     STATUS.TRACKER_READY = true
+    if LMR and LMR.apply_save_state and INSTANCE and INSTANCE.SAVED_TRACKER then
+        local saved = INSTANCE.SAVED_TRACKER
+        INSTANCE.SAVED_TRACKER = nil
+        local ok, err = pcall(LMR.apply_save_state, saved)
+        if not ok then
+            print("Save storage: " .. tostring(err))
+        end
+    end
+    if LMR and LMR.gate_shuffle then
+        LMR.gate_shuffle.busy = false
+    end
     if LMR and LMR.invalidate then
         LMR.invalidate()
     end

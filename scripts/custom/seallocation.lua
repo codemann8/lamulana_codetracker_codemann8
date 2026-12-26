@@ -155,10 +155,30 @@ function SealLocation:advanceToCode(code)
 end
 
 function SealLocation:save()
-    return {}
+    return {
+        state = self:getState() or 0,
+        cleared = self:getProperty("cleared") or 0,
+    }
 end
 
 function SealLocation:load(data)
+    if data == nil then
+        return true
+    end
+    local state = data["state"]
+    local cleared = data["cleared"]
+    if type(state) ~= "number" then
+        state = tonumber(state)
+    end
+    if type(cleared) ~= "number" then
+        cleared = tonumber(cleared)
+    end
+    if state ~= nil then
+        self:setState(state)
+    end
+    if cleared ~= nil then
+        self:setProperty("cleared", cleared)
+    end
     return true
 end
 

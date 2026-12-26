@@ -22,6 +22,7 @@ ScriptHost:LoadScript("scripts/custom/seallocation.lua")
 ScriptHost:LoadScript("scripts/custom/grailtablet.lua")
 ScriptHost:LoadScript("scripts/custom/startlocation.lua")
 ScriptHost:LoadScript("scripts/custom/layouttoggle.lua")
+ScriptHost:LoadScript("scripts/custom/savestorage.lua")
 
 -- Essentials
 ScriptHost:LoadScript("scripts/static.lua")

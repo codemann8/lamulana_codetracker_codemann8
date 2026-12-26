@@ -1698,6 +1698,203 @@ function LMR.reset_gate_pairs()
     LMR.dirty = true
 end
 
+-- Capture items placed on ruin door pins. Saved by name and put back by name,
+-- because a save file's captured_item reference is an item index that goes
+-- stale when items are added to the pack.
+local RUIN_CAPTURE_CODES = {
+    "cap-door-1", "cap-door-2", "cap-door-3", "cap-door-4",
+    "cap-door-5", "cap-door-6", "cap-door-7", "cap-door-8",
+    "cap-door-A", "cap-door-B", "cap-door-fairy",
+    "cap-door-symbol-1", "cap-door-symbol-2", "cap-door-symbol-3",
+    "cap-door-symbol-4", "cap-door-symbol-5", "cap-door-symbol-6",
+    "cap-door-symbol-7", "cap-door-symbol-8",
+}
+
+local function ruin_capture_item(name)
+    if type(name) ~= "string" or name == "" then
+        return nil
+    end
+    for _, code in ipairs(RUIN_CAPTURE_CODES) do
+        local item = Tracker:FindObjectForCode(code)
+        if item ~= nil then
+            local itemName = nil
+            pcall(function() itemName = item.Name end)
+            if itemName == name then
+                return item
+            end
+        end
+    end
+    return nil
+end
+
+local function clear_map(map)
+    for key in pairs(map) do
+        map[key] = nil
+    end
+end
+
+local function section_object(code)
+    local ok, sec = pcall(function()
+        return Tracker:FindObjectForCode(code)
+    end)
+    if ok then
+        return sec
+    end
+    return nil
+end
+
+local function set_section_capture(sec, item)
+    if sec == nil then
+        return
+    end
+    local current = nil
+    pcall(function() current = sec.CapturedItem end)
+    if current == item then
+        return
+    end
+    pcall(function() sec.CapturedItem = item end)
+end
+
+local function set_section_cleared(sec, cleared)
+    if sec == nil then
+        return
+    end
+    pcall(function()
+        local want = 0
+        if not cleared then
+            want = sec.ChestCount
+            if want == nil or want < 1 then
+                want = 1
+            end
+        end
+        if sec.AvailableChestCount ~= want then
+            sec.AvailableChestCount = want
+        end
+    end)
+end
+
+-- Snapshot of the Lua state a save file does not already keep.
+-- gatePairs: one entry per two-way link, {node, node}, smaller id first.
+-- gatePins: every gate pin as {location, cleared 0/1, badge code or ""}.
+-- ruinDoors: capture item name per ruin door, in RUIN_DOORS order ("" = none).
+function LMR.collect_save_state()
+    local gatePairs = {}
+    for a, b in pairs(GS.pairs) do
+        if type(a) == "number" and type(b) == "number" and a < b then
+            gatePairs[#gatePairs + 1] = { a, b }
+        end
+    end
+    local gatePins = {}
+    for _, g in ipairs(GATE_TRANSITIONS) do
+        local name = g[1]
+        local sec = gate_section(name)
+        local cleared = (sec and gate_is_cleared(sec)) and 1 or 0
+        local badge = ""
+        if sec then
+            badge = gate_item_code(gate_badge_of(sec)) or ""
+        end
+        gatePins[#gatePins + 1] = { name, cleared, badge }
+    end
+    local ruinDoors = {}
+    for i, d in ipairs(RUIN_DOORS) do
+        ruinDoors[i] = ruin_door_capture(d[1]) or ""
+    end
+    return {
+        gatePairs = gatePairs,
+        gatePending = GS.pending or "",
+        gateEndlessTarget = GS.endless_l1_target or 0,
+        gateEndlessWait = GS.endless_wait and 1 or 0,
+        gateEndlessManual = GS.endless_manual and 1 or 0,
+        gatePins = gatePins,
+        ruinDoors = ruinDoors,
+    }
+end
+
+-- Called from tracker_on_finish_loading_save_file, while GS.busy is set,
+-- after items and location sections have been restored.
+function LMR.apply_save_state(data)
+    if type(data) ~= "table" then
+        return
+    end
+    if type(data.gatePairs) == "table" then
+        clear_map(GS.pairs)
+        for _, pair in pairs(data.gatePairs) do
+            if type(pair) == "table" then
+                local a = tonumber(pair[1])
+                local b = tonumber(pair[2])
+                if a and b and a ~= b then
+                    GS.pairs[a] = b
+                    GS.pairs[b] = a
+                end
+            end
+        end
+    end
+    local pending = data.gatePending
+    if type(pending) == "string" and pending ~= "" and GATE_BY_LOCATION[pending] then
+        GS.pending = pending
+    else
+        GS.pending = nil
+    end
+    local target = tonumber(data.gateEndlessTarget) or 0
+    if target > 0 and GATE_INDEX_OF_NODE[target] then
+        GS.endless_l1_target = target
+    else
+        GS.endless_l1_target = nil
+    end
+    GS.endless_wait = tonumber(data.gateEndlessWait) == 1
+    GS.endless_manual = tonumber(data.gateEndlessManual) == 1
+    -- Set before the section writes. A write can re-solve, and a stage change
+    -- inside that solve would drop GS.pending.
+    GS.mode = gate_mode()
+
+    if type(data.gatePins) == "table" then
+        for _, pin in pairs(data.gatePins) do
+            if type(pin) == "table" and type(pin[1]) == "string" and GATE_BY_LOCATION[pin[1]] then
+                local sec = gate_section(pin[1])
+                local badge = pin[3]
+                if type(badge) == "string" and badge ~= "" then
+                    -- Leave the pin alone when the code no longer resolves.
+                    -- gate_set_badge would clear it in that case.
+                    local item = nil
+                    pcall(function() item = Tracker:FindObjectForCode(badge) end)
+                    if item then
+                        set_section_capture(sec, item)
+                    end
+                else
+                    set_section_capture(sec, nil)
+                end
+                set_section_cleared(sec, tonumber(pin[2]) == 1)
+            end
+        end
+    end
+
+    if type(data.ruinDoors) == "table" then
+        for i, d in ipairs(RUIN_DOORS) do
+            local name = data.ruinDoors[i]
+            if type(name) == "string" then
+                local sec = section_object("@" .. d[1] .. "/Ruin Door")
+                if name == "" then
+                    set_section_capture(sec, nil)
+                else
+                    local item = ruin_capture_item(name)
+                    if item then
+                        set_section_capture(sec, item)
+                    end
+                end
+            end
+        end
+    end
+
+    clear_map(GS.seen)
+    clear_map(GS.cleared)
+    clear_map(GS.badged)
+    GS.synced = false
+    if gate_mode() > 0 then
+        gate_sync_baseline(nil)
+    end
+    LMR.dirty = true
+end
+
 do
     local prev = tracker_on_location_updated
     function tracker_on_location_updated(section)
