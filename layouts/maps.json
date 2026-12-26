@@ -154,22 +154,28 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "1501,105,5,345",
-						"item": "seal_surface_waterfall",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "431,175,1075,275",
-						"item": "seal_surface_hotspring",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "853,278,653,172",
-						"item": "grailtablet_surface",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 7680,
+						"height": 2400,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_surface_waterfall",
+								"x": 7480,
+								"y": 500
+							},
+							{
+								"item": "seal_surface_hotspring",
+								"x": 2130,
+								"y": 850
+							},
+							{
+								"item": "grailtablet_surface",
+								"x": 4240,
+								"y": 1365
+							}
+						]
 					}
 				]
 			}
@@ -188,16 +194,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "558,78,308,468",
-						"item": "seal_guidance",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "401,151,465,395",
-						"item": "grailtablet_guidance",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 4480,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_guidance",
+								"x": 2765,
+								"y": 365
+							},
+							{
+								"item": "grailtablet_guidance",
+								"x": 1980,
+								"y": 730
+							}
+						]
 					}
 				]
 			}
@@ -216,10 +229,18 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "534,232,460,314",
-						"item": "grailtablet_mausoleum",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 5120,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "grailtablet_mausoleum",
+								"x": 2645,
+								"y": 1135
+							}
+						]
 					}
 				]
 			}
@@ -238,28 +259,33 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "337,283,529,263",
-						"item": "seal_sun_mulbruk",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "783,378,83,168",
-						"item": "seal_sun_exit",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "204,353,662,193",
-						"item": "seal_sun_shop",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "356,7,510,539",
-						"item": "grailtablet_sun",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 4480,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_sun_mulbruk",
+								"x": 1660,
+								"y": 1390
+							},
+							{
+								"item": "seal_sun_exit",
+								"x": 3890,
+								"y": 1865
+							},
+							{
+								"item": "seal_sun_shop",
+								"x": 995,
+								"y": 1740
+							},
+							{
+								"item": "grailtablet_sun",
+								"x": 1755,
+								"y": 10
+							}
+						]
 					}
 				]
 			}
@@ -278,28 +304,33 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "-28,310,638,620",
-						"item": "seal_sky_chest",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "355,330,255,600",
-						"item": "seal_sky_shop",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "310,75,300,855",
-						"item": "seal_sky_bahamut",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "144,582,466,348",
-						"item": "grailtablet_sky",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 3200,
+						"height": 4800,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_sky_chest",
+								"x": -165,
+								"y": 1525
+							},
+							{
+								"item": "seal_sky_shop",
+								"x": 1750,
+								"y": 1625
+							},
+							{
+								"item": "seal_sky_bahamut",
+								"x": 1525,
+								"y": 350
+							},
+							{
+								"item": "grailtablet_sky",
+								"x": 695,
+								"y": 2885
+							}
+						]
 					}
 				]
 			}
@@ -318,16 +349,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "510,198,356,348",
-						"item": "seal_inferno",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "688,280,178,266",
-						"item": "grailtablet_inferno",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 4480,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_inferno",
+								"x": 2525,
+								"y": 965
+							},
+							{
+								"item": "grailtablet_inferno",
+								"x": 3415,
+								"y": 1375
+							}
+						]
 					}
 				]
 			}
@@ -346,16 +384,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "681,475,441,-25",
-						"item": "seal_extinction",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "638,392,484,58",
-						"item": "grailtablet_extinction",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 5760,
+						"height": 2400,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_extinction",
+								"x": 3380,
+								"y": 2350
+							},
+							{
+								"item": "grailtablet_extinction",
+								"x": 3165,
+								"y": 1935
+							}
+						]
 					}
 				]
 			}
@@ -374,16 +419,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "524,55,726,395",
-						"item": "grailtablet_twin",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "793,425,457,25",
-						"item": "grailtablet_twinback",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 6400,
+						"height": 2400,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "grailtablet_twin",
+								"x": 2595,
+								"y": 250
+							},
+							{
+								"item": "grailtablet_twinback",
+								"x": 3940,
+								"y": 2100
+							}
+						]
 					}
 				]
 			}
@@ -402,16 +454,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "293,20,317,430",
-						"item": "seal_endless",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "77,0,533,450",
-						"item": "grailtablet_endless",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 3200,
+						"height": 2400,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_endless",
+								"x": 1440,
+								"y": 75
+							},
+							{
+								"item": "grailtablet_endless",
+								"x": 360,
+								"y": -25
+							}
+						]
 					}
 				]
 			}
@@ -430,10 +489,18 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "63,8,803,1018",
-						"item": "grailtablet_time",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 4480,
+						"height": 5280,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "grailtablet_time",
+								"x": 290,
+								"y": 15
+							}
+						]
 					}
 				]
 			}
@@ -452,16 +519,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "510,208,356,338",
-						"item": "seal_illusion",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "304,184,562,362",
-						"item": "grailtablet_illusion",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 4480,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_illusion",
+								"x": 2525,
+								"y": 1015
+							},
+							{
+								"item": "grailtablet_illusion",
+								"x": 1495,
+								"y": 895
+							}
+						]
 					}
 				]
 			}
@@ -480,16 +554,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "360,308,506,238",
-						"item": "seal_graveyard",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "407,103,459,443",
-						"item": "grailtablet_graveyard",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 4480,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_graveyard",
+								"x": 1775,
+								"y": 1515
+							},
+							{
+								"item": "grailtablet_graveyard",
+								"x": 2010,
+								"y": 490
+							}
+						]
 					}
 				]
 			}
@@ -508,16 +589,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "513,475,225,71",
-						"item": "seal_moonlight",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "162,88,576,458",
-						"item": "grailtablet_moonlight",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 3840,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_moonlight",
+								"x": 2540,
+								"y": 2350
+							},
+							{
+								"item": "grailtablet_moonlight",
+								"x": 785,
+								"y": 415
+							}
+						]
 					}
 				]
 			}
@@ -535,10 +623,18 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "433,23,177,811",
-						"item": "grailtablet_goddess",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 3200,
+						"height": 4320,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "grailtablet_goddess",
+								"x": 2140,
+								"y": 90
+							}
+						]
 					}
 				]
 			}
@@ -557,17 +653,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "891,10,-25,536",
-						"-mapdim": "4480x2880:0.20",
-						"item": "seal_ruin",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "400,153,466,393",
-						"item": "grailtablet_ruin",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 4480,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_ruin",
+								"x": 4430,
+								"y": 25
+							},
+							{
+								"item": "grailtablet_ruin",
+								"x": 1975,
+								"y": 740
+							}
+						]
 					}
 				]
 			}
@@ -586,16 +688,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "60,231,1062,315",
-						"item": "grailtablet_birth",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "989,186,133,360",
-						"item": "seal_birth",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 5760,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "grailtablet_birth",
+								"x": 275,
+								"y": 1130
+							},
+							{
+								"item": "seal_birth",
+								"x": 4920,
+								"y": 905
+							}
+						]
 					}
 				]
 			}
@@ -614,17 +723,23 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "225,25,257,617",
-						"-mapdim": "2560x3360:0.20",
-						"item": "seal_dimension",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "140,471,342,171",
-						"item": "grailtablet_dimension",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 2560,
+						"height": 3360,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_dimension",
+								"x": 1100,
+								"y": 100
+							},
+							{
+								"item": "grailtablet_dimension",
+								"x": 675,
+								"y": 2330
+							}
+						]
 					}
 				]
 			}
@@ -643,64 +758,63 @@
 				"type": "viewbox",
 				"content": [
 					{
-						"type": "item",
-						"margin": "203,191,535,355",
-						"item": "seal_mother_spike",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "278,106,460,440",
-						"item": "seal_mother_quad1",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "335,106,403,440",
-						"item": "seal_mother_quad2",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "278,146,460,400",
-						"item": "seal_mother_quad3",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "335,146,403,400",
-						"item": "seal_mother_quad4",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "284,217,454,329",
-						"item": "seal_mother_boss1",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "326,217,412,329",
-						"item": "seal_mother_boss2",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "277,257,461,289",
-						"item": "seal_mother_boss3",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "334,257,404,289",
-						"item": "seal_mother_boss4",
-						"width": 40
-					},
-					{
-						"type": "item",
-						"margin": "328,378,410,168",
-						"item": "grailtablet_mother",
-						"width": 40
+						"type": "item_canvas",
+						"margin": "25,25,25,25",
+						"width": 3840,
+						"height": 2880,
+						"item_size": 200,
+						"items": [
+							{
+								"item": "seal_mother_spike",
+								"x": 990,
+								"y": 930
+							},
+							{
+								"item": "seal_mother_quad1",
+								"x": 1365,
+								"y": 505
+							},
+							{
+								"item": "seal_mother_quad2",
+								"x": 1650,
+								"y": 505
+							},
+							{
+								"item": "seal_mother_quad3",
+								"x": 1365,
+								"y": 705
+							},
+							{
+								"item": "seal_mother_quad4",
+								"x": 1650,
+								"y": 705
+							},
+							{
+								"item": "seal_mother_boss1",
+								"x": 1395,
+								"y": 1060
+							},
+							{
+								"item": "seal_mother_boss2",
+								"x": 1605,
+								"y": 1060
+							},
+							{
+								"item": "seal_mother_boss3",
+								"x": 1360,
+								"y": 1260
+							},
+							{
+								"item": "seal_mother_boss4",
+								"x": 1645,
+								"y": 1260
+							},
+							{
+								"item": "grailtablet_mother",
+								"x": 1615,
+								"y": 1865
+							}
+						]
 					}
 				]
 			}
@@ -729,274 +843,252 @@
 							"type": "viewbox",
 							"content": [
 								{
-									"type": "item",
-									"margin": "735,50,1366,1250",
-									"item": "seal_surface_waterfall",
-									"width": 40
-								},
+									"type": "item_canvas",
+									"margin": "25,25,25,25",
+									"width": 3131,
+									"height": 1940,
+									"item_size": 59,
+									"items": [
+										{
+											"item": "seal_surface_waterfall",
+											"x": 1067,
+											"y": 49
+										},
+										{
+											"item": "seal_surface_hotspring",
+											"x": 285,
+											"y": 86
+										},
+										{
+											"item": "seal_guidance",
+											"x": 1513,
+											"y": 20
+										},
+										{
+											"item": "seal_sun_mulbruk",
+											"x": 255,
+											"y": 502
+										},
+										{
+											"item": "seal_sun_exit",
+											"x": 589,
+											"y": 572
+										},
+										{
+											"item": "seal_sun_shop",
+											"x": 173,
+											"y": 527
+										},
+										{
+											"item": "seal_sky_chest",
+											"x": 882,
+											"y": 1000
+										},
+										{
+											"item": "seal_sky_shop",
+											"x": 1134,
+											"y": 1022
+										},
+										{
+											"item": "seal_sky_bahamut",
+											"x": 1119,
+											"y": 844
+										},
+										{
+											"item": "seal_inferno",
+											"x": 2221,
+											"y": 1141
+										},
+										{
+											"item": "seal_extinction",
+											"x": 510,
+											"y": 1104
+										},
+										{
+											"item": "seal_endless",
+											"x": 1201,
+											"y": 1557
+										},
+										{
+											"item": "seal_illusion",
+											"x": 1669,
+											"y": 510
+										},
+										{
+											"item": "seal_graveyard",
+											"x": 2223,
+											"y": 710
+										},
+										{
+											"item": "seal_moonlight",
+											"x": 1119,
+											"y": 725
+										},
+										{
+											"item": "seal_ruin",
+											"x": 3053,
+											"y": 799
+										},
+										{
+											"item": "seal_dimension",
+											"x": 1765,
+											"y": 1416
+										},
+										{
+											"item": "seal_mother_quad4",
+											"x": 2166,
+											"y": 1534
+										},
+										{
+											"item": "seal_mother_quad3",
+											"x": 2092,
+											"y": 1534
+										},
+										{
+											"item": "seal_mother_quad2",
+											"x": 2166,
+											"y": 1478
+										},
+										{
+											"item": "seal_mother_quad1",
+											"x": 2092,
+											"y": 1478
+										},
+										{
+											"item": "seal_mother_spike",
+											"x": 2085,
+											"y": 1609
+										},
+										{
+											"item": "seal_mother_boss1",
+											"x": 2211,
+											"y": 1669
+										},
+										{
+											"item": "seal_mother_boss2",
+											"x": 2273,
+											"y": 1669
+										},
+										{
+											"item": "seal_mother_boss3",
+											"x": 2205,
+											"y": 1726
+										},
+										{
+											"item": "seal_mother_boss4",
+											"x": 2279,
+											"y": 1726
+										},
+										{
+											"item": "seal_birth",
+											"x": 669,
+											"y": 1211
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "viewbox",
+							"content": [
 								{
-									"type": "item",
-									"margin": "208,75,1893,1225",
-									"item": "seal_surface_hotspring",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1035,30,1066,1270",
-									"item": "seal_guidance",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "188,355,1913,945",
-									"item": "seal_sun_mulbruk",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "413,402,1688,898",
-									"item": "seal_sun_exit",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "133,372,1968,928",
-									"item": "seal_sun_shop",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "610,690,1491,610",
-									"item": "seal_sky_chest",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "780,705,1321,595",
-									"item": "seal_sky_shop",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "770,585,1331,715",
-									"item": "seal_sky_bahamut",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1512,785,589,515",
-									"item": "seal_inferno",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "360,760,1741,540",
-									"item": "seal_extinction",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "825,1065,1276,235",
-									"item": "seal_endless",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1140,360,961,940",
-									"item": "seal_illusion",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1513,495,588,805",
-									"item": "seal_graveyard",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "770,505,1331,795",
-									"item": "seal_moonlight",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "2072,555,29,745",
-									"item": "seal_ruin",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1205,970,896,330",
-									"item": "seal_dimension",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1475,1050,626,250",
-									"item": "seal_mother_quad4",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1425,1050,676,250",
-									"item": "seal_mother_quad3",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1475,1012,626,288",
-									"item": "seal_mother_quad2",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1425,1012,676,288",
-									"item": "seal_mother_quad1",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1420,1100,681,200",
-									"item": "seal_mother_spike",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1505,1141,596,159",
-									"item": "seal_mother_boss1",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1547,1141,554,159",
-									"item": "seal_mother_boss2",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1501,1179,600,121",
-									"item": "seal_mother_boss3",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1551,1179,550,121",
-									"item": "seal_mother_boss4",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "467,832,1634,468",
-									"item": "seal_birth",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "406,118,1695,1182",
-									"item": "grailtablet_surface",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "955,65,1146,1235",
-									"item": "grailtablet_guidance",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1479,129,622,1171",
-									"item": "grailtablet_mausoleum",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "207,207,1894,1093",
-									"item": "grailtablet_sun",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "695,828,1406,472",
-									"item": "grailtablet_sky",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1591,810,510,490",
-									"item": "grailtablet_inferno",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "341,705,1760,595",
-									"item": "grailtablet_extinction",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "261,1100,1840,200",
-									"item": "grailtablet_twin",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "377,1276,1724,24",
-									"item": "grailtablet_twinback",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "724,1071,1377,229",
-									"item": "grailtablet_endless",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1037,352,1064,948",
-									"item": "grailtablet_illusion",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1548,384,553,916",
-									"item": "grailtablet_graveyard",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "584,308,1517,992",
-									"item": "grailtablet_moonlight",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1174,621,927,679",
-									"item": "grailtablet_goddess",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1834,617,267,683",
-									"item": "grailtablet_ruin",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "32,860,2069,440",
-									"item": "grailtablet_birth",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1143,1207,958,93",
-									"item": "grailtablet_dimension",
-									"width": 40
-								},
-								{
-									"type": "item",
-									"margin": "1541,1210,560,90",
-									"item": "grailtablet_mother",
-									"width": 40
+									"type": "item_canvas",
+									"margin": "25,25,25,25",
+									"width": 3131,
+									"height": 1940,
+									"item_size": 59,
+									"items": [
+										{
+											"item": "grailtablet_surface",
+											"x": 579,
+											"y": 150
+										},
+										{
+											"item": "grailtablet_guidance",
+											"x": 1394,
+											"y": 72
+										},
+										{
+											"item": "grailtablet_mausoleum",
+											"x": 2172,
+											"y": 167
+										},
+										{
+											"item": "grailtablet_sun",
+											"x": 283,
+											"y": 282
+										},
+										{
+											"item": "grailtablet_sky",
+											"x": 1008,
+											"y": 1205
+										},
+										{
+											"item": "grailtablet_inferno",
+											"x": 2338,
+											"y": 1178
+										},
+										{
+											"item": "grailtablet_extinction",
+											"x": 482,
+											"y": 1022
+										},
+										{
+											"item": "grailtablet_twin",
+											"x": 363,
+											"y": 1609
+										},
+										{
+											"item": "grailtablet_twinback",
+											"x": 536,
+											"y": 1870
+										},
+										{
+											"item": "grailtablet_endless",
+											"x": 1051,
+											"y": 1566
+										},
+										{
+											"item": "grailtablet_illusion",
+											"x": 1516,
+											"y": 498
+										},
+										{
+											"item": "grailtablet_graveyard",
+											"x": 2275,
+											"y": 545
+										},
+										{
+											"item": "grailtablet_moonlight",
+											"x": 843,
+											"y": 432
+										},
+										{
+											"item": "grailtablet_goddess",
+											"x": 1719,
+											"y": 897
+										},
+										{
+											"item": "grailtablet_ruin",
+											"x": 2699,
+											"y": 891
+										},
+										{
+											"item": "grailtablet_birth",
+											"x": 23,
+											"y": 1252
+										},
+										{
+											"item": "grailtablet_dimension",
+											"x": 1673,
+											"y": 1767
+										},
+										{
+											"item": "grailtablet_mother",
+											"x": 2264,
+											"y": 1772
+										}
+									]
 								}
 							]
 						},
